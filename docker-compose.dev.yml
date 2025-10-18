@@ -1,0 +1,90 @@
+version: "3.8"
+
+services:
+  # MongoDB Database (Development)
+  mongo:
+    image: mongo:5.0
+    container_name: iso27001-mongo-dev
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data-dev:/data/db
+      - ./server/scripts:/docker-entrypoint-initdb.d
+    environment:
+      - MONGO_INITDB_DATABASE=iso27001
+    networks:
+      - iso27001-network-dev
+
+  # ML Engine (Development with hot reload)
+  ml-engine:
+    build: 
+      context: ./ml-engine
+      dockerfile: Dockerfile
+    container_name: iso27001-ml-engine-dev
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - FLASK_ENV=development
+      - FLASK_DEBUG=True
+    volumes:
+      - ./ml-engine:/app
+      - ml-models-dev:/app/models
+      - ml-data-dev:/app/data
+    networks:
+      - iso27001-network-dev
+    command: python predict.py
+
+  # Backend Server (Development with hot reload)
+  server:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    container_name: iso27001-server-dev
+    ports:
+      - "5000:5000"
+    env_file:
+      - ./server/.env
+    environment:
+      - NODE_ENV=development
+      - MONGODB_URI=mongodb://mongo:27017/iso27001
+      - ML_SERVICE_URL=http://ml-engine:8000
+    volumes:
+      - ./server:/app
+      - /app/node_modules
+    depends_on:
+      - mongo
+      - ml-engine
+    networks:
+      - iso27001-network-dev
+    command: npm run dev
+
+  # Frontend (Development with hot reload)
+  client:
+    build:
+      context: ./client
+      dockerfile: Dockerfile
+    container_name: iso27001-client-dev
+    ports:
+      - "3000:3000"
+    environment:
+      - REACT_APP_API_URL=http://localhost:5000
+      - CHOKIDAR_USEPOLLING=true
+    volumes:
+      - ./client:/app
+      - /app/node_modules
+    depends_on:
+      - server
+    networks:
+      - iso27001-network-dev
+    stdin_open: true
+    tty: true
+
+volumes:
+  mongo-data-dev:
+  ml-models-dev:
+  ml-data-dev:
+
+networks:
+  iso27001-network-dev:
+    driver: bridge

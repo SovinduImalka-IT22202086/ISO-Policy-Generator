@@ -1,0 +1,1804 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Information Security Policy
+
+
+
+
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+Information Security Policy
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee (ISC)
+
+ 
+
+ 
+
+ 
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Version for revision on ISO 27001:2022
+
+Union User of Colombo PLC
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	3
+
+3	Definitions	3
+
+4	Information Security Policy Statement	4
+
+5	Information Security Policy	5
+
+5.1	Management Direction for Information Security	5
+
+6	Organizational Controls	7
+
+6.1	Policies of Information Security	7
+
+6.2	Information Security Roles and Responsibilities	7
+
+6.3	Segregation of Duties	8
+
+6.4	Management Responsibilities	8
+
+6.5	Contact with Authorities	9
+
+6.6	Contact with Special Interest Groups	9
+
+6.7	Threat Intelligence	9
+
+6.8	Information Security in Project Management	9
+
+6.9	Inventory of Information and Other Associated Assets	9
+
+6.10	Acceptable Use of Information and Other Associated Assets	10
+
+6.11	Return of Assets	10
+
+6.12	Classification of Information	10
+
+6.13	Labeling of Information	11
+
+6.14	Information Transfer	11
+
+6.15	Access control	11
+
+6.16	Identity Management	12
+
+6.17	Authentication Information	12
+
+6.18	Access Rights	13
+
+6.19	Information Security in Supplier Relationships	14
+
+6.20	Addressing Information Security within Supplier Agreements	15
+
+6.21	Managing Information Security in the Information and Communication Technology (ICT) Supply Chain	16
+
+6.22	Monitoring, Review, and Change Management of Supplier Services	16
+
+6.23	Information Security for Use of Cloud Services	17
+
+6.24	Information Security Incident Management Planning and Preparation	17
+
+6.25	Assessment of and Decision on Information Security Events	18
+
+6.26	Response to Information Security Incidents	19
+
+6.27	Learning from Information Security Incidents	19
+
+6.28	Collection of Evidence	19
+
+6.29	Information Security During Disruption	19
+
+6.30	ICT Readiness for Business Continuity	20
+
+6.31	Legal, Statutory, Regulatory and Contractual Requirements	20
+
+6.32	Intellectual Property Rights	21
+
+6.33	Protection of Records	21
+
+6.34	Privacy and Protection of Personally Identifiable Information	21
+
+6.35	Independent Review of Information Security	21
+
+6.36	Compliance with Policies, Rules, and Standards for Information Security	22
+
+6.37	Documented Operating Procedures	22
+
+7	People Controls	22
+
+7.1	Screening	22
+
+7.2	Terms and Conditions of Employment	23
+
+7.3	Information Security Awareness, Education and Training	23
+
+7.4	Disciplinary Process	23
+
+7.5	Responsibilities After Termination or Change of Employment	24
+
+7.6	Confidentiality or Non-Disclosure Agreements	24
+
+7.7	Remote Working	24
+
+7.8	Information Security Event Reporting	25
+
+8	Physical Controls	26
+
+8.1	Physical Security Perimeters	26
+
+8.2	Physical Entry	26
+
+8.3	Securing Offices, Rooms, and Facilities	26
+
+8.4	Physical Security Monitoring	27
+
+8.5	Protection Against Physical and Environmental Threats	27
+
+8.6	Working in Secure Areas	27
+
+8.7	Clear Desk and Clear Screen Policy	27
+
+8.8	Equipment Siting and Protection	28
+
+8.9	Security of Assets Off-Premises	28
+
+8.10	Storage Media	28
+
+8.11	Supporting Utilities	29
+
+8.12	Cabling Security	29
+
+8.13	Equipment Maintenance	29
+
+8.14	Secure Disposal or Re-Use of Equipment	30
+
+9	Technological Controls	31
+
+9.1	User Endpoint Devices	31
+
+9.2	Privileged Access Rights	31
+
+9.3	Information Access Restriction	31
+
+9.4	Access to source code	31
+
+9.5	Secure authentication	31
+
+9.6	Capacity Management	32
+
+9.7	Protection Against Malware	32
+
+9.8	Management of Technical Vulnerabilities	32
+
+9.9	Configuration Management	33
+
+9.10	Information Deletion	33
+
+9.11	Data Masking	33
+
+9.12	Data Leakage Prevention	34
+
+9.13	Information Backup	34
+
+9.14	Redundancy of information processing facilities	34
+
+9.15	Logging	34
+
+9.16	Monitoring Activities	35
+
+9.17	Clock Synchronization	35
+
+9.18	Use of Privileged Utility Programs	35
+
+9.19	Installation of Software on Operational Systems	35
+
+9.20	Network Security	35
+
+9.21	Security of Network Services	36
+
+9.22	Segregation in Networks	36
+
+9.23	Web filtering	36
+
+9.24	Use of Cryptography	36
+
+9.25	Secure Development Life Cycle	37
+
+9.26	Application Security Requirements	38
+
+9.27	Secure System Architecture and Engineering Principles	38
+
+9.28	Secure Coding	38
+
+9.29	Security Testing in Development and Acceptance	38
+
+9.30	Outsourced Development	39
+
+9.31	Separation of Development, Test, and Production Environments	39
+
+9.32	Change Management	39
+
+9.33	Test Information	40
+
+9.34	Protection of Information Systems During Audit Testing	40
+
+
+
+Purpose
+
+The purpose of this policy is to define information security policies and describe management's commitment to safeguarding information at company name (hereafter referred to as "user"), as well as the obligation of staff, contractors, and third parties to do the same. The security policies outlined in this document cover information, data, software, hardware, and communication networks used and operated by the User.
+
+The overall objective of this document is to provide guidance and direction for the protection of User information, information systems, and information processing facilities, against any kind of accidental or deliberate damage or destruction. The User also intends to ensure that its information systems comply with relevant standards, laws, and regulations. 
+
+
+
+Key Roles and Responsibility 
+
+The owner of these policies is the CISO. CISO and ISC are responsible for the maintenance and accuracy of the policies, standards, and procedures detailed in this document.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the is officer).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and submitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be submitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO. 
+
+
+
+Scope
+
+All staff, information assets, and other third parties who need access to User information and associated assets are responsible for ensuring that this policy is adhered to. Throughout this document, the term "user" refers to all such individuals. Management at all levels is responsible for ensuring that information users are aware of and follow the policy.
+
+
+
+In addition, this policy applied to all the User's business processes, including information systems and processing facilities.
+
+
+
+Please refer: ISMS Scope Document
+
+
+
+Definitions
+
+Confidentiality
+
+Confidentiality is a characteristic that applies to information. To protect and preserve the confidentiality of information means to ensure that it is not made available or disclosed to unauthorized entities. In this context, entities include both individuals and processes.
+
+Integrity
+
+To preserve the integrity of information means to protect the accuracy and completeness of information and the methods that are used to process and manage it.
+
+Availability
+
+Availability is a characteristic that applies to assets. An asset is available if it is accessible and usable when needed by an authorized entity. Assets include things like information, systems, facilities, networks, and computers. 
+
+Information Security
+
+Information security is the protection of information from a wide range of threats to ensure business continuity, minimize business risk, and maximize return on investments and business opportunities.
+
+Information Security Management System (ISMS)
+
+An information Security Management System (ISMS) refers to a set of policies and processes established by management to assess the security requirements, develop, and implement controls, evaluate the effectiveness of controls, and implement improvements following a Plan-Do-Check-Act continuous improvement process.   
+
+
+
+
+
+Information Security Policy Statement
+
+The User generates and owns business-critical information, customer information, and trade secrets as it strives to be the dominant player in Sri Lanka's financial services market. As a result, the User has identified information and information systems as assets of critical importance and value to the User, which must be appropriately protected by the User. To meet this demand and improve business operations, the User is committed to improving the efficiency of its resources while also ensuring the security of its information assets through various information security controls. 
+
+As a result, the User's information security policy places a high level of responsibility on all stakeholders to protect the User's information assets. Within the context of this policy, the term “Security” concerning information shall mean the safeguard of Confidentiality, Integrity, and Availability properties of the information, as per the following definitions: 
+
+
+
+Confidentiality - Information should not be made available or be disclosed to unauthorized entities (i.e., persons, Users, and systems);
+
+Integrity - Reliability of information will be maintained through protection from unauthorized, unintended modifications during transmission, storage, and retrieval; and 
+
+Availability - Authorized users are granted timely and uninterrupted access to information. Availability will be based on the business requirements of the user.
+
+
+
+The User must establish, operate, and maintain an ISMS that meets the ISO/IEC 27001:2022 standard and best practice guidelines, to accomplish this, A risk management framework must also be established to analyze, assess, and address information security risks. A governing body will also provide the necessary oversight to the ISMS and meet applicable legal, regulatory, and contractual obligations. 
+
+
+
+The User management expects all stakeholders entrusted with User information and information processing facilities to follow the ISMS rules to reduce information security risks. 
+
+ 
+
+The User has developed, maintained, and adhered to the following policies to ensure that it complies with the statutory, regulatory, contractual, legal, and any other requirements. Furthermore, the implemented ISMS policies and procedures will help us achieve the User's information security requirements as well as the ISMS objectives.
+
+
+
+Please refer: ISMS Objectives and Dashboard
+
+
+
+
+
+Information Security Policy
+
+Management Direction for Information Security
+
+Business Objectives
+
+
+
+Best in class ROE
+
+Sustainable and above-market growth
+
+Superior customer service and staff engagement
+
+Social and community development
+
+
+
+Information Security Objectives
+
+
+
+Increase stakeholder value by:
+
+Establishing an Information Security Management System (ISMS) by the ISO/IEC 27001:2022, safeguarding the information assets of the User and providing a secure environment for the stakeholders.
+
+Effectively managing information security risks related to information assets to ensure the preservation of Confidentiality, Integrity, and Availability of the User’s information assets.
+
+Providing continuous information security awareness to all staff.
+
+
+
+The User will achieve the information security objectives by: 
+
+Working as a team;
+
+Approaching with commitment;
+
+Following work ethics; 
+
+Ensuring compliance; and
+
+Establishing best practices. 
+
+
+
+Information Security at the User
+
+
+
+Information is a key asset of the User and needs to be protected. Information can be stored in the form of written, printed, or electronic media or people (knowledge). With the increase in inter-connectivity, information is exposed to a growing number of threats and vulnerabilities. Information Security is the protection of information and information systems from threats and vulnerabilities to prevent unauthorized disclosure of information and preserve confidentiality, maintain integrity, ensure business continuity (availability), and minimize business risks. 
+
+
+
+The User is committed to protecting the information and information processing assets or facilities of all our stakeholders, providing information security awareness to team members, and ensuring continual improvement in information security in all our activities/processes while meeting applicable business, legal, or regulatory and customer requirements through regular review of the ISMS.
+
+
+
+Information security policies of the User address requirements created by:
+
+
+
+Business strategy;
+
+Regulations, legislation, and contracts; and
+
+The current and projected information security threat environment.
+
+
+
+
+
+Organizational Controls
+
+Policies of Information Security 
+
+The set of the User’s information security policies relevant to operating the ISMS and achieving the above policy statement is set out in this policy.
+
+CISO being the custodian of this document, shall be responsible for ensuring that it remains current and appropriate. 
+
+This review will happen under the following circumstances: 
+
+Annually;
+
+If there is a significant change in the technologies in use;
+
+If there is a significant change in client requirements/guidelines for information security; or 
+
+If there are significant information security incident(s) impacting business operations.
+
+Information Security Roles and Responsibilities
+
+The Board of Directors shall establish ISC which is responsible for information security initiatives at the User. ISC shall be responsible for:
+
+Overseeing information security-related strategies to achieve the information security goals and objectives;
+
+Capacitating information security-related decision-making to support and achieve business objectives;
+
+Reviewing the adequacy and allocation of resources and related expenses to achieve the information security objectives;
+
+Compelling Information Security initiatives to minimize User risks on information security, maintain compliance with directives set out by regulators, and ensure contractual obligations are met; and
+
+Informing and assisting the Board on information security-related matters.
+
+The standing members of the ISC shall be constituted as per the Terms of Reference.
+
+The terms of reference of the ISC shall be defined and approved by the Board of Directors.  
+
+All information security responsibilities regarding the protection of User-sensitive information, information systems, and information processing facilities shall be clearly defined by ISC through roles and responsibilities, work allocation, and delegation of tasks. These will be communicated to the personnel using appropriate channels.
+
+ISC will be assisted by the CISO who shall coordinate the implementation and maintenance of the following activities:
+
+Creating and distributing security policies and procedures;
+
+Monitoring and analyzing security alerts;
+
+Creating and distributing security incident response and escalation procedures;
+
+Assist ISC in all matters related to Information Security;
+
+Lead and guide relevant teams in information security-related activities;
+
+Maintain the ISMS;
+
+Establish the Security Risk Assessment Process and conduct and review Risk Assessment;
+
+Select controls and risk mitigation;
+
+Monitor ongoing compliance with security standards;
+
+Establish and maintain contacts with external security resources;
+
+Manage the timely resolution of all issues and questions regarding responsibilities for information security management that relate to achieving and maintaining full compliance with the Information Security Policies and Procedures;
+
+Ensure that responsibilities are defined and that procedures are in effect, to promptly detect, investigate, report, and resolve information security incidents;
+
+Ensure that ongoing information security awareness, briefings, education, and training are provided to all User Staff (including outsourced staff);
+
+Coordinate with authorized parties to seek legal guidance in case of illegal activities or hacking related to the User and inform ISC;
+
+Report to ISC on audit findings and security control effectiveness regularly. 
+
+The CISO may delegate some of the operational tasks to other individuals/divisions as appropriate.
+
+Information security responsibilities must be defined and included in the job descriptions of the personnel, as appropriate.
+
+Segregation of Duties
+
+All User processes must adopt the principle of segregation of duties to the maximum possible extent. 
+
+Persons involved in operational functions must not be given additional responsibilities in User administration processes and vice versa [principle of least privilege].
+
+Individuals will not be permitted to approve functions performed by their superiors unless the situation requires it and there is proper business justification.
+
+Compensating controls, such as activity monitoring, maintenance, audit trail review, and management supervision, must be implemented where segregation of duties is not feasible.
+
+Monitoring processes shall be implemented to determine if any conflicting actions occur.
+
+
+
+Management Responsibilities
+
+The CISO is responsible for ensuring that all users including staff and third parties adhere to information security policies and procedures.
+
+Contact with Authorities
+
+Relevant departments must coordinate with the appropriate authorities (e.g., law enforcement, fire department, municipal authorities, information security, and telecommunication service providers) based on their respective business requirements.
+
+Contact with Special Interest Groups
+
+CISO shall maintain contact with special interest groups to obtain timely news or information about information security incidents and new trends. 
+
+Threat Intelligence
+
+The IT department and the CISO shall subscribe to a reliable cyber threat intelligence feed, collect the required information on cyber security threats, process the information collected analyze the risk, and provide an adequate mitigation plan to prevent cyber security risk for User IT infrastructure.
+
+The IT department shall analyze the feeds to check their applicability to the technology environment of the User and take preventive actions to mitigate the threats promptly.
+
+Information Security in Project Management
+
+Information security shall be addressed in project management, regardless of the type of the project.
+
+Responsibilities for information security shall be defined and allocated to specified roles defined in the project management methods.
+
+Information security shall be integrated into the project management activity for processes included within the scope of the ISMS, regardless of its character, to ensure that information security risks are identified and addressed as part of a project. 
+
+Information security implications shall be addressed and reviewed regularly in projects. 
+
+The evaluation of the security of new systems or software will be performed with the CISO and respective personnel. The evaluation will consider the security requirements of the new systems after performing a risk assessment.
+
+Please refer: IS Risk Assessment and Treatment for Projects Procedure
+
+
+
+Inventory of Information and Other Associated Assets
+
+Process Owners/Line Managers are responsible for preparing and maintaining information asset inventories within the scope of the ISMS. This should include all information assets within the scope of the ISMS.
+
+CISO shall define a process of identifying and inventorying information assets. This process shall be followed by process owners/ line managers. 
+
+Based on the defined information asset identification process the owners of each information asset shall be identified.
+
+The asset owners shall be responsible for:
+
+Ensuring that the information assets are appropriately classified;
+
+Determine the access list for the asset; and 
+
+Implement appropriate safeguard controls for the asset
+
+Please refer: Information Asset Management Procedure
+
+Acceptable Use of Information and Other Associated Assets
+
+All User Staff and any third-party service providers who have access to User information or information systems shall follow rules for the acceptable use of information and assets associated with information processing facilities. The rules and guidelines of acceptable usage are included in the acceptable usage policy.
+
+Please refer: Acceptable Usage Policy
+
+Return of Assets
+
+The HR department, in collaboration with the relevant departments of the resigning or transferring staff shall ensure that all assets of the User are returned by the outgoing staff, 
+
+The respective unit head is responsible for returning the assets of service providers or contracted staff upon termination of their contract or at the end of employment.
+
+Classification of Information
+
+Information shall be classified in terms of its value, legal requirements, sensitivity, criticality, and other requirements to the User. 
+
+The information owners shall classify the information as per the classification procedures of the User. 
+
+The security classification level of the information shall be identified based on the impact faced by the business if confidentiality, integrity, or availability is breached.
+
+All information shall be classified to specify its level of sensitivity or confidentiality to protect sensitive information. The Information Owner of the document or information owner must assign appropriate classification. Every piece of information shall have an Information Owner. The Information Owner is the person holding the highest position in the relevant area. 
+
+The Information Owner shall specify a list of users that are allowed to access information, which lists names of persons, designations, groups or roles, or names of Users that are authorized to view or modify the information where applicable.
+
+Classification of the information in physical form shall be in all the documentation making it visible.  
+
+Please refer: Information Asset Management Procedure 
+
+Labeling of Information
+
+Information assets shall carry an appropriate labeling to reflect its sensitivity and importance to the User and handle the asset as per its sensitivity and importance.
+
+Please refer: Information Asset Management Procedure 
+
+Information Transfer
+
+Appropriate controls shall be implemented for protection against malicious code/ misuse while transmitting information electronically/ physically.
+
+Sensitive information shall be protected using secure methods according to the statutory, regulatory, contractual, legal, and business requirements.
+
+In case of an exchange of information between the User and a third party, an appropriate agreement shall be established to ensure the secure transfer of business information.
+
+Information present in electronic messages shall be protected appropriately.
+
+Access control
+
+Access shall be restricted to the least privileges necessary to perform job responsibilities.
+
+Access/privileges are assigned to individuals based on job classification and function on a need-to-know basis.
+
+All user IDs shall be authenticated properly before being allowed to access the information systems of the User.
+
+Access to the information systems shall be granted after the relevant authorization processes have been completed.
+
+The creation, change, and termination of user access rights and associated privileges shall be controlled and monitored. Processes shall be established to ensure that this is performed following this Access Control Policy.
+
+Explicit approval from authorized parties is required to use critical technologies/systems.
+
+Access rights of all users who have changed roles/jobs or have left the User shall be revoked immediately.
+
+If the access is granted for a defined period (in the case of vendors, temporary staff, etc.), an automatic expiry date shall be configured at the access creation to ensure the access will be disabled at the time when the respective users’ duties are complete. 
+
+Please refer: System Access Control Procedure
+
+Identity Management
+
+Users shall be assigned a unique ID before being allowed to access system components. 
+
+For each unique ID, appropriate user authentication methods shall be established.
+
+Identities assigned to User staff must be unique and shall be able to hold accountability for the staff /users for the actions carried out using the account.
+
+The CISO must approve shared accounts/identities, and the requestor must provide a clear business justification for such approval. 
+
+Shared account usage must be restricted where possible. 
+
+Service accounts or identities assigned to non-human entities must be identified and documented for their usage and which applications/ processes are using these accounts. Further, every service account must have a custodian who knows about the usage of the accounts and usage of credentials. 
+
+All accounts including shared accounts and services must undergo the user access review.
+
+Please refer: System Access Control Procedure
+
+Authentication Information
+
+All users shall be required to keep secret authentication information (e.g., passwords, PINs, passphrases) confidential.
+
+All newly created user IDs shall have the following properties:
+
+assigned with a temporary password;
+
+temporary password shall adhere to the password policy;
+
+exchange of temporary secret authentication information shall be carried out securely; and
+
+changed immediately upon the first login.
+
+Any user requesting a password change shall be duly verified.
+
+Default vendor passwords shall be changed or disabled following the installation of the system or software.
+
+Procedures for enforcing and managing the user's secret authentication information shall be established and implemented to ensure the user’s identity and authenticity in accessing information resources. 
+
+Procedures shall be established to implement the password policies of the User consistently across all systems. 
+
+The allocation of secret authentication information must be conducted through a formal process. 
+
+The User shall use automated password reset and password allocation techniques,  where feasible. 
+
+Procedures must be in place to change the allocated default secret authentication information, upon initial login. 
+
+Exceptions to the implementation of password policies shall be handled according to the exceptions management process defined in this document. 
+
+Access Rights
+
+A formal process shall be established and implemented to provide access to the information systems of the User.
+
+Remote access to information systems of the User through secure protocols (e.g., secure VPN tunnels, ZTA).
+
+The system owner or their designated representatives shall ensure their information systems are configured with appropriate protection measures.
+
+All users needing to use any of the User’s specific information systems shall require authorization from their respective department head and send it to the IT department.
+
+The level of access granted to each user (including server room) shall be based on business requirements only.
+
+The users will be required to acknowledge after reading and understanding the User's Acceptable Use Policy before receiving access to systems. 
+
+Respective information system owners or system custodians will maintain a formal review and record of all users registered to access the IT-specific internal information systems.
+
+Such information systems shall be reviewed per the defined frequencies as established, by the respective system owners to ensure redundant user IDs and accounts do not exist. 
+
+The system owner, or their designated representatives, is responsible for managing the entire user account lifecycle. This includes creation, deletion, and modification of accounts.
+
+The relevant process owner must approve any modifications to existing user access rights. Once approved, the same should communicate these changes to the relevant custodians for implementation. 
+
+User access rights will be reviewed periodically based on defined frequencies that consider the criticality and sensitivity of the applications, as outlined in relevant procedures. In addition, the reviews will occur after any change in a user's employment status, such as job responsibilities.
+
+The System Administration Team will send reports to functional units detailing usernames and access rights granted for their systems. Each functional unit is then responsible for verifying the accuracy of these rights and providing feedback to the IT department for any necessary actions.
+
+Necessary controls such as the removal of extra access rights shall be conducted in case of any ambiguity found during the review. 
+
+Removal of access rights shall be carried out as per section Responsibilities after termination or change of employment in this policy.
+
+Please refer: System Access Control Procedure
+
+Information Security in Supplier Relationships
+
+Heads of Departments who will be acquiring supplier services shall be responsible for initiating a risk assessment to identify potential risks to User Information Security because of service provisioning through a third party.
+
+The CISO shall establish a process for identifying and implementing information security requirements for all third-party vendors and service providers engaged by the User.
+
+This risk assessment should consider the following criteria at a minimum:
+
+The type of information or data processing functions or services to be accessed by the third party;
+
+The risk classification of the information or data processed by the systems that the third party will be working with; and
+
+Background information about the third party.
+
+Based on the risk assessment results, information security controls for mitigating the risks associated with the supplier’s access to the User’s assets shall be agreed upon with the supplier and documented in the form of an agreement. 
+
+Please refer: Service Level Management Procedure
+
+Addressing Information Security within Supplier Agreements
+
+Information security requirements, in addition to established business needs shall be incorporated to the formal procurement approval process. These information security requirements will comprehensively address the needs of all stakeholders involved.
+
+Supplier contracts must be consistent in all respects with User Information Security Policies and Procedures.
+
+Contracts with the supplier shall address the identified security requirements. Where the security functionality in a proposed product does not satisfy the specified requirement, then the risks introduced and associated controls shall be reconsidered, before purchasing the product.
+
+Where additional functionality supplied with a product causes additional security risks, these additional functionalities should be disabled or the proposed control structure should be reevaluated to determine if advantages can be gained from the enhanced functionality.
+
+The acquisition of new information systems necessitates a comprehensive evaluation process that incorporates the following critical security controls, at a minimum: 
+
+Logical controls
+
+Physical controls
+
+Auditing capabilities
+
+Logging mechanisms
+
+Supplier contracts should address information security to protect sensitive data.  
+
+The procedures shall be established to include the areas relevant to protect sensitive data, including but not limited to:  
+
+Clear expectations regarding service performance and data accessibility during disruptions.
+
+Provisions ensuring confidentiality, non-disclosure, and acceptable use of information processed by the supplier.
+
+A commitment to adhering to relevant data protection, intellectual property, and copyright laws.
+
+Guidelines for authorized access and usage of information, including restrictions where necessary.
+
+Defined procedures for managing security incidents, including notification and collaboration with the User.
+
+Requirements for supplier personnel to receive training on information security protocols and incident response procedures.
+
+The User's right to periodically review the supplier's information security controls and processes.
+
+A requirement for the supplier to provide regular reports on the effectiveness of their controls and address any identified security concerns.
+
+The supplier's commitment to adhering to the User's established security requirements.
+
+Provisions for maintaining service continuity in the event of disruptions.
+
+Please refer: Third-party Security Management Procedure
+
+Managing Information Security in the Information and Communication Technology (ICT) Supply Chain
+
+In certain circumstances User supplier may hire another subcontracting party to deliver the services required. In such a situation, it is the responsibility of the main supplier to indicate their supplier chain to the User before signing the agreements. 
+
+In such a situation User shall assess the risk of the supplier sub-contracting the services hence risk management plan should be devised accordingly. 
+
+The respective project manager shall validate the sub-contracting party also a known party and a verification of the vendor shall also be carried out.
+
+Apart from the conditions listed in the section Agreements, the following shall be considered for inclusion in supplier agreements concerning supply chain (suppliers of the supplier) security, as applicable:
+
+It is the responsibility of the supplier (whom the User is signing the agreement with) to ensure that the sub-contractors are aligning with the information security requirements of the User. This shall be stated in the agreement clearly and the supplier will be held responsible for any violations if occurred;
+
+A monitoring process on how the User will validate that the delivered information and communication technology products and services are adhering to stated conditions in the agreement; and
+
+Applicability of the privacy requirements, e.g., non-disclosure agreements (NDA), and right to audit for the sub-contractor.
+
+Monitoring, Review, and Change Management of Supplier Services
+
+Supplier services shall be monitored and reviewed on a timely basis by the asset owner or the nominated personnel by the asset owner.
+
+This should involve a service management relationship process between the User and the supplier, as applicable:
+
+Monitor service performance levels to verify adherence to the agreements; 
+
+Review service reports produced by the supplier and arrange regular progress meetings as required by the agreements; 
+
+Conduct audits of suppliers, in conjunction with a review of independent auditor’s reports, if available, and follow-up on issues identified; 
+
+Provide information about information security incidents and review this information as required by the agreements and any supporting guidelines and procedures; 
+
+Review supplier audit trails and records of information security events, operational problems, failures, tracing of faults and disruptions related to the service delivered; 
+
+Resolve and manage any identified problems; 
+
+Review information security aspects of the supplier’s relationships with its suppliers; and
+
+Ensure that the supplier maintains sufficient service capability together with workable plans designed to ensure that agreed service continuity levels are maintained following major service failures or disasters.
+
+Any changes to the contract shall be managed depending on the criticality of the service provisioning. 
+
+Changes shall undergo a risk assessment, considering the impact that the change would have on the existing service provisioning and information security posture. Risk treatment options should be planned accordingly and addressed in the revised agreements.
+
+Please refer: Service Level Management Procedure
+
+Information Security for Use of Cloud Services
+
+The CISO in coordination with the relevant stakeholders shall carry out a due diligence exercise covering information security, cyber security, and privacy requirements for cloud services obtained. This requirement shall consider prevailing legal and regulatory requirements for the same.
+
+The CISO, in collaboration with pertinent stakeholders, shall establish the necessary information security requirements governing the utilization of cloud services. These requirements will then be formally incorporated into the service level agreement to ensure adherence by the cloud service provider.
+
+In instances where existing agreements cannot be amended to incorporate the defined information security requirements, the CISO will be responsible for delineating appropriate control measures to mitigate any potential risks associated with the use of the cloud service.
+
+Please refer: Cloud Onboarding and Offboarding Procedure
+
+Information Security Incident Management Planning and Preparation
+
+A formal information security incident management process shall be established to manage information security incidents. 
+
+The information security incident management process should cover, including but not limited to:
+
+Identification and analysis of the root cause of the incident;
+
+Containment of the affected assets;
+
+Planning and implementation of corrective action to prevent recurrence, if necessary;
+
+Communication with those affected by or involved with recovery from the incident; and 
+
+Reporting the action(s) to the appropriate parties.
+
+Audit trails and similar evidence shall be collected and secured, as appropriate, for:
+
+Internal problem analysis;
+
+Forensic evidence about a potential breach of contract or regulatory requirement or in the event of civil or criminal proceedings; and
+
+Negotiating for compensation from software and service suppliers.
+
+Action to recover from security breaches and system failures shall be carefully and formally controlled. The defined procedure shall ensure that:
+
+Only identified and authorized personnel are allowed access to live systems and data;
+
+All emergency actions taken shall be in line with the approved change management policies and procedures and shall be documented in detail; and
+
+The integrity of business systems and controls is confirmed with minimal delay.
+
+Responsibilities of information security incident management shall be communicated to the involved parties. 
+
+The CISO shall ensure that information security incident management responsibilities are communicated to the relevant parties and understand the User’s priorities for handling information security incidents.
+
+Please refer: Information Security Incident Management Procedure
+
+Assessment of and Decision on Information Security Events
+
+Information security events shall be assessed and it shall be decided if such events are to be classified as information security incidents.
+
+The designated team(s)/personnel shall assess each information security event using the agreed information security event and incident classification scale and decide whether the event should be classified as an information security incident. Classification and prioritization of incidents help to identify the impact and extent of an incident. 
+
+Results of the assessment and decision shall be recorded in detail for future reference and verification and same shall be retained as per the statutory, legal, regulatory, and contractual requirements.
+
+Please refer: Information Security Incident Management Procedure
+
+Response to Information Security Incidents
+
+Information security incidents shall be responded to by the defined incident management process.
+
+Incident response plans will be methodically tailored to align with the established information security requirements of the User.
+
+Information security incidents shall be responded to by the designated personnel and other relevant persons of the User or third parties. 
+
+Please refer: Information Security Incident Management Procedure
+
+Learning from Information Security Incidents
+
+A comprehensive analysis of all data collected about each information security incident will be conducted to identify recurring trends and/or high-impact incidents. The findings of this analysis will subsequently be documented. 
+
+The post-incident review process will function as a continuous feedback mechanism to facilitate the ongoing enhancement of the User's incident response capabilities.
+
+Please refer: Information Security Incident Management Procedure
+
+Collection of Evidence
+
+The incident management procedure shall also define procedures for the identification, collection, acquisition, and preservation of information, which can serve as evidence.
+
+Please refer: Information Security Incident Management Procedure
+
+Information Security During Disruption
+
+The User's Information Technology Disaster Recovery Plan (IT DRP) and continuity plans will comprehensively integrate information security continuity aspects to ensure the secure restoration of critical business processes and technology infrastructure in the event of a disruption. 
+
+The CISO shall determine its requirements for information security and the continuity of information security management in adverse situations, e.g., during a crisis or disaster.
+
+According to the information security continuity requirements, the User should establish, document, implement, and maintain: 
+
+Information security controls within information security continuity or disaster recovery processes, procedures, and supporting systems and tools; 
+
+Processes, procedures, and implementation changes to maintain existing information security controls during an adverse situation; and
+
+Compensating controls for information security controls that cannot be maintained during an adverse situation.
+
+DRP testing shall also include the information security continuity testing and results shall be submitted to the relevant reporting bodies. 
+
+ICT Readiness for Business Continuity
+
+The Chief Information Officer (CIO) shall plan how to maintain/recover all critical IT infrastructure during a disaster/ crisis. 
+
+The CIO shall ensure that IT DRP shall be in line with the business continuity objectives of the User.
+
+The CIO shall ensure that this plan is in line with the business continuity plan(s).
+
+The ICT DR plan should be tested periodically to assess the effectiveness of the plan. 
+
+Legal, Statutory, Regulatory and Contractual Requirements
+
+The CISO shall maintain a list of legal, statutory, regulatory and contractual requirements applicable to the User regarding information security with the consultation of the User's relevant departments.
+
+All statutory, regulatory, and contractual obligations identified, shall be reviewed at least once a year for adherence and applicability. The results shall be used to update the policies, and processes as applicable. 
+
+All staff shall be made aware of the applicability of these legislative requirements, as applicable in their day-to-day work by the Human Resources department. 
+
+All third-party users and contractors shall be made aware of the applicability of these legislative requirements in their day-to-day work by the respective process owner with the help of the supplier point-of-contact(s) of the User. 
+
+The User requires strict adherence to all applicable laws, regulations, contractual agreements, and internal policies related to cryptography, to ensure the secure management of cryptographic keys. Whenever necessary, legal counsel will be consulted to guarantee comprehensive compliance with these requirements.  This commitment safeguards the User's cryptographic practices and fosters trust in our use of this critical security measure. 
+
+Intellectual Property Rights
+
+Compliance with legal restrictions shall be ensured on the use of material for which there may be intellectual property rights, such as copyrights, trademarks, etc. All legislative, contractual, or regulatory restrictions on the usage and copying of proprietary material shall be adhered to.
+
+The usage and copying of software products shall be restricted as per the terms and conditions of the licensing agreement. 
+
+An inventory of all software product licenses shall be maintained within the User. 
+
+The utilization of unlicensed software within the User's Information System is strictly prohibited.
+
+Please refer: Information Asset Management Procedure
+
+Protection of Records
+
+Important records shall be protected from possible loss, destruction, and tampering. 
+
+A record retention schedule shall be drawn up identifying essential record types and the period for which the records need to be retained depending upon the statutory, regulatory, or contractual requirements.
+
+Sensitive and personally identifiable information (PII) should be sorted for a minimum duration per the mentioned retention periods and business requirements. There should be a process to securely delete data when no longer needed.
+
+To ensure information protection, accessibility, and recoverability of user information, all users are to store their information (e.g., documents, files, data) on the designated shared drive.
+
+The print records shall be stored in a separate facility adequately protected by physical security and from environmental hazards. Adequate precautions shall be taken for magnetic storage media, technology obsolescence, and recovery of data-related issues.
+
+Privacy and Protection of Personally Identifiable Information
+
+The user possesses (hosted through servers) data about its staff and customers. Technical (e.g., system access) and administrative measures (e.g., NDAs) shall be implemented to protect personally identifiable information.
+
+Please refer: Privacy Policy
+
+Independent Review of Information Security
+
+The User's approach to managing information security and its implementation shall be independently reviewed at least annually or when significant changes to the security implementation occur.
+
+Such reviews shall be carried out by an internal/ external resource decided by ISC, which shall always, remain independent from implementation of the information security controls.
+
+The findings of all independent reviews will be documented and presented to the ISC for their review.
+
+Compliance with Policies, Rules, and Standards for Information Security
+
+CISO shall regularly review the compliance of security policies, and related documentation to ensure the User’s information security requirements are met.
+
+Documented Operating Procedures
+
+Relevant unit heads are responsible to document and maintain operational procedures for the business process. These shall be communicated to relevant stakeholders and always kept up to date.
+
+All critical information systems must have documented operating procedures.
+
+These operating procedures shall be maintained by the application/ information system custodian and authorized by the respective unit/department head.
+
+People Controls
+
+Screening
+
+The HR department shall carry out background checks for all staff before the commencement of their employment. 
+
+The HR department will maintain a centralized record of all reference checks conducted for new hires.  This record will be included in each employee's confidential personnel file.
+
+In addition to reference checks, the User may conduct more in-depth background investigations for positions that grant access to sensitive information or systems.  The scope and nature of these background checks will be determined based on the level of access and the potential risks associated with the position.
+
+To ensure the security of User operations, the User requires reasonable assurance that all third-party vendors and suppliers conduct adequate background checks on personnel assigned to projects of the User.
+
+Please refer: Human Resources Security Procedure
+
+Terms and Conditions of Employment
+
+Confidentiality or non-disclosure agreements from all staff, contract staff, contractors, and third-party users reflecting the User's need for the protection of information shall be obtained. Non-disclosure of information conditions is included in the standard employment contract with the relevant information security clauses.
+
+The information security responsibilities of end users shall be communicated through the employment contracts and end-user acceptable usage policy.
+
+Employment contracts shall include the “terms and conditions of employment”. The terms and conditions will include:
+
+Requirement in adherence to information security policies and processes of the User;
+
+Code of conduct and ethics whilst being employed; and
+
+Actions that will be taken if the employee violates any requirements stated in the employment contract or information security policies.
+
+Information Security Awareness, Education and Training
+
+The CISO, in collaboration with the HR department shall ensure that new joiners undergo mandatory information security training. 
+
+The CISO, in collaboration with the HR department shall ensure that new joiners undergo mandatory information security awareness sessions at least annually. 
+
+The CISO shall ensure that periodic information security awareness is provided to all User staff via multiple communication channels.
+
+The information security awareness program will equip employees with the knowledge to protect the User’s information and resources through a review of security policies, threats, regulations, controls, and proper use of information systems. 
+
+Information security awareness sessions will be designed to be interactive and promote active participation from attendees. This will include opportunities for feedback, allowing participants to share their insights. By incorporating feedback mechanisms, the User can continuously improve the content and delivery of these sessions, maximizing their effectiveness. Attendance records will be maintained for each session to track participation. 
+
+Disciplinary Process
+
+All suspected violations of the User's Information Security Policies should be reported promptly. 
+
+Suspected information security policy violations shall be promptly escalated to the unit head and department head accordingly. The CISO will be notified for escalation as needed based on severity, with HR taking appropriate disciplinary action. 
+
+Non-compliance with the policies can result in warnings, or disciplinary proceedings extending to termination of service.
+
+A formal disciplinary process shall be initiated against staff violating laid down information security policies and procedures or perpetrating security breaches as per the User’s HR disciplinary procedure and records of these shall be kept in the personal file.
+
+Please refer: HR Disciplinary Procedure
+
+Responsibilities After Termination or Change of Employment
+
+The HR department shall implement a formal exit process for all User staff, which includes asset return, access revocation, exit interview, etc. The HR department shall maintain adequate records of the entire process.
+
+The HR department, in collaboration with the departing employee and relevant department(s), will perform the exit processes. Upon completion, HR will transmit the departing employee's information to the relevant department(s) to initiate account deactivation and asset return procedures.
+
+During the exit interview process, departing personnel will be explicitly reminded of their continuing obligations under all confidentiality agreements that have been signed with the User. This reminder will emphasize that no information obtained during their employment may be disclosed after their departure.
+
+The User maintains a strict access control standard, requiring immediate revocation of access rights for staff, contract staff, and service providers upon termination or modification of their employment status. 
+
+Please refer: Human Resources Security Procedure
+
+Confidentiality or Non-Disclosure Agreements
+
+Confidentiality agreements shall be signed between parties where any sensitive User information is exchanged.
+
+The User conducts periodic reviews of non-disclosure agreements to identify and address potential risks and necessary changes.
+
+Remote Working
+
+The User shall establish and implement appropriate security measures associated with the evolving information security risks related to remote working.
+
+The User maintains strict control over access to its information systems by contractors and vendors. To ensure information security, contractors and vendors must strictly comply with all terms and conditions outlined within the agreement related to information security protocols. 
+
+Please refer: System Access Control Procedure
+
+Information Security Event Reporting
+
+All User staff shall report any suspected information security events to the designated secure mail and via designated channels promptly.
+
+Types of information security incidents that may include, but are not limited to, the following:
+
+Unauthorized access to User information processing facilities;
+
+Misuse of information assets;
+
+Unauthorized disclosure of information;
+
+Falsification of information;
+
+Malicious code and hacker intrusion;
+
+Destruction and damage to information assets;
+
+Theft/loss/misplacing of information, computer equipment, or information services;
+
+Unavailability of critical information assets; 
+
+Installation of equipment not authorized by the User; and
+
+Complaint by a customer or a third party.
+
+Upon receiving a notification of a potential information security event, the CISO shall initiate a prompt assessment to determine its nature and severity. If the event is classified as an incident, the defined incident management process will be immediately activated. 
+
+The defined process shall include identifying an information security incident, reporting methods, incident classification, escalation matrix, and incident management.
+
+Staff and third-party POCs shall also report any security weaknesses related to systems and services to the information security incident reporting channels to prevent such weakness from converting into an Information Security Incident.
+
+The CISO shall provide information security awareness to the users on identifying information security events and reporting such events to the appropriate parties.
+
+Please refer: Information Security Incident Management Procedure
+
+
+
+Physical Controls
+
+Physical Security Perimeters
+
+All information processing facilities must have a well-defined perimeter and additional controls shall be in place to secure critical or sensitive information.
+
+Please refer: Physical and Environmental Security Procedure
+
+Physical Entry
+
+Access to sensitive information processing facilities must be strictly controlled. 
+
+Access control mechanisms (e.g., Access card, Biometrics) must be implemented to restrict access to only authorized personnel. 
+
+Delivery and loading areas, as well as other publicly accessible areas shall be appropriately defined, protected, and monitored.
+
+Please refer: Physical and Environmental Security Procedure
+
+Securing Offices, Rooms, and Facilities
+
+All designated secure areas of the User must be equipped with appropriate physical access controls that meet strict physical security standards. These controls must be resistant to forcible entry attempts to safeguard sensitive information and assets. 
+
+Access to secure areas will be granted on a least privilege basis, considering only the specific business needs of authorized personnel or third parties.  Approval for all access requests must be obtained from the relevant Business Unit Head.  
+
+To identify and control access to restricted areas, the User requires prominent signage at all entrances to these secure zones.  These signs will display a clear message, such as "Authorized Personnel Only," to deter unauthorized entry and raise security awareness. 
+
+The User requires clear and conspicuous emergency signage throughout all secure areas, to ensure the safety of personnel in the event of an emergency. 
+
+All secure areas within the User will be designed and constructed to minimize visibility and identification from outside the secure zone, to enhance physical security and deter potential intrusion attempts. 
+
+The User utilizes strategically placed video surveillance cameras to continuously monitor all designated secure areas.
+
+The User will establish a comprehensive process for managing visitor and third-party access to User offices, rooms, and facilities.
+
+Please refer: Physical and Environmental Security Procedure 
+
+Physical Security Monitoring
+
+The User shall ensure that the premises are continuously monitored for unauthorized physical access through technical and process controls.
+
+Please refer: Physical and Environmental Security Procedure
+
+Protection Against Physical and Environmental Threats
+
+Physical safety of personnel must take precedence in any circumstance, and must not be compromised in achieving any other policy objectives.
+
+The User must adhere to all health and safety rules and regulations imposed by the Government and any other applicable regulatory authorities.
+
+Manned security points shall be implemented at sensitive information processing facility area entry points, where possible. Appropriate monitoring systems shall be implemented in such facilities.
+
+Appropriate measures shall be taken to safeguard information and information assets from natural and manmade disasters.
+
+Physical security control effectiveness will be reviewed in a defined frequency for each functioning control as per the directives of the Head of Security.
+
+Please refer: Physical and Environmental Security Procedure
+
+Working in Secure Areas
+
+All User staff assigned to work within designated sensitive information processing facilities will receive guidelines to equip them with the necessary knowledge and procedures to safeguard critical User information and assets. 
+
+All visitors working in sensitive information processing facilities must be under the supervision of a person with authorization to access such facilities. This is especially applicable for maintenance and cleaning work carried out within sensitive information processing facilities by third parties.
+
+Vacant sensitive information processing facilities must be locked and periodically checked by authorized personnel.
+
+No photographic, video, audio, or other recording equipment should be allowed into sensitive information processing facilities without obtaining authorization from the respective unit head of that specific facility.
+
+Please refer: Physical and Environmental Security Procedure
+
+Clear Desk and Clear Screen Policy
+
+Documents containing confidential User information should be stored in a safe and secure place. 
+
+Computer media like CDs, tapes, USB storage devices, etc. containing confidential information should not be left unattended. 
+
+Computer terminals and printers should not be left logged on, when unattended. Key locks, power-on, screensaver passwords, or other controls will be used to protect them when not in use.
+
+Disposal of paper documents and storage media shall follow the approved guidelines.
+
+Please refer: Information Asset Management Procedure
+
+Equipment Siting and Protection
+
+Network devices such as routers, servers, network cables, switches, and hubs must be placed in a secure area that protects against unauthorized or unnecessary access.
+
+All data storage devices and backup equipment must be kept in designated sensitive information processing facilities.
+
+Please refer: Physical and Environmental Security Procedure
+
+Security of Assets Off-Premises
+
+User shall ensure that storage media containing User information will only be sent off premises (outside User premises) with appropriate approvals.
+
+The confidentiality and integrity of any information of assets that are to be sent off-site for repairs shall be ensured. The entire data available on the equipment shall be backed up on a device and entirely removed from the equipment. All sensitive data shall be erased before sending for repairs.
+
+Information asset users of user-owned mobile devices (e.g., smartphones, laptops, and tablet PCs) shall ensure the physical safety of such assets in public places (e.g., airports and hotels). 
+
+Any add-on hardware components connected to the user-owned mobile devices shall be protected from theft and damage.
+
+Please refer: Information Asset Management Procedure
+
+Storage Media
+
+Use of removable media (e.g., CDs, and USB storage) is given only to authorized personnel. Formal requests to procure such media shall be made to the CIO.
+
+Movement of media containing information shall be supported by a suitable authorization process. 
+
+While transporting information media to another location, care shall be taken to protect the media from damage, and unauthorized modification. 
+
+Equipment used to support business activities outside the User must be subject to the same type of management authorization and security protection as that of on-site equipment.
+
+A formal process shall be in place to govern and authorize, the removal of IT or technical equipment that holds information.
+
+Removable media must be stored in a safe and secure environment following the recommended security guidelines. Aspects such as temperature, humidity, magnetic fields, and physical access controls must be considered.
+
+Removable media with User data must be handled only by authorized personnel who have been given prior approval from the CIO. The CIO is responsible for ensuring that only authorized personnel handle the relevant removable media.
+
+Removal media that becomes unusable or has reached end-of-life, shall be disposed of safely and securely to ensure confidentiality, and prevent recovery of disposed information.
+
+Please refer: Media Handling and Disposal Procedure
+
+Supporting Utilities
+
+Adequate mechanisms shall be implemented to protect equipment from power failures and other disruptions caused by failures in supporting utilities. (e.g., Uninterrupted Power Systems and Generators).
+
+Cabling Security
+
+Network and power cabling should be protected and secured from unauthorized interception and damage.
+
+A network cabling diagram must be maintained for all premises of the User covering all data networks of the User.
+
+Cabling and equipment within the User's facilities will strictly adhere to a consistent labeling standard.
+
+Equipment Maintenance
+
+Equipment maintenance shall be conducted as per vendor specifications and service intervals.
+
+Equipment maintenance shall be carried out by authorized personnel with the necessary technical competency.
+
+Records of equipment maintenance (e.g., preventive, breakdown) shall be kept, along with the necessary documentation. The records should include the names and identification of the personnel who took part in the maintenance routine.
+
+Please refer: Performance, Availability and Capacity Management Procedure
+
+Secure Disposal or Re-Use of Equipment
+
+Before disposal, all equipment containing storage media will undergo a verification process to ensure all sensitive data has been securely erased. This procedure adheres to the guidelines outlined in the section “Storage Media”, ensuring data confidentiality, and preventing unauthorized recovery of disposed information.
+
+Please refer: Media Handling and Disposal Procedure
+
+
+
+Technological Controls
+
+User Endpoint Devices
+
+Appropriate security measures such as password-protected screen savers and/or screen or key locks, and automated termination of active sessions shall be adopted to protect the unattended equipment. 
+
+Equipment (e.g., personal computers, servers, terminals, and other devices) shall be protected from unauthorized use and/or access when unattended.
+
+Privileged Access Rights
+
+The privileges associated with each information system (e.g., for each operating system or application) and assigned to each user shall be identified.
+
+Privileges shall be allocated to individuals on "need-to-use" and “need-to-know” basis.
+
+All privileged access shall be logged and reviewed as appropriate according to the relevant statutory, regulatory, legal, and contractual requirements. 
+
+Please refer: System Access Control Procedure
+
+Information Access Restriction
+
+Access to applications, systems, and information shall be restricted to authorized users on a “need-to-use" and “need-to-know” basis.
+
+Access to source code
+
+Access to the source code, development tools, and software libraries shall be restricted to authorized users to prevent unauthorized access, and unauthorized modification, maintain code integrity, and protect intellectual property. 
+
+Please refer: System Access Control Procedure
+
+Secure authentication
+
+A general notice or warning shall be displayed for end-user devices, specifying that the devices shall be accessed only by authorized users.
+
+Secret authentication information (e.g., password, PIN, OTP), shall be masked while being entered into the systems.
+
+All users shall be required to keep personal secret authentication information confidential.
+
+The exchange of temporary secret authentication information shall be carried out securely. 
+
+All passwords shall be generated and used as per the formal password management practices of the User. 
+
+Default vendor secret authentication information shall be changed or disabled before migration into the production environment.
+
+Please refer: Password Management Procedure
+
+Capacity Management
+
+Capacity management shall be carried out by respective unit heads for their information assets considering the past system utilization and anticipated future capacity requirements. 
+
+The performance of information processing facilities shall be monitored.
+
+The performance monitoring reports shall be analyzed and any bottlenecks shall be identified. 
+
+For each new and ongoing activity, capacity requirements shall be identified. System tuning and monitoring shall be carried out to ensure and, where necessary, improve the availability and efficiency of systems.
+
+Please refer: Performance, Availability and Capacity Management Procedure
+
+Protection Against Malware
+
+Appropriate controls (both technical and operational) shall be implanted to avoid/ minimize impact on information assets from malicious activities by the IT department.
+
+Appropriate controls shall be implemented to identify and alert malicious activities in the system and reporting will be in–line with the formalized and approved information security incident management procedure.
+
+Please refer: Anti-Malware and Endpoint Protection Procedure
+
+Management of Technical Vulnerabilities
+
+Business critical applications and systems shall be reviewed and tested to ensure that there is no adverse impact on the User operations or security of those applications or operating systems.
+
+Adequate responsibilities shall be established within the User for implementing and monitoring vulnerabilities and vendor’s release of patches and fixes.
+
+The Vulnerability Management Team shall establish a technical vulnerability management process with defined frequencies and a scope. These will include but not be limited to:
+
+Penetration testing for all critical information systems;
+
+Vulnerability Assessments for all information systems;
+
+The Information System’s exposure to such vulnerabilities shall be evaluated, and appropriate countermeasures will be defined and implemented promptly, to address the associated risks.
+
+The results of vulnerability management activities shall be formally reported to the ISC through the established Leadership Team.
+
+Information systems including business application and IT infrastructure assets shall be periodically reviewed to ensure compliance to the policies stated in this policy and any applicable standard.
+
+All system components directly associated with the User data environment must be securely hardened and configured with all necessary and appropriate patches and system updates to prevent the exploitation or disruption of mission-critical services. All patch releases will follow a defined process for patch deployment that includes assessing the risk, testing, scheduling, installing, and verifying.
+
+Please refer: Vulnerability Management Procedure
+
+Configuration Management
+
+The IT department shall ensure that all critical network and server infrastructures are reviewed independently based on the best practices. 
+
+The review should be recorded and a log should be maintained of all configuration changes for all critical network and server infrastructure.
+
+The IT department shall document and maintain secure configuration for different technologies that are in sure and ensure the systems are configured according to the same. 
+
+The review should be recorded and a log should be maintained of all configuration changes for all critical network and server infrastructure.
+
+Any changes to the existing configuration of critical network, server, and application infrastructures shall follow the existing change management process. 
+
+Information Deletion
+
+Sensitive information should be deleted when it is no longer required in a secure method. The information must be deleted in a secure method and the results of deletion must be recorded for evidence of the information deletion.
+
+Data Masking
+
+Based on the legal and regulatory requirements or any other contractual obligations, critical data must be masked. If any sensitive information is being used in any information system, appropriate masking strategies shall be used to prevent information disclosure.
+
+Data Leakage Prevention
+
+Appropriate data leakage prevention strategies must be developed and maintained according to the IT department’s requirements.
+
+Information Backup
+
+System custodians shall be responsible for maintaining a defined backup plan for each system under their purview. This backup plan shall cover the following, at a minimum: 
+
+Frequency of the backup;
+
+Backup type (full/incremental);
+
+Backup medium; 
+
+Backup transfer methods; 
+
+Backup responsibilities;
+
+Backup restoration testing intervals;
+
+Security requirements; and
+
+Onsite/offsite backup requirements
+
+Once the backup plan is defined, it shall be approved by the CIO. Subsequently plan shall be implemented and compliance checks shall be carried out by the management periodically, to check adherence.
+
+Please refer: Backup and Recovery Procedure
+
+Redundancy of information processing facilities
+
+The IT department shall implement redundancy solutions for business-critical information assets to ensure continued services.
+
+Please refer: Performance, Availability and Capacity Management Procedure
+
+Logging
+
+Information system owners shall maintain operational and maintenance logs of all activities.
+
+The logging shall be automated as far as possible. Implement automatic recording of logs wherever feasible, as it is useful to maintain the integrity of the logged information. Logs shall include but not be limited to; 
+
+Date, time, and other details of key events, e.g., log-on and log-off
+
+Records of successful and rejected system access attempts
+
+Changes to system configurations
+
+Use of privileges
+
+Information system owners shall review the logs periodically to initiate timely actions for system or network errors. 
+
+Information system owners shall monitor the use of information systems to safeguard the information from unauthorized activities. 
+
+The level of monitoring shall be determined by the criticality of individual systems. 
+
+Logs shall be protected from unauthorized access and changes.
+
+The log retention period shall be determined based on business needs, and legal, statutory, and contractual obligations.
+
+All activities of the system administrator/system operator shall be logged and reviewed according to the information access control procedures.
+
+Please refer: Log Management Procedure
+
+Monitoring Activities
+
+The IT department shall ensure that all critical networks, servers, and application infrastructure are monitored for anomalous behavior and appropriate actions should be taken to evaluate potential information security/ cyber security incidents.
+
+Clock Synchronization
+
+Clocks of all the systems throughout the User shall be synchronized with an accurate time source.  
+
+Use of Privileged Utility Programs
+
+Most operating systems have one or more system utility programs and commands that might be capable of overriding system and application controls. The use of such critical system utilities and Operating System (OS) commands shall be tightly controlled by not allowing privileged access to the OS to users who do not need it.
+
+Installation of Software on Operational Systems
+
+Appropriate procedures shall be in place to control the installation of software. 
+
+Updates to operational software, applications, and program libraries shall only be performed by appropriately trained personnel following management authorization.
+
+Installation of software will be carried out by the IT department only. 
+
+The IT department shall maintain an approved list of software, which is approved by the CIO.
+
+Network Security
+
+Appropriate logical and physical security measures and features shall be implemented to protect the network.
+
+Network and system administrators must establish appropriate controls to prevent unauthorized access that could impact critical business information assets within the network and connected services.
+
+Controls must be implemented to protect connected systems and to safeguard the confidentiality and integrity of critical business information assets that pass over public networks.
+
+Appropriate network security requirements must be covered by the Service Level Agreements (SLA) with third parties.
+
+Please refer: System Access Control Procedure
+
+Security of Network Services
+
+User information communication networks and services shall be appropriately secured, and not to divulge any sensitive information to unauthorized parties.
+
+Please refer: System Access Control Procedure
+
+Segregation in Networks
+
+The User shall segregate the networks to prevent unauthorized access.
+
+Please refer: System Access Control Procedure
+
+Web filtering
+
+Access to malicious / unauthorized websites shall be blocked from the corporate network. Downloading from unverified or untrusted websites shall be restricted.
+
+Use of Cryptography
+
+Based on the business need, cryptographic controls shall be identified and implemented to provide the appropriate level of protection to information and information systems.
+
+The encryption techniques shall be identified as agreed upon and applied before implementing them in the User. 
+
+The cryptographic algorithms used shall be suitable for the business processes . 
+
+The key length shall be appropriate for the security requirements of information that will be protected, and the solutions implemented shall be consistent throughout the User. 
+
+Adequate processes or procedures on the use of cryptographic controls for the protection of information shall be developed and implemented. When developing the procedures or process, consideration shall be given to:
+
+Approach towards the use of cryptographic controls across the User;
+
+Rules under which the business information is protected;
+
+Required level of protection be identified after adequate risk assessment;
+
+Required methods of protection of cryptographic keys and recovery methods in case of loss or damage to those keys; 
+
+Roles and responsibilities of the personnel for implementation, management, and generation of keys; and
+
+Relevant legislative requirements shall be considered while using digital signatures.
+
+A key management system shall be developed on an agreed set of standards, procedures, and methods to support the use of cryptographic techniques.
+
+All cryptographic keys shall be protected against modification, loss, destruction, and unauthorized disclosure. A process or procedure shall be put in place for:
+
+Generating keys for different systems and applications;
+
+Generating and obtaining public key certificates;
+
+Distribution of keys to the intended users;
+
+Storing and archiving or back-up of the keys;
+
+Changing or updating the rules on keys when there is a need;
+
+Handling compromised keys while they are in transit or storage;
+
+Recovery of damaged/corrupted or lost keys for recovery of encrypted business information; and
+
+Effective management of the use of cryptographic key techniques during its life cycle.
+
+The key management system shall protect the cryptographic keys according to their use, the management methods that support the handling and use of keys as required by the business processes for which these controls will be used. 
+
+The requirements for key management shall be different depending on which cryptographic technique, the secret or public key technique will be used, and what type of key, public, or private is considered. 
+
+The protection of secret and private cryptographic keys is different from the protection necessary for public keys.  When defining a key management system, these protection requirements shall be analyzed and appropriate protection shall be in place before the keys are generated and used
+
+Regulation of cryptographic controls shall apply to rules, regulations, relevant agreements, and laws shall be complied with while using cryptographic keys within the User. Legal advice shall be obtained wherever required to meet these requirements. 
+
+Please refer: Cryptographic and Key Management Procedure
+
+Secure Development Life Cycle
+
+The IT department shall establish and appropriately protect secure development environments for system development and integration efforts that cover the entire system development lifecycle. 
+
+Please refer: Secure Development Lifecycle Procedure
+
+Application Security Requirements
+
+Any application services that will be hosted on public servers or communication involved in passing information over public networks shall undergo thorough vulnerability assessments, penetration testing, and quality assurance to ensure the adequacy of controls to mitigate threats applicable to such applications.
+
+Internal and external software development teams are responsible for the remediation of identified vulnerabilities.
+
+IT department shall ensure information involved in application service transactions is protected using adequate controls to prevent incomplete transmission, misrouting, unauthorized message alteration, unauthorized disclosure, unauthorized message duplication, or replay. 
+
+Secure System Architecture and Engineering Principles
+
+Secure system architecture and engineering principles are foundational to developing robust and secure IT systems. IT department develops processes with the key principles when designing and implementing secure system architecture such as Least Privilege, Separation of Duties, Secure Coding Practices, Secure Configuration Management, and Auditing and Monitoring.
+
+Secure Coding
+
+The IT department shall ensure that the secure coding best practices shall be defined by the CISO. The secure coding best practices shall be integrated into the software development process.
+
+The IT department shall ensure that all outsourced development follows the secure coding best practices and this shall be incorporated into the outsourced agreements as a requirement. 
+
+Security Testing in Development and Acceptance
+
+All software changes shall be documented and approved by authorized personnel.
+
+All modifications to software packages including version upgrades shall be strictly controlled with approval by authorized personnel.
+
+For all the new information systems, upgrades to existing systems, or new versions, acceptance criteria shall be clearly defined before testing and shall be approved by the respective risk owners.
+
+The system shall not be allowed to be released to production until the testing is complete and the user sign-off off obtained for all the test results.
+
+The CISO shall be consulted to define the criteria relating to information security. 
+
+A verification criteria shall be prepared for parameters to be incorporated into the acceptance test. The acceptance criteria can be based on process requirements and/or user requirements. These activities shall be documented. 
+
+Outsourced Development
+
+Wherever the software development is outsourced, the development shall be supervised, monitored and the following points shall be considered: 
+
+Licensing arrangements, code ownership, and intellectual property rights; 
+
+Certification of the quality and accuracy of the work carried out;
+
+Escrow arrangements in the event of failure of the third party; 
+
+Rights of access for audit of the quality and accuracy of work performed; 
+
+Contractual requirements for quality of code; and 
+
+Testing before installation to detect backdoors or malicious codes.
+
+Separation of Development, Test, and Production Environments
+
+Development, testing, and operational facilities shall be separated to reduce the risks from unauthorized access or (inadvertent) changes to the operational systems where applicable. 
+
+Rules for the transfer of software from development to operational status shall be defined and documented.
+
+Users shall use different user profiles for operational and test systems, menus shall display appropriate identification messages to reduce the risk of error, and sensitive data shall not be copied into the test system environment.
+
+The IT department shall establish and appropriately protect secure development environments for system development and integration efforts that cover the entire system development lifecycle. 
+
+Change Management
+
+Formal management responsibilities and procedures shall be in place to ensure satisfactory control of all changes to equipment, operating systems, application software, and procedures required to be followed.
+
+To minimize the risk during system development and maintenance, the implementation of changes shall be controlled through a formalized and approved change and release management procedure.
+
+Adequate risk analysis, analysis of impacts of those changes affecting the systems, and mitigating the risks arising out of such changes shall be documented and records of change implementation be maintained.
+
+Business-critical applications and systems shall be reviewed and tested to ensure that there is no adverse impact on the user operations or security of those applications or operating systems, to minimize the risks that could arise from system changes. 
+
+Adequate responsibilities shall be established within the User for implementing and monitoring vulnerabilities and vendor’s release of patches and fixes. 
+
+Modifications to purchased software shall be restricted and if required shall be implemented through the established change management procedures.
+
+Please refer: Change and Release Management Procedure
+
+Test Information
+
+The use of operational databases containing personal information or any other sensitive information for testing purposes shall be avoided.
+
+The following shall be applied to protect operational data when used for testing purposes;
+
+The access control procedures which apply to the production environment, shall also apply to the testing environment (test application systems)
+
+The authorization procedure shall be followed for each time whenever operational information is copied to test application system
+
+In case of sensitive data is used it should be sanitized to prevent loss of confidentiality.
+
+The operation/production data shall be erased after its use from the testing application system; and
+
+Logs of production system data copying to testing systems shall be maintained.
+
+Please refer: System Access Control Procedure
+
+Protection of Information Systems During Audit Testing
+
+Access to specialized information systems audit software shall be authorized by the CISO.
+
+The audit testing needs to be carried out with read-only access in the production environment of the staging environment.
+
+Audit tools shall be adequately protected from tampering and modifications. These tools shall have restricted access and auditee access to these tools will be prohibited.
+
+Wherever a third party is assigned to perform the audit, risks from misuse of these tools shall be appropriately addressed ahead and necessary approvals shall be sought before performing the system audits.
+

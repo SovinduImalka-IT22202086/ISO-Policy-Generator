@@ -1,0 +1,28 @@
+[
+  {
+    "id": "rec_1759480605194",
+    "org_id": "dev-org",
+    "response_id": "r_test_123",
+    "recommendations": [
+      {
+        "control_id": "A.5.1.1",
+        "control": "Information Security Policy",
+        "score": 0.95,
+        "priority": "high"
+      },
+      {
+        "control_id": "A.8.2.1",
+        "control": "Information Classification",
+        "score": 0.92,
+        "priority": "high"
+      },
+      {
+        "control_id": "A.9.2.2",
+        "control": "User Access Provisioning",
+        "score": 0.82,
+        "priority": "medium"
+      }
+    ],
+    "createdAt": "2025-10-03T08:36:45.194Z"
+  }
+]

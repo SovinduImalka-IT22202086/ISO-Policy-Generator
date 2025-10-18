@@ -1,0 +1,972 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-011-Information Assets Management Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-011-Information Assets Management Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	2
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	3
+
+3	Definition	3
+
+4	Asset Inventory	4
+
+5	Intellectual Property Rights (IPR) protection	5
+
+6	Asset Management Roles and Responsibilities	5
+
+6.1	Information Asset Owner	5
+
+6.2	Information Asset Custodian	6
+
+6.3	Information Asset User	6
+
+7	Information Asset Classification	7
+
+7.1	Assessing the information asset classification	8
+
+7.2	Assessing the sensitivity classification of assets	8
+
+7.3	Application of Classification	10
+
+7.4	Classification Labelling	10
+
+7.5	Implementation Considerations	11
+
+7.6	Reassessing Information Assets Classification	12
+
+7.7	Declassification/Downgrading Information Assets	12
+
+8	Access to Sensitive Information	12
+
+9	P(Company name)licly Available Information	13
+
+10	Addressing Security when Dealing with Customers	13
+
+11	Information Handling	13
+
+11.1	Storage and Transfer of Confidential Information	13
+
+12	Clear Desk and Clear Screen Policy	15
+
+
+
+Purpose
+
+This process aims to achieve and maintain appropriate protection of User assets related to the scope mentioned below at (Company name), (hereafter referred to as “User"). This process also ensures that information receives an appropriate level of protection. The information asset classification scheme and associated guidelines shall consider the following:
+
+The impact of a security breach;
+
+The type of information asset (hardware, software, information systems, and other information resources);
+
+The criticality of the information asset to the User;
+
+The information asset value is based on confidentiality, integrity, and availability; 
+
+Methods of handling the information asset (storage, transmission, processing, and destruction);
+
+To ensure that there is no unauthorized disclosure of sensitive information (e.g., Sensitive client information, sensitive passwords);
+
+To prevent over or under-engineering of security controls, thereby reducing potential operational over-expenditures and unnecessary stress on User resources;
+
+To restrict unauthorized modification of data; and
+
+To improve the enforcement of the access control policy.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO. 
+
+Scope 
+
+This asset classification scheme applies to all information assets within the User’s Information Security Management System (ISMS) scope and boundaries, whether stored or transmitted (inside or outside User premises, in physical or digital form), which is in the possession or under the control of the User. Confidential information entrusted to the User by its customers, suppliers, business partners, and others shall be protected with an appropriate information classification scheme per the contractual agreement (confidentiality or non-disclosure agreement) with the involved party. The information of the User shall be consistently protected throughout its life cycle, from its origination to its destruction. 
+
+
+
+Definition
+
+Information
+
+Information is an asset that, like other important business assets, is critical to a User's operations and thus must be adequately protected. Information can be stored in a variety of formats, including digital (e.g., data files stored on electronic or optical media), material (e.g., paper), and unrepresented information in the form of employee knowledge. Information can be transmitted through a variety of means, including courier, electronic, and verbal communication. Information, regardless of its form or mode of transmission, requires appropriate protection.
+
+Information Asset (Asset)
+
+Any information that has value to the User.
+
+Sensitive Information
+
+Data must be protected from unauthorized access.
+
+Information security
+
+Preservation of confidentiality, integrity, and availability of information; in addition, other properties, such as authenticity, accountability, non-repudiation, and reliability can also be involved.
+
+Confidentiality
+
+The property that information is not made available or disclosed to unauthorized individuals, entities, or procedures.
+
+Integrity
+
+The property of safeguarding the accuracy and completeness of assets.
+
+Availability
+
+The property of ensuring data is fully available at the point in time or period requirements by its authorized users.
+
+Digital Data
+
+Nontangible information assets. (Digital documents)
+
+Physical assets
+
+Tangible information assets. (Paper documents, backup tapes, etc.)
+
+Human Assets
+
+Human Resources is the most asset to any User.
+
+CIA
+
+Confidentiality, Integrity, and Availability.
+
+
+
+Asset Inventory
+
+All information assets, software, applications, hardware, softcopy or hardcopy documents, services, and people shall be recorded and maintained in the inventory.
+
+Senior Management appoints one person from each section of the IT department (e.g.: IT operations, IT Infrastructure, Application Development, and Support, Digital Transformation, etc.) to maintain the asset inventory for that section. 
+
+The respective department head will assign a designated owner for each asset. 
+
+The respective information asset owner will record the asset in the asset inventory. 
+
+The information asset owner will value and classify the asset based on the CIA value and Classification Level.
+
+Each information asset identifies the type of data the asset is exposed to:
+
+P(Company name)lic data
+
+
+
+Data that is freely available to everyone to use and rep(Company name)lish without any restriction.
+
+Customer data
+
+
+
+Any non-p(Company name)lic data relating to a past, existing, or potential customer. However, de-identified customer data need not be considered customer data.
+
+De-identified customer data
+
+
+
+Intentionally altered customer data that cannot be used alone or in combination with 
+
+any other data to identify the customer to whom the data was originally related.
+
+Confidential non-customer data
+
+
+
+Any non-p(Company name)lic data that does not fall within the definition of customer data and can cause significant financial or reputational loss if used maliciously or leaked, including the licensed User’s financial transactions, s(Company name)missions to the Board of Directors and management, sensitive employee data, and any other data as determined by the licensed User
+
+
+
+Assets will be given a value and classification level based on Section 8.
+
+Physical assets (hardware devices, hardcopy documents, etc.) shall be labeled according to the classification, which identifies the asset in the asset inventory. 
+
+The respective asset owners shall be responsible for maintaining and updating the asset inventory of the assets they own. 
+
+Asset Inventory shall be reviewed annually for updates, by all the respective Information Security Coordinators and asset owners. 
+
+Asset inventory review should take into consideration the following:
+
+Verification of asset numbers in the asset inventory to ensure asset numbers are aligned with the User Asset naming guidelines; and
+
+Validating the asset value and classification of the assets.
+
+
+
+Intellectual Property Rights (IPR) protection
+
+In the case of software where intellectual property rights are to be protected:
+
+The asset owner shall ensure that the maximum number of users permitted is not exceeded. Asset custodian shall support the asset owner in this process. 
+
+Control measures and documented procedures should be followed to ensure the integrity of intellectual property. 
+
+All regulatory requirements on intellectual property rights shall be reviewed by the Chief Information Security Officer (CISO) and approved by the Board of Directors, to which this provision applies. This may be applicable in cases of regulations, or contractual agreements with clients and vendors are in place. 
+
+All software must be genuine and properly licensed when purchased as applicable. Users must strictly abide by the copyright laws and restrictions detailed by the software manufacturer and country legislations. 
+
+Users are not allowed to install any software that is not included in the “Approved software list” without prior approval from the CISO. Permission shall be granted after considering the business requirement of using such software. 
+
+Periodic reviews of software usage on User PCs, laptops, servers, and other devices shall be performed to ensure all computer resources comply with the “Approved software list” and licensing agreements. These reviews will be carried out by a designated team using appropriate tools. 
+
+All software found in violation shall be removed immediately. Parties responsible for loading and/or using non-compliant software shall be s(Company name)ject to disciplinary actions according to Human Resources Disciplinary procedures.
+
+Asset Management Roles and Responsibilities
+
+Information Asset Owner
+
+All information assets require an Information asset owner. Accountability for assets helps to ensure that appropriate protection is maintained; responsibility for the maintenance of appropriate controls should be assigned or delegated; accountability remains with the Information asset owner
+
+An Information asset owner can legitimately make decisions about the risks associated with the use of an information asset.
+
+Responsibilities of the Information asset owner include:
+
+Ensure a Security Risk Analysis is conducted and assign an initial information classification based on Section 8 in this procedure, periodically review the classification to ensure it still meets business needs, determine acceptable levels of risk for the information, and ensure, in conjunction with Custodian, that security controls are in place commensurate with the classification;
+
+Review and ensure appropriate access rights for various types of users associated with information assets they own are current; 
+
+Determine requirements for security, access criteria, user training, retention (aligned with business requirements), disposal, emergency changes, incident handling, and backups for the information assets they own; and
+
+The owner of the information asset shall identify/approve the controls to be implemented to provide appropriate protection to the asset. In addition, the asset owner should annually review the access control policies and classification processes. The owner of the information asset is accountable for the security of the information asset.
+
+The following guidelines shall be followed by the information asset owners during the classification of data:
+
+Each information asset owner should classify the data into the categories as per the section;  
+
+Each information asset owner should review the information, which needs to be archived and deleted. The information asset owner should ensure that the applicable data is archived/ deleted appropriately;
+
+Information assets owners will ensure that the User users are familiar with information assets usage rules and that the assets are used for business purposes only; and
+
+Any changes needed to the assets must be reported to the IT Department.
+
+
+
+Information Asset Custodian
+
+All data must be kept secure by the level of protection specified by the Information asset owners, whether on User premises, in transit, or at off-site locations.
+
+An Information Custodian is the delegate of the Information asset owner.
+
+Responsibilities of information custodians include:
+
+Work with the Information asset owner to conduct a security risk analysis for information assets or when there is any change to the security of existing assets;
+
+Implement the controls specified by the Information asset owner and as defined in the User Information Security policies and procedures, commensurate with the classification, including user access criteria, availability, day-to-day security administration procedures, segregation of duties, and delineated system administrator responsibilities, storage management, retention, systems, and file access, change control, physical protection, recovery, and related training; and
+
+Advise the Information asset owner of security risks that develop and incidents that occur.
+
+Information Asset User
+
+As information is important throughout the User, users are individuals who have been granted explicit authorization to access, modify, delete, and/or utilize information by the relevant owner.
+
+All the User users who may interact with sensitive information are expected to familiarize themselves with this information classification policy and the standards and guidelines supporting it and to consistently use them. 
+
+For users, authorization to use the asset may be granted individually or by designation.
+
+A user could be an employee, contractor, service provider, vendor, or another third party with a business need to access the information asset concerned.
+
+Responsibilities of information users include:
+
+Use the information only for the purposes specifically approved by the owner;
+
+Comply with all security measures defined by the owner, implemented by the custodian, and/or defined by User policies and procedures; and
+
+Report to the custodian, owner, or Manager - Information Security, all incidents where an information security vulnerability or violation may exist.
+
+
+
+Information Asset Classification
+
+All data is required to have a data classification level assigned by its information asset owner (and implemented and/or tagged by the information custodian). Classification of information applies to all information in electronic or paper form, all software and hardware, and to services performed by third parties. Note: for third parties, who require ownership of final work products to be turned over, the information is a User asset until the time of ownership change as stated in the relevant contract.
+
+The information that should be classified includes data, applications, and software, whether stored, processed, or managed by the User, or on behalf of the User by a third party.
+
+
+
+Assessing the information asset classification
+
+Information assets will be classified after calculating the asset value given in 8.2. 
+
+Assets will be classified as “High”, “Medium” or “Low” value depending on their asset value.
+
+Confidentiality, Integrity, and Availability (CIA) of information assets will be identified in the Asset Management System on a scale of 1-3.
+
+Asset value = Max (C, I, A)
+
+Asset Sensitivity
+
+High - 3
+
+Medium - 2
+
+Low – 1
+
+Confidentiality
+
+Asset contains information that can be shared among a designated group in the organization. The information cannot be shared with other departments/ third parties.  The information on these assets can be shared with third parties with proper approval.
+
+Asset contains information that can be shared within the department. The information on these assets can be shared with third parties with proper approval.
+
+The asset contains p(Company name)licly available information.
+
+Integrity
+
+Contains information that should be accurate and complete at an acceptable level and where business functions depend on the same. Any changes done to this information may have a high impact.
+
+Contains information that should be accurate and complete at an acceptable level. Any changes done to this information may have a medium impact.
+
+Information does not have to be accurate or complete as less dependency on the information.
+
+Availability
+
+Information assets shall be always available. No downtime can be tolerated.
+
+Unavailability of the information asset is acceptable for up to a few hours. 
+
+Unavailability of the information asset is acceptable for more than a day.
+
+
+
+
+
+Assessing the sensitivity classification of assets 
+
+The User will use an information classification scheme consisting of 5 classes – P(Company name)lic, Internal, Confidential, Confidential PCI, and Restricted to classify the assets based on the sensitivity of the data contained in the asset. 
+
+All assets, data, or information that are not explicitly classified under any of the above classification levels should be considered as “P(Company name)lic” data.
+
+
+
+The table below, outlines the Classification Levels, Definition, and Potential Disclosure Impact, and provides examples of information and data types for each classification level, the labeling will adhere to the classification level as below:
+
+Classification Level
+
+Type of Data
+
+Definition
+
+Potential Disclosure Impact
+
+Baseline Examples Information/ Data Types
+
+P(Company name)lic
+
+P(Company name)lic Data
+
+Information intended for p(Company name)lic use with minimal controls. 
+
+Disclosure would not negatively impact the User brand.
+
+Information that is generally available to the p(Company name)lic 
+
+E.g., Web site information
+
+Internal
+
+De-identified customer
+
+Information intended for internal use only by User personnel or third parties. 
+
+Unauthorized disclosure may cause embarrassment to the User, involve minor damage to the brand, and/or result in minor financial loss for the User.
+
+General internal communications and information p(Company name)lished by the User. 
+
+E.g.: User phone directory, User’s policy and procedures, User’s General Announcements, Help Desk System
+
+Confidential
+
+Customer Data, Confidential non-customer data
+
+Information is s(Company name)ject to restricted access within the User, or by authorized third parties. 
+
+
+
+
+
+Unauthorized disclosure may cause significant damage to the User brand, be in breach of contractual or legal responsibilities, and/or result in significant financial losses.
+
+All confidential information received from clients and third parties. Confidential internal User communications and information that is intended for specific individuals or a known limited group.
+
+E.g.: Personally identifiable information related to any client or third party, customer information, staff personnel record All information or data held in financial systems, or other information technology systems storing confidential information
+
+Confidential PCI
+
+Customer Data
+
+Information s(Company name)ject to confidential access within the User, or by authorized third parties on PCI scope-related information
+
+Unauthorized disclosure may cause significant damage to the User brand, be in breach of contractual or legal responsibilities, and/or result in significant financial losses.
+
+All confidential information received from clients and third parties about PCI information. Confidential internal User communications and information that is intended for specific individuals or a known limited group. 
+
+E.g.: PCI card data such as Card Number, Cardholder name
+
+Restricted
+
+Customer Data, Confidential non-customer data
+
+Information is s(Company name)ject to restricted access within User, or by authorized third parties.
+
+Unauthorized disclosure may cause serious damage to the User brand, be in breach of contractual or legal responsibilities, and/or result in significant financial losses.
+
+All restricted information received from clients and third parties. Restricted internal User communications and information that is intended for specific individuals or a known limited group.
+
+E.g.: unp(Company name)lished financials of the User, future initiatives, board decisions
+
+
+
+All information or data held in financial systems, or other information technology systems storing confidential information
+
+
+
+Application of Classification
+
+In all cases where there are multiple levels of classification, the highest classification applies.
+
+Classified information must not be changed to or moved to an application or environment with a less sensitive level without written authorization by the owner to downgrade.
+
+Classification Labelling
+
+Data classification levels above “p(Company name)lic” must be marked or communicated with material to which it applies as outlined in the table below. 
+
+Information media will be marked via classification on the top or bottom of every page and labels on external storage media (e.g., USB devices, tapes). 
+
+Data classification may apply and therefore certain controls will be implemented but labeling may not necessarily be required (see Implementation Considerations table below), e.g., it is not necessary to mark every screen of a database or application, or every e-mail; however, users should begin identifying classifications for and marking individual office documents (e.g., Word, Excel).
+
+Classification levels may be extended, at the discretion of the Information asset owner, by specific modifiers that limit the audience to which the material may be disclosed, e.g., User IT department Only, Project (Insert Project Name) Only, not to be Copied Further, etc. For example, if data is classified and marked as Confidential, it could potentially have a s(Company name)-classification of “Project ABC Only”.
+
+
+
+Implementation Considerations
+
+Item
+
+Should the item be labeled with the Classification level?
+
+E-mail carrying confidential data
+
+Yes
+
+External storage media (e.g., tapes, USB devices)
+
+Yes
+
+External-facing documents (e.g., letters to Clients)
+
+Yes
+
+Internal “Office” and similar documents (e.g., word processing, spreadsheets, presentations, diagrams)
+
+Yes
+
+Client Working papers
+
+Yes
+
+Postal mail (Credential maintenance, User statements)
+
+Yes
+
+Storage devices (e.g., tapes, USB devices)
+
+Yes
+
+File/documents
+
+Yes
+
+
+
+Classification levels may be extended, at the discretion of the Information asset owner, by specific modifiers that limit the audience to which the material may be disclosed, e.g., User IT department Only, Project (Insert Project Name) Only, not to be Copied Further, etc. For example, if data is classified and marked as Confidential, it could potentially have a s(Company name)-classification of “Project ABC Only”.
+
+Guideline for all electronic information transfer
+
+P(Company name)lic – Assigned by user
+
+Internal – Default classification for all
+
+Confidential / Confidential PCI – documents that contain below data:
+
+Confidential PCI - Any PCI card data
+
+Confidential - More than 5 NIC numbers from old or new formats
+
+Confidential - More than 5 CIF or (COMPANY NAME) account numbers
+
+Confidential - More than 5 Internal IP addresses 192.168.x.x/16, 10.x.x.x/8
+
+Restricted – By user assignment
+
+Exceptions
+
+All exceptions to the rules must be s(Company name)mitted for approval from the CIO.
+
+Reassessing Information Assets Classification
+
+Re-assessment of information assets will occur after significant changes or modifications, or as per the inventory review frequency.
+
+Assets will be classified as “High”, “Medium” or “Low” value depending on their asset value.
+
+All information should be reassessed annually to verify that they are properly classified.
+
+Information can be changed to another classification time based on the criticality; therefore, appropriate protection of controls should be implemented as per the classification.
+
+
+
+Declassification/Downgrading Information Assets
+
+The following guidelines may be followed by the information asset owners for the declassification/ downgrading of the information assets:
+
+The designated asset owner may declassify or downgrade asset value after obtaining approval from the CISO. To achieve this, the owner shall change the classification label appearing on the original document or asset and notify all known recipients/users. 
+
+The date from which the confidential information will be declassified or downgraded shall be indicated on the sensitive information of the User. 
+
+The CISO may, at any time before scheduled declassification or downgrading, extend the period that information is to remain at a certain classification level.
+
+
+
+Access to Sensitive Information
+
+Access to sensitive information may be granted to individuals (both internal and external) who do not under normal operations require access to such information. Such access will only be granted based on the following:
+
+A formal access request as per the access control process will be s(Company name)mitted by the requestor’s Application Owner. 
+
+The Information Asset owner shall review and approve the access request based on the following: 
+
+The requested access is required to perform the business duties; 
+
+The requested access is in line with the principle of least privileges; 
+
+A formal non-disclosure agreement is in effect around the parties accessed; and 
+
+The risk highlighted is acceptable for the asset owner
+
+
+
+P(Company name)licly Available Information
+
+The integrity of information being made p(Company name)licly available shall be appropriately protected to prevent unauthorized modification. 
+
+All p(Company name)lished information shall comply with relevant data protection legislation and intellectual property rights requirements
+
+Addressing Security when Dealing with Customers
+
+All identified information security requirements and controls shall be implemented before granting customers access to IT systems and information processing facilities. 
+
+Access granted to the User customers shall be by User Access Control policies and procedures.
+
+
+
+Please refer: System Access Control Procedure
+
+Information Handling
+
+Access to Information shall be provided on a need-to-know basis by its classification. Appropriate control measures shall be applied to protect the confidentiality, integrity, and availability of the information.
+
+Storage and Transfer of Confidential Information
+
+Document Formats
+
+
+
+P(Company name)lic
+
+Internal
+
+Confidential / Confidential
+
+PCI
+
+Restricted
+
+Mandatory Cover Page – Where applicable
+
+
+
+
+
+X
+
+X
+
+Classification on Cover Page – Where applicable
+
+
+
+
+
+X
+
+X
+
+Classification on Footer or/and electronic
+
+tagging
+
+X
+
+X
+
+X
+
+X
+
+Author Name and Department on Cover –
+
+Where applicable
+
+
+
+
+
+X
+
+X
+
+Confidential Disclaimer – Where applicable
+
+
+
+
+
+X
+
+X
+
+Document Expiry date – Where applicable
+
+X
+
+X
+
+X
+
+X
+
+
+
+Hard Copies
+
+Physical documents shall also be appropriately labeled according to the classification of information contained in them.
+
+While in use, it is the responsibility of the information asset owner and the asset user to ensure that the information is not disclosed to unauthorized persons. 
+
+Classification with High and Medium asset value documents shall be labeled as “Confidential” “Confidential PCI”, “Internal” or “Restricted” respectively, and shall be kept under a properly secured environment to prevent unauthorized or accidental disclosure. 
+
+Tamper-proof envelopes shall be used for couriering and mailing. 
+
+Envelopes shall be labeled with a “Confidential” stamp as appropriate. 
+
+Receipt of acknowledgment by the recipient shall be recorded
+
+
+
+Electronic Copies
+
+User Personnel shall comply with all governmental and regulatory laws, directions, and mandates applicable for the retention and destruction of electronic data. Accordingly, in compliance with all legal and regulatory requirements, the User’s data owners shall define in the Data Retention Schedule and retain electronic data for a period that satisfies the applicable data, record, and document retention period.
+
+Electronic copies of “Confidential” information shall be password protected/folders that contain confidential information shall have proper access control mechanisms in accordance with User standards. Information on the computer shall be secured by logging off each time after use. 
+
+Storage of “Confidential” documents on removable media is not encouraged. However, if removable media is used, for the transfer of such documents User removable media shall be appropriately protected by a password or any other encryption method. After the transfer, all documents shall be deleted from the removable media. 
+
+It is the responsibility of the user to protect files containing “Confidential” information using passwords and/or appropriate encryption mechanisms. 
+
+While transferring “Confidential” or above documents through e-mail, the message shall be password protected. If users are to send confidential information in the body of the e-mail the s(Company name)ject should be indicated as “Confidential”.
+
+Before the destruction of electronic data, data owners shall determine if retention requirements apply to the data that is identified for destruction. If so, such data shall be handled by applicable data retention laws and regulations. 
+
+All electronic data coming under data retention should be appropriately secured to prevent unauthorized access, modification, or destruction. 
+
+
+
+ Destruction of Confidential records
+
+Destruction of Information shall be carried out only after the periods specified in the Document Archival and Retention Policy of the User. Where there is no specific reference to digital information in the Document Archival and Retention Policy, those should correspond with their respective hard copy retention periods.
+
+Information classified as Internal, Confidential, and Restricted shall be clearly labeled to ensure it is identified and treated appropriately.
+
+All “Internal” and above paper documents shall be shredded with a paper shredder. 
+
+All remains shall be properly disposed of. 
+
+Electronic media shall be overwritten, destroyed, or otherwise rendered useless.
+
+Document Tagging
+
+Each document needs to be tagged with the classification level in both label and metadata
+
+Confidential and restricted documents need to carry additional tags for Author, Department, and detected type of information (PCI data, PII data, IT data, etc.)
+
+Change of Classification
+
+Assign/Change-to P(Company name)lic Classification: can be performed by authorized user/department users only.
+
+Change of Classification to lower level from already assigned or system proposed for Confidential or Restricted Docs: With Department Head approval/ with justification.
+
+Voice
+
+Mobile telephones
+
+Users of mobile phones must manage conversations to prevent unauthorized disclosure of User Confidential information.
+
+Telephone Conferencing
+
+User Confidential discussions should be limited to locations with approved User conferencing facilities. 
+
+Where necessary, transcription and call recording should be used with caution, especially when the call is connecting outside the User. The second party should be informed that the conference call is been recorded for information security reasons as per the User Information Security Policy.
+
+Printing Confidential Information
+
+Confidential documents shall not be printed on p(Company name)licly accessible printers without the direct supervision and presence of an authorized person. 
+
+Secure print method must be used wherever possible.
+
+The printed documents shall be removed from the printer without delay. 
+
+
+
+Clear Desk and Clear Screen Policy
+
+Documents containing confidential User information should be stored in a safe and secure place. 
+
+Every employee should ensure that whenever they leave their desk, they lock their screen and clear all documents from their respective desks. 
+
+The white boards/ flip charts used by the users shall also be cleared and no critical information shall be left on the boards/flip charts. 
+
+Sensitive information shall be turned over or shall be put out of sight when visitors are present.
+
+Disposal of paper documents and storage media shall follow the approved media disposal standards and procedures. 
+
+Remember that it is a fundamental principle that knowledge or possession of sensitive information is to be strictly limited to those users that need to know and appropriate privileges; User users are to adhere to this principle. 
+
+All employees must follow the User’s clear desk and clear screen policy instructions.
+
+Please refer: Media Handling and Disposal Procedure
+

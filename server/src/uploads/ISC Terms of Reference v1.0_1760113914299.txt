@@ -1,0 +1,352 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-MN-002-ISC-Terms of Reference
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-MN-002-ISC-Terms of Reference
+
+Classification
+
+Confidential
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+2	Duties and Responsibilities	1
+
+3	Agenda	2
+
+4	Membership	2
+
+5	ISC Members’ Roles and Responsibilities	3
+
+6	Quorum	3
+
+7	Meetings and procedures	3
+
+8	Review of TOR and Approval	4
+
+
+
+Purpose
+
+As per relevant Regulatory Framework on Technology Risk Management and Resilience for Licensed Users, which intends to set minimum regulatory requirements on technology risk management and resilience for licensed users in general as well as based on sensitivity of data, the criticality of information systems, and type of information system infrastructure used and requires establishing an Information Security Committee (ISC) as the apex management level body responsible for information security and technology resilience of the User.  The Committee shall be responsible for both strategic and operational aspects of information security and technology risk management. 
+
+
+
+Duties and Responsibilities
+
+The ISC of the (Company name) works towards the following objectives:
+
+Provide strategic leadership for the User's information security, data security (including information security continuity), and network security-related infrastructure and services, software, and licensing agreements to support the User's business.
+
+Ensure that proposed information security policies and procedures are not inconsistent with existing User policies and procedures to maintain legal and regulatory compliance, as well as contractual obligations, and bring such conflicts to the attention of management when an uncontested resolution is not evident.
+
+Inquire into the information security policies and procedures of departments and process owners tasked with administrative or information security-related functions through a formal reporting process, providing feedback as needed to highlight best practices and draw attention to inadequacies
+
+Provide strategic leadership for alignment of information security objectives and technology risk management aspects with enterprise strategic objectives within the User.
+
+Provide oversight and make informed decisions about the information security management system (ISMS).
+
+Identify and assess information security risks associated with the User's business operations, as well as the operational and financial consequences of such risks materializing, and address, where relevant, the concerns raised by the auditors.
+
+Provide strategic leadership in managing information security incidents.
+
+Prioritize investment initiatives, and deliver final approvals and recommendations on proceeding with proposed information security-related projects.
+
+Ensure open communication between the information security function and the other functional units of the User, to promote collaborative planning.
+
+Monitor and review all information security-related projects at regular ISC meetings.
+
+Provide assistance related to information security projects when required.
+
+Act as a forum, oversee, critique, and advise on the planning of proactive, detective, and preventative measures against information security and technology resiliency matters.
+
+Encourage collaborative planning by ensuring open communication between the information security function and the User's other functional units.
+
+
+
+Agenda
+
+The agenda of the ISC meeting will include the following items:
+
+Review the status of action points from the previous ISC meeting.
+
+Review changes in the internal and external issues that are relevant to the maintenance of the ISMS.
+
+Changes in the needs and expectations of the interested parties are relevant to the management of the ISMS.
+
+Review the risk assessment results and risk treatment plans to ensure risks are prioritized and treated appropriately.
+
+Receive and acknowledge feedback from interested parties on the maintenance and performance of the ISMS.
+
+Review feedback on the User’s information security performance, including trends in:
+
+Nonconformities and corrective actions;
+
+Monitoring and measurement results;
+
+Audit results; and
+
+Fulfilment of information security objectives.
+
+Review any possible areas of improvement on the ISMS.
+
+
+
+Membership
+
+Ex-officio members
+
+Director / Chief Executive Officer (CEO)
+
+Senior Vice President - Operations
+
+Chief Information Security Officer (CISO) (or the person designated on-behalf of CISO)
+
+Chief Information Officer (CIO)
+
+Senior Manager - IT Security and Governance
+
+
+
+Co-opted members (on-requirement)
+
+Head of Legal
+
+VP - Human Resource
+
+Head of Security (or the person designated on-behalf of Head of Security)
+
+
+
+Permanent invitees
+
+Chief Risk Officer (CRO)
+
+Head of Compliance 
+
+Information Security Officer (IS Officer)
+
+
+
+Invitees
+
+Head of Internal Audit (At least on a quarterly basis)
+
+Deputy Chief Information Officer (DCIO)
+
+
+
+ISC Members’ Roles and Responsibilities
+
+Director / CEO shall chair the ISC meetings and in his absence, Senior Vice President - Operations will act as the chairperson of the meeting.
+
+CISO (or the person designated on-behalf of CISO) will function as the convener and secretary of the ISC and circulate the minutes of the ISC meeting.
+
+All members of the ISC should be thorough with the information security policies, procedures and practices.
+
+ISC shall report to the Board of Directors via Integrated Risk Management Committee (IRMC).
+
+ISC shall report the IRMC of its proceedings at least on quarterly basis.
+
+The co-opted members shall be required to attend whenever a matter relating to their areas is to be discussed.
+
+Head of Internal Audit shall be invited to present internal audit findings on information security, at least on quarterly basis.
+
+Any other officers from risk, compliance, internal audit or any other functions of the User shall attend only by invitation.
+
+Ensure that if a member is deputized that the representative has the authority to make decision or take action.
+
+
+
+
+
+Quorum
+
+All the Ex-officio members including the co-opted members when they have been invited to attend due to a matter relating to their areas are to be discussed and have the authority to make decisions and take actions on behalf of the members represented.
+
+
+
+Meetings and procedures
+
+The convener shall schedule the ISC meeting at least once in two (02) months.
+
+ISC has the authority to reject any proposal which it deems not to have made a sufficient business case or which does not significantly contribute to the strategic goals of the User.
+
+At each meeting, the ISC will receive progress reports on all previously approved proposals.
+
+The ISC can recommend the termination of any project which is not meeting its projected goals.
+
+The CISO / convener of ISC provides the ISC members with an agenda and supporting documents at least three (03) working days prior to the meeting. Other supporting documents / updates may be supplied at the meeting.
+
+
+
+
+
+Review of TOR and Approval
+
+The Committee shall review its Terms of Reference at least once a year or when required, to ensure that it is operating with maximum effectiveness and may recommend any changes it considers necessary to the Board of Directors via IRMC for approval.
+
+
+
+
+
+DD/MM/YYYY
+
+
+
+
+

@@ -1,0 +1,752 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-007-Information Security Incident Management Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-007-Information Security Incident Management Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	2
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	3
+
+3	Definition	3
+
+4	Reporting Information security events	3
+
+4.1	Channels	3
+
+4.2	User Responsibilities	4
+
+5	Principles of Incident Management	4
+
+6	Incident Management Process	4
+
+6.1	Plan and Prepare	4
+
+6.2	Detect and Report	6
+
+6.3	Assess and Decide	6
+
+6.4	Respond	7
+
+6.5	Learn Lessons	10
+
+7	P(Company name)lic Relations and Internal Communication	10
+
+8	Annexure	11
+
+8.1	Annexure A	11
+
+
+
+
+
+
+
+Purpose
+
+(Company name) (hereinafter referred to as "User") recognizes the critical importance of a robust incident management process. 
+
+This procedure was developed in accordance with the guidelines set forth in the latest version of the ISO/IEC 27035 series.
+
+This process has been established to serve a multilayered set of purposes:
+
+Early Detection and Response: The system is designed to proactively identify and promptly address potential security incidents.
+
+Efficient Resource Allocation: Incident response protocols ensure the strategic assignment of appropriate support teams to resolve incidents. This prioritization guarantees that the User's resources are concentrated on issues posing the greatest urgency and potential impact.
+
+Standardized Approach: The process establishes a standardized set of procedures for effectively managing and resolving computer security incidents.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO.
+
+
+
+Scope 
+
+The scope of this procedure encompasses all information security incidents affecting the User, including those experienced by:
+
+User staff;
+
+Outsourced staff;
+
+Customers; and
+
+Other Workers (including personnel affiliated with third-parties).
+
+
+
+The procedure applies to all information systems and assets that are utilized by the User. 
+
+
+
+
+
+
+
+
+
+
+
+Definition
+
+Information Security Event
+
+An information security event is any identified occurrence within a system, service, or network that suggests a potential violation of information security policies, a failure of security controls, or a previously unknown situation with possible security implications
+
+Information Security Incident
+
+An information security incident is indicated by a single or a series of unwanted or unexpected violations of information security events that have a significant probability of compromising User operations and threatening information security.
+
+
+
+Reporting Information security events
+
+ Channels
+
+All information security events shall be promptly reported to the Incident Response Team (IRT) via designated communication channels. These channels include:
+
+Email: is_incidents@unionb.com
+
+Contact Number: +94 113 117 116 (IT Operations)
+
+
+
+In addition to the technical channels, relevant management personnel should be notified of the event as quickly as possible, following established escalation procedures.
+
+
+
+User Responsibilities
+
+All User end-users and information asset users are obligated to report any suspected information security events without undue delay. This obligation serves to ensure a prompt and effective response to potential security incidents.
+
+
+
+Principles of Incident Management
+
+Information security incidents can be reported by any User employee, customer, or third-party vendor. The Reporter with the relevant information can s(Company name)mit a report through the designated incident reporting portal or by email. 
+
+All Information security-related incidents shall be informed to the Manager - Information Security Officer (IS Officer) or Chief Information Security Officer (CISO) based on the impact severity level of the incident.
+
+Incident records can only be closed upon successful implementation of a resolution (permanent fix) or an acceptable workaround. 
+
+A Root Cause Analysis (RCA) will be mandatory for all categories of incidents.
+
+A comprehensive lesson-learned exercise will be conducted for all reported “High” information security incidents.
+
+
+
+
+
+Incident Management Process
+
+The Information Security Incident Management process adheres to a well-defined life cycle, encompassing the following stages:
+
+Plan and Prepare
+
+Detect and Report
+
+Assess and Decide
+
+Respond
+
+Learn Lessons
+
+
+
+Plan and Prepare
+
+Incident Management Responsibilities
+
+This section outlines the designated roles and responsibilities of key personnel, including the CISO, Information Security (IS) Officer, and IRT. By adhering to these established guidelines, the User ensures timely and appropriate actions are undertaken to minimize the impact of security incidents and safeguard its sensitive information assets. 
+
+Communication channels for reporting events are mentioned in the "Channels" section.
+
+
+
+CISO Responsibilities
+
+Oversee adherence to the defined incident management process for all incidents.
+
+Facilitate discussions in relevant forums regarding high-impact security incidents.
+
+
+
+IS Officer Responsibilities
+
+Ensure a documented response and tracking process to closure for all reported security incidents.
+
+Maintain a comprehensive log of all reported incidents.
+
+Oversee the completion of Root Cause Analyses (RCA) for all security incidents and the implementation of corresponding treatments.
+
+Maintain ongoing communication with all applicable parties (including IRT and other stakeholders) regarding the status of security incidents.
+
+Conduct periodic reviews of incident logs to identify and address any recurring security issues.
+
+
+
+IRT Responsibilities
+
+Develop and maintain incident response strategies based on the incident classification criteria.
+
+Conduct initial investigations to gather evidence, understand the scope of the incident, and conduct a root cause analysis.
+
+Document the entire incident response process, including the timeline, actions taken, and lessons learned.
+
+Keep relevant stakeholders informed and involved in the incident response activities.
+
+Review the incident response process after the incident is resolved to identify any areas for improvement.
+
+
+
+The composition of the IRT is detailed in Annexure A.
+
+
+
+Incident Response Capability Testing and Training
+
+To ensure the continued effectiveness of the information security incident response plan, a simulated incident will be conducted at least once annually. 
+
+The IS Officer will have the discretion to select the specific scenario to be tested. 
+
+Upon conclusion of the mock incident exercise, a comprehensive review session will be convened in strict adherence to the previously established procedures.  The outcomes of this test will be formally reported to the Board of Directors via the ISC.
+
+All User personnel whose roles may necessitate active participation in an actual incident response will be actively involved in the testing process. This ensures familiarity with their designated responsibilities and promotes a coordinated response effort. 
+
+To maintain a state of preparedness for both simulated and real-world security incidents, all employees will receive regular training on their incident response responsibilities. This training will equip them with the necessary knowledge and skills to effectively respond to security threats.
+
+
+
+Detect and Report
+
+Users shall report the potential incident to the User’s information security incident reporting email account or phone number mentioned above. 
+
+Customers may report potential information security incidents via the User call center. Call center operators shall gather the required information from customers and notify the IS Officer.
+
+Vendors and third-party service providers are obligated to report information security incidents to their designated points of contact within the User.  These points of contact will then be responsible for communicating the incident to the IS Officer. 
+
+The following information should be collected by authorized personnel when reporting an incident on behalf of users, customers, or third-party service providers: 
+
+Reporter’s contact information;
+
+User Unit;
+
+Process affected;
+
+Incident Date;
+
+Incident Occurrence time;
+
+Duration of the Incident (if known) and Location of the incident;
+
+Incident description.
+
+All suspected information security-related incidents must be promptly reported to the IS Officer.
+
+Upon reporting an incident, a unique identifier (Incident Ticket Number) shall be assigned for tracking its status and obtaining updates. 
+
+
+
+Assess and Decide
+
+The IS Officer has the responsibility for comprehensively reviewing all reported incidents and their initial classifications. This review process serves to verify the legitimacy of reported events and ensure they constitute actual security incidents.
+
+This review will ensure accuracy and consistency in categorizing the incident based on established guidelines outlined within this procedure.
+
+If an incident is due to a potential system bug, the IS Officer will inform the appropriate system custodian(s) for corrective action.
+
+The IS Officer has the authority to reclassify an incident if the initial assessment deviates from the established classification guidelines.
+
+The IRT is responsible for managing the incident lifecycle, including investigation, mitigation, and resolution. Incident closure requires confirmation from the CISO, signifying successful resolution and adherence to security protocols. 
+
+The IRT oversees the entire incident verification process, ensuring accurate information gathering and analysis. Additionally, the IRT assigns tasks and coordinates the efforts of its team members throughout the incident response cycle. 
+
+Incident Severity
+
+Impact severity level
+
+Expected resolution time
+
+Description
+
+Escalation Level
+
+High
+
+Preferred target 6 Hours
+
+
+
+A high-severity incident can be an that has the potential to disrupt User operations, could result in data exposure, or might lead to server or network performance issues. These incidents require prompt attention and investigation to prevent them from escalating into a disaster.
+
+IRT 🡪 ISO 🡪 CISO 🡪 ISC
+
+Medium
+
+Preferred target 1 day
+
+A medium-severity incident involves an anomaly or potential issue that could affect User operations or data security. These incidents warrant investigation and corrective action to prevent them from developing into high-priority incidents. 
+
+IRT 🡪 ISO 🡪 CISO 🡪 ISC
+
+Low
+
+Within 7 working days
+
+A low-severity incident is an informational finding or minor issue that poses minimal risk to User operations or data security. These incidents still require documentation but typically won't necessitate immediate investigation or corrective action. 
+
+IRT 🡪 ISO
+
+Table 1: Incident Classification
+
+Respond
+
+All information security incidents classified as "High" by established classification guidelines must be promptly reported to the CISO and IS Officer. This escalation process serves several purposes, including:
+
+Identification of any damage caused.
+
+Advancing restoration activities.
+
+Facilitating the gathering of any associated evidence.
+
+Incidents primarily affecting applications will be assigned to the Application Administration Team for investigation and resolution.
+
+Incidents primarily impacting the User's IT infrastructure will be assigned to the Infrastructure Team for investigation and resolution.
+
+If the internal team is unable to effectively resolve the incident, it will be escalated to the respective vendor for further action.
+
+
+
+Corrective action and recovery
+
+The responsibility for formulating a corrective action plan for each information security incident shall reside with the IS Officer. This plan will serve as the roadmap for addressing and recovering from the incident.
+
+While tailored to the specifics of each situation, corrective action plans will typically encompass the following elements:
+
+A comprehensive overview of the factual details surrounding the incident, including a thorough explanation or identification of the root cause(s).
+
+A clearly defined set of actions designed to rectify the incident and prevent its recurrence.
+
+An estimation of the financial resources required to implement the corrective actions, if applicable (optional).
+
+A detailed timeframe outlining the estimated start and end date for the corrective actions, along with the designated personnel responsible for their execution.
+
+The IS Officer shall prepare the corrective action plan for the incident. Based on the plan, the IS Officer shall take action to correct and recover from the incident. The action plan, though specific to each case, shall typically cover the following:
+
+
+
+The IS Officer retains ultimate responsibility for the review and closure of each information security incident. This process will not be finalized until confirmation of successful resolution is obtained from the affected user.
+
+Closure of incident records is contingent upon the fulfillment of one of the following criteria:
+
+Successful Implementation of Corrective Actions: The incident has been definitively resolved through the successful implementation of corrective actions as outlined in the approved plan.
+
+Implementation of Acceptable Workaround: In instances where a permanent fix is not immediately achievable, the closure of the incident record may be considered upon the implementation of a documented and user-approved workaround solution.
+
+
+
+Evidence management
+
+In the context of legal investigations, the meticulous gathering, control, storage, and preservation of evidence assume paramount importance. Given the potential for evidence to be intangible and susceptible to undetectable alteration, its handling and control throughout its lifecycle necessitate meticulous attention to detail.
+
+Following an information security incident, potential legal recourse against an individual or entity (civil or criminal) may necessitate the collection, retention, and presentation of evidence by established legal evidentiary rules.
+
+All forensic examinations shall be conducted exclusively on copies of evidence material.  The integrity of the original evidence shall be rigorously maintained throughout the process.  Evidence collected must comply with all legal requirements for admissibility in a court of law.  Furthermore, the quality and completeness of the evidence shall be meticulously preserved.
+
+All evidence must be accompanied by a documented chain of custody to ensure its admissibility and integrity. The chain of custody shall be established upon incident reporting and maintained throughout the prosecution process, including the final disposition of the evidence, such as its return to the rightful owner or custodian.
+
+
+
+
+
+Evidence Life cycle
+
+The evidence lifecycle encompasses the comprehensive process of evidence collection and utilization. This lifecycle can be further delineated into the following key components:
+
+Discovery and Recognition: The initial phase involves the identification of potential evidence and recognition of its relevance to the incident under investigation.
+
+Protection: Upon discovery, all identified evidence shall be secured at its source location to prevent tampering or alteration until it can be formally recorded and collected.
+
+Recording: A detailed record of each piece of evidence shall be created, documenting its evidentiary value, the finder, the location, and the date of discovery.
+
+Collection: Evidence shall be meticulously collected from its source location while employing techniques that preserve its integrity and prevent any modifications to the original state of the incident scene.
+
+Identification (Tagging and Marking): Following collection, each piece of evidence will be uniquely tagged and marked to ensure proper identification throughout the lifecycle.
+
+Preservation: Rigorous measures will be implemented to safeguard the collected evidence from any damage or alteration, ensuring its continued integrity throughout the process.
+
+Transportation: Secure transportation protocols will govern the movement of evidence from its source location to a designated storage facility, and s(Company name)sequently from storage to the court for presentation.
+
+Presentation in a Court of Law: All collected and properly documented evidence shall be presented to the court as part of the legal proceedings.
+
+Disposition of Evidence: Following the conclusion of the legal proceedings, the evidence will be returned to its rightful owner, the court, or law enforcement agencies as determined by the relevant legal authorities.
+
+
+
+Potential sources for evidence:
+
+Telephonic Communication Records: This includes data such as call logs, call detail records, and voicemail messages.
+
+Closed-circuit television (CCTV) Footage: Recordings captured by security cameras.
+
+Audit Logs: Detailed chronological records of system activity.
+
+System Logs: Records of events and activities within a computer system.
+
+System Backups: Copies of data created for disaster recovery purposes.
+
+Witness Testimony: Statements from individuals who have firsthand knowledge of the incident.
+
+Surveillance Results: Information gathered through authorized monitoring activities.
+
+Electronic Mail (Emails): Digital messages sent and received through electronic communication systems.
+
+And Other Relevant Materials: This encompasses any additional information that may be pertinent to the investigation.
+
+
+
+Learn Lessons
+
+Post-Incident Review and Lessons Learned
+
+The IS Officer shall verify the effectiveness of the implemented corrective actions in effectively addressing the underlying cause of the incident.
+
+Following the resolution of each information security incident, a comprehensive lesson-learned exercise will be conducted. This exercise, led by the IS Officer in collaboration with the CISO and CIO, will be meticulously documented.
+
+
+
+Root Cause Analysis
+
+A Root Cause Analysis (RCA) will be mandatory for incidents classified as "Medium" and above severity.
+
+For incidents classified as "Low" severity, an RCA may still be conducted at the discretion of the relevant personnel, particularly if the incident exhibits a pattern of recurrence.
+
+
+
+Periodic Reporting and Trend Analysis
+
+The CISO shall conduct a review every two months of the Information Security Incident Log and discuss the same in the ISC meetings. 
+
+All incidents documented within the log that resulted in service disruptions or asset loss will be s(Company name)ject to trend analysis. 
+
+The purpose of this analysis is to identify recurring patterns and implement preventative measures to mitigate future incidents of a similar nature.
+
+P(Company name)lic Relations and Internal Communication
+
+Dissemination of information regarding internal security incidents will be restricted to Human Resources (HR) representatives and designated IRT leaders. Authorization for broader communication within the User will require the express consent of the Chief Executive Officer (CEO).
+
+All official communications to the p(Company name)lic and media releases about security incidents will be handled exclusively by the CISO or a designated member of the User's senior management team, appointed by the User's leadership team.
+
+Other User personnel are not authorized to disclose any details concerning past or ongoing security incidents to any external third party. This includes but is not limited to external consultants, who will be required to enter into a Non-Disclosure Agreement (NDA) with the User, adhering to the confidentiality protocols.
+
+
+
+Annexure
+
+Annexure A
+
+Role
+
+Responsibilities
+
+IT Security and Governance –
+
+Permanent Member
+
+
+
+Information Security Officer –
+
+Permanent Member
+
+Team Lead
+
+Responsible for the formulation and update of the team.
+
+Lead all investigations.
+
+Coordinate among (COMPANY NAME) departments and external parties.
+
+Maintain evidence, incident reports, and management of incident trackers.
+
+Periodic reporting of incidents
+
+IT Operations (e.g.: System 
+
+Administrator, IT Manager, etc.) –
+
+Permanent Member
+
+Coordinating communication between the IRT and other IT personnel of the System dept.
+
+They will be primarily responsible for finding people in the IT department to handle particular security events.
+
+Isolate the problem area and follow the initial level of resolution mechanisms to minimize the business impact
+
+Internal Audit – Permanent 
+
+Member
+
+Representation from IA.
+
+Consultation of Audit prospect
+
+Legal Representative – Permanent 
+
+Member
+
+This member is a lawyer or legal expert and someone very familiar with the formal incident response policies.
+
+They shall determine how to proceed during an incident with minimal legal liability and maximum ability to prosecute offenders
+
+Management personnel
+
+Depending on the incident, IRT may include a Business Manager.
+
+These managers are also responsible for determining the total impact (both financial and otherwise) of the incident at the User
+
+Team Associate (optional)
+
+Depending on the size or range of a particular incident, IRT may include domain experts across the User –Typically business users in segments related to the incident.
+
+These experts are also responsible for helping another team member, as required.
+
+HR - Permanent 
+
+Member
+
+Will provide advice in situations where an incident implicates the conduct of an employee.
+
+
+

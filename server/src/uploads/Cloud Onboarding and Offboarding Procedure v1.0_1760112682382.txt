@@ -1,0 +1,328 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(Company name)-ISMS-PR-022-Cloud Onboarding and Offboarding Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(Company name)-ISMS-PR-022-Cloud Onboarding and Offboarding Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	3
+
+3	Governance, Responsibility, and Ownership	3
+
+4	Requirements, Scope, and Usage	3
+
+5	Cloud Service Evaluation and Selection	4
+
+6	Exit Strategy for Critical Functions	4
+
+
+
+
+
+
+
+Purpose
+
+This procedure outlines the User's expectations and guides selecting and operating cloud-based services. It aligns with the information security policy of (Company name) (hereafter referred to as "User"). The User is committed to proactively mitigating threats and vulnerabilities when utilizing cloud services to ensure the protection of its information assets.
+
+This procedure aims to define the expectations and provide direction when selecting and operating cloud-based services for the User.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO. 
+
+
+
+
+
+Scope
+
+This procedure applies to the selection, implementation, and ongoing management of all cloud services utilized by the User. This includes:
+
+New Cloud Services: Any cloud-based service considered or adopted by the User after the implementation of this procedure.
+
+Existing Cloud Services: All cloud services currently in use by the User at the time of this procedure's implementation.
+
+
+
+Governance, Responsibility, and Ownership
+
+All cloud service acquisitions, expansions, and extensions shall be discussed at the Information Security Committee (ISC) to ensure they align with the User’s IT/business strategy, impact critical business functions, the risks associated, and methods of risk mitigation shall be considered. Also, due consideration shall be given to audit and compliance requirements. 
+
+Responsibilities and ownership of the service shall be clearly defined. The ownership of the cloud service rests with the respective Head of Department seeking the cloud solution (hereafter referred to as “Service Owner”).
+
+A team shall be established consisting of the Service Owner, appointed s(Company name)ject matter experts, and relevant members of the Information Technology department (hereafter referred to as “Evaluation Team”) for the evaluation of the cloud service.
+
+When procuring cloud services, a proper due diligence activity shall be conducted in alignment with the service level management procedure.
+
+The Service Owner shall nominate individuals with sufficient expertise in the function proposed for migration to cloud service.
+
+Evaluation of the cloud service shall be performed by following the cloud service provider (CSP) Due Diligence Assessment document by the evaluation team.
+
+
+
+Please refer: Service Level Management Procedure
+
+Please refer: CSP Due Diligence Assessment
+
+
+
+Requirements, Scope, and Usage
+
+The evaluation team shall document with sufficient detail the function and the scope that is to be performed on the cloud service. This information shall become part of the requirement specification document that shall be developed to identify the required functionality.
+
+The requirement specification shall contain what specific data elements will be stored/processed, the classification type of those data in line with the information classification standards, and any regulatory or compliance implications of storing/processing such data and/or using a cloud service.
+
+The requirement specification document shall identify which business units will be using the cloud service and their respective roles.
+
+
+
+Cloud Service Evaluation and Selection
+
+The CSP shall be shortlisted based on the outcome of the assessment which will decide the best fit for purpose and compliance with technical and contractual requirements. 
+
+Any exceptions to the User requirements documented for the CSP shall be evaluated and communicated to the ISC, and the approval of such exceptions shall be documented as a part of the evaluation report.
+
+
+
+Exit Strategy for Critical Functions
+
+When adopting cloud-based services for Critical Functions a cloud exit strategy shall be planned and documented to ensure no undue disruption occurs to customer service, and compliance and legal obligations are not compromised during an exit/termination of the cloud service.
+
+The plan shall identify alternative solutions and transition processes to discontinue the cloud service, migrate all data to the replacement solution, and securely remove all data from the discontinued cloud service. Interim measures to ensure business continuity during the migration phase shall also be documented.
+
+When developing the exit strategy, trigger events should be identified that would lead to the exit plan's activation. Such trigger events should be included in the respective agreements.
+
+The Service Owner shall monitor such events and inform the information security unit (ISU) if they materialize. The Service Owner together with the ISU will then decide on the activation of the exit strategy.
+

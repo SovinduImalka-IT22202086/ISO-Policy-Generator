@@ -1,0 +1,29 @@
+{
+	"information_security_policy": {
+		"title": "Information Security Policy",
+		"references": [
+			{ "path": "server/src/data/templates.json", "note": "defined in file-backed templates store" },
+			{ "path": "server/src/routes/downloads.js", "note": "download route references template for sample downloads" },
+			{ "path": "server/src/data/documents.json", "note": "example generated documents use this template" },
+			{ "path": "client/src/pages/PolicyBuilderPage.jsx", "note": "policy builder selects this template" },
+			{ "path": "client/src/services/recommendationService.js", "note": "recommendations list this template" },
+			{ "path": "client/src/services/documentService.js", "note": "document metadata mapping for this template" }
+		]
+	},
+	"backup_policy": {
+		"title": "Backup Policy",
+		"references": [
+			{ "path": "server/src/data/templates.json", "note": "defined in file-backed templates store" }
+		]
+	},
+	"incident_response_policy": {
+		"title": "Incident Response Policy",
+		"references": [
+			{ "path": "server/src/data/templates.json", "note": "defined in file-backed templates store" },
+			{ "path": "client/src/pages/PolicyBuilderPage.jsx", "note": "policy builder selects this template" },
+			{ "path": "client/src/services/recommendationService.js", "note": "recommendations reference this template" },
+			{ "path": "client/src/services/documentService.js", "note": "document metadata mapping for this template" },
+			{ "path": "server/src/data/documents.json", "note": "example generated documents use this template" }
+		]
+	}
+}

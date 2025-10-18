@@ -1,0 +1,922 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-001-Information Security Risk Assessment Methodology
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-001-Information Security Risk Assessment Methodology
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	2
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	3
+
+3	Risk Assessment Process	3
+
+3.1	Risk Management Framework	3
+
+3.2	Risk Assessments Frequency and Triggers	3
+
+4	Information Security Risk Assessments and Management	4
+
+4.1	Threat Assessment	4
+
+4.2	Information Security Threat Impact Assessment	4
+
+4.3	Threat Probability Assessment	7
+
+4.4	Inherent Risk	8
+
+4.5	Risk Control Rating	9
+
+4.6	Residual Risks	10
+
+5	Information Security Risk Treatment Options	11
+
+5.1	Developing an Action Plan	11
+
+5.2	Vulnerability Assessment	12
+
+5.3	Reporting and Monitoring of Risk Treatment Plan	12
+
+5.4	Risk Acceptance Criteria	12
+
+5.5	Communication of Risk Acceptance	13
+
+5.6	Documentation requirements	13
+
+
+
+
+
+Purpose
+
+(Company name) (hereafter referred to as “User”) has taken measures to implement a risk assessment methodology to identify the risks to its networks, IT systems, services, and related processes to provide authorized, granular, auditable, and appropriate user access, and to ensure appropriate preservation of data confidentiality, integrity, and availability by the Information Security Policy.
+
+This document outlines the process of identifying and measuring information security risks faced by the User. This information security risk assessment methodology also defines criteria for evaluating the likelihood and consequence of risks and residual risks.
+
+The information security risk assessment methodology was developed based on three parameters: 
+
+Impact due to loss of data confidentiality;
+
+Impact due to failure in system/ data integrity; and 
+
+Impact due to the unavailability of systems/ data for each information asset. 
+
+Further, this information security risk assessment methodology considers the likelihood (probability) of threat occurrence in evaluating the User’s risk exposure.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO. 
+
+
+
+Scope
+
+This asset classification scheme applies to all information assets within the User’s Information Security Management System (ISMS) scope and boundaries, whether stored or transmitted (inside or outside the User’s premises, in physical or digital form), which is in the possession or under the control of the User.
+
+
+
+The scope of the information security risk assessment is limited to the scope and boundaries of the ISMS. This methodology applies to the User, employees, associated contractors, third parties, and information assets within the scope and boundaries of the ISMS.
+
+
+
+
+
+Risk Assessment Process
+
+The User shall perform risk assessment exercises to help ensure that information security risks are identified and suitable risk management strategies are adopted for mitigation. 
+
+The risk assessment exercise shall consider business impact or consequences that may arise due to the loss of confidentiality, integrity, and availability of the User’s information assets. The information assets shall include hardware, software, and relevant information resources.
+
+The risk assessment shall also take into consideration the various threats and vulnerabilities associated with its information assets.
+
+
+
+Risk Management Framework
+
+This procedure was developed with the consultation of the ISO/IEC 31000:2018 Principles of Risk Management and ISO/IEC 27005:2022 Information Security Risk Management guidelines.  
+
+
+
+Risk Assessments Frequency and Triggers
+
+The CISO shall initiate the routine risk assessment process on an annual basis and or when a significant change occurs in the ISMS.
+
+The CISO is responsible for initiating the routine risk assessment process on an annual basis, and additionally, whenever a significant change occurs within the ISMS.
+
+The CISO shall initiate a non-routine risk assessment based on the trigger events indicated below:
+
+Changes to the scope and boundaries of the ISMS;
+
+Addition of new services or sectors of operations;
+
+Addition of new equipment, servers, and applications;
+
+Major changes to application, network, and security architecture;
+
+Major change in process area;
+
+Emergence of new threats and/or vulnerabilities;
+
+Third-party access to the User’s information, premises, or IT systems.
+
+The scope of the non-routine risk assessment shall be specific to cover potential risks that may arise due to the above-mentioned trigger events.
+
+Acceptance of risks and residual risks shall be performed based on the Risk Acceptance Criteria as given in Section 7.4 and the Acceptable Risk Level (i.e. Risk treatment based on the risk value).
+
+Acceptance criteria are determined, discussed, and approved by the Information Security Committee (ISC).
+
+The summary of all the annual risk assessments and non-routine risk assessments shall be communicated to ISC.
+
+
+
+
+
+Information Security Risk Assessments and Management
+
+Threat Assessment
+
+Risk identification is the primary component of Risk Management. Hence, risk identification is vital to manage risk properly. Risk Owners, Managers, and Department heads shall apply an appropriate technique to identify information security risks involved with Usering operations. Once the risks have been identified, the inherent risk rating shall be assessed considering the risk’s likelihood of occurring and the risk impact. 
+
+For risk identification, the following must be taken into consideration;
+
+Risk arising from control lapses;
+
+Risk identified through root cause analysis of operational/ information security-related incidents;
+
+Risk arising from potential infrequent but severe events;
+
+Risk arising from change initiatives; and
+
+External events with information security risk implications for the User.
+
+
+
+Information Security Threat Impact Assessment
+
+This phase of the risk assessment involves calculating an overall impact value that a particular threat may cause to an information asset. 
+
+The following table shall apply to obtain scores for the impact in the inherent risk matrix (Table 1). Values given in the table serve as guidance to decide the impact level. 
+
+In determining the impact, the following parameters shall be considered individually or in combination as applicable to the risk scenario. The impact level shall be derived from user judgment in consideration of all applicable parameters.
+
+
+
+Impact
+
+ 1= Very Low
+
+2= Low
+
+3 = Medium
+
+4 = High
+
+5 = Very High
+
+Confidentiality
+
+A data breach involving p(Company name)licly available information.
+
+A data breach involves information that can be shared with internal employees.The information cannot be shared with third parties without approval.
+
+A data breach involving confidential information.The information cannot be shared with third parties without approval.
+
+A data breach involving strictly confidential information.The information cannot be shared with third parties without approval.
+
+A data breach involving highly sensitive information or Secret information that can be shared with only a designated individual.The information owner shall explicitly approve if the information is to be shared with any party or individual (including third party)
+
+Financial
+
+Insignificant financial losses, injuries, or damages (less than LKR 5,000)
+
+Low-level financial losses, injuries, or damages (LKR 5,001 – LKR 50,000)
+
+Moderate level financial losses, injuries, or damages (LKR 50,001 – LKR 500,000)
+
+Significant financial losses, injuries, or damages (LKR 500,001 – LKR 5,000,000)
+
+Extreme financial losses, injuries, or damages
+
+Regulatory and Legal Compliance
+
+No violation of regulatory compliance or legal requirement.
+
+Compliance breach of a legal or regulatory requirement with no financial impact or penalty. 
+
+Violation of regulatory compliance with a warning from the regulator.Violation of legal requirements and lead to legal implications with financial impact.
+
+Violation of regulatory compliance with a financial penalty. This shall be rated with a financial impact.Violation of legal requirements and lead to legal implications with financial and reputational impact.
+
+Violation of regulatory compliance leading to loss of any product/ Usering license.Violation of legal requirements and lead to legal implications with financial, regulatory, and reputational impact.
+
+Reputation/Recovery
+
+No reputation impact
+
+Few customer complaints.
+
+Customer complaints include negative posts online (e.g., blogs, Twitter, etc.). Customers will be watchful of the incident however not impact future businesses with customers or any potential businesses will.
+
+Widespread negative p(Company name)licity online (e.g., blogs, Twitter, YouT(Company name)e, etc.). Long-lasting reputation damage.
+
+Widespread negative p(Company name)licity online (e.g., blogs, Twitter, YouT(Company name)e, etc.). Long-lasting reputation damage. Criminal prosecutions. Political intervention.Adverse customer attention. Loss of customers and loss of potential business.
+
+Opportunity Cost
+
+Minimum management attention or intervention.
+
+Departmental management's attention to address the issue.
+
+Departmental Management and ISC’s attention to address the issue.
+
+Departmental Management, ISC, and Corporate Management’s attention to address the issue.
+
+Departmental Management, ISC, Corporate Management, and the Board of Directors’ attention to address the issue.
+
+Service
+
+No service unavailability provided to customers.
+
+Minor delays (less than 30 minutes) in the services provided to customers
+
+Minor delays (within 30-60 mins) in the services provided to customers
+
+Customer services will be impacted for more than 1 hour.
+
+Customer services will be impacted for more than 1 day.
+
+Integrity
+
+Negligible impact (financially or other as listed in this table) due to unauthorized changes in the system/ document.
+
+Unauthorized changes or inaccuracy of the information/ system may lead to any low impact as listed in this table (financial, reputational, etc.)
+
+Unauthorized changes or inaccuracy of the information/ system may lead to any medium impact as listed in this table (financial, reputational, etc.)
+
+Unauthorized changes or inaccuracy of the information/ system may lead to any high impact as listed in this table (financial, reputational, etc.)
+
+Unauthorized changes or inaccuracy of the information/ system may lead to any very high impact as listed in this table (financial, reputational, etc.)
+
+Table 1- Impact description
+
+Note: Risk owners/ Department Heads shall use the above table as a guideline to determine the impact of the risk identified. All the parameters shall be considered and a consolidated risk impact score shall be determined based on professional judgment and experience where applicable, considering best practices. 
+
+
+
+Threat Probability Assessment
+
+This phase of the risk assessment involves the identification of threats faced by the User’s information assets. The threat identification will depend on factors such as the physical location of the facility, operations processes at the User, the dependence on technology, and certain other external factors. Once identified, the probability of each threat crystallizing is documented. The following factors may be used in determining the threat probability:
+
+
+
+Threat Frequency: How often the threat may occur, based on statistics and experience;
+
+Measure of deliberate threats: Motivation, capabilities perceived and necessary, resources available to possible attackers, and the perception of attractiveness and vulnerability of the assets for the possible attacker; and
+
+Measure of accidental threats: Geographical location of the premises and factors that could influence human errors and equipment malfunctions.
+
+
+
+Likelihood determination is mostly s(Company name)jective but can be informed by historical data, audit reports, inspections, personal experience, corporate knowledge, insurance claims, surveys, and a range of other available internal and external information. 
+
+Based on the above factors an overall threat likelihood is identified and rated on a scale of 1-5 as per the table below:
+
+
+
+Rating
+
+Likelihood
+
+Meaning
+
+5
+
+Almost Certain
+
+It is easy for the threat to exploit the vulnerability without any specialist skills or resources or it is expected to occur within 1 – 3 months.
+
+4
+
+
+
+Likely
+
+It is feasible for the threat to exploit the vulnerability with
+
+minimal skills or resources or it is expected to occur within 3 – 6 months.
+
+3
+
+
+
+Possible
+
+It is feasible for the threat to exploit the vulnerability with
+
+moderate skills or resources or it is expected to occur within 6 – 12 months.
+
+2
+
+
+
+Unlikely
+
+It is feasible but would require significant skills or resources for the threat to exploit the vulnerability or it is expected to occur within 1 – 3 years.
+
+1
+
+Rare
+
+It is difficult for the threat to exploit the vulnerability or it is not expected to occur within 3 years.
+
+Table 2- Threat Likelihood
+
+
+
+Inherent Risk
+
+Inherent risk is the risk that exists in any process before taking any precautions. This is considered as the assessed level of raw or untreated risk. Inherent Risk Rating is derived considering the likelihood of risk occurring and the risk impact. This represents the level of the risk before considering any control measures. 
+
+The inherent risk rate is calculated as below:
+
+Inherent Risk Rate = Likelihood score x Impact score
+
+All the possible inherent risk rate values are depicted in the table below:
+
+
+
+Risk Impact
+
+Very Low 
+
+Low
+
+Medium
+
+High
+
+Very High
+
+Risk Likelihood
+
+Almost Certain
+
+5
+
+10
+
+15
+
+20
+
+25
+
+Likely
+
+4
+
+8
+
+12
+
+16
+
+20
+
+Possible
+
+3
+
+6
+
+9
+
+12
+
+15
+
+Unlikely
+
+2
+
+4
+
+6
+
+8
+
+10
+
+Rare
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Table 3- Inherent Risk Matrix
+
+Value ranges considered for the categorization of inherent risk ratings are depicted in the following table:
+
+Inherent Risk Rate
+
+Inherent Risk Categorization
+
+Level of Reporting or Action
+
+1-3
+
+Very Low
+
+ Head of the Unit, Head – Operational Risk, and CISO
+
+4-6
+
+Low
+
+ Head of the Unit, Line VP, Head – Operational Risk, and CISO
+
+8-10
+
+Moderate
+
+ Head of the Unit, Line SVP, Head – Operational Risk, CISO, CFO, CRO and ISC
+
+12-16
+
+High
+
+Head of the Unit, CISO, CFO, CRO, and ISC
+
+20-25
+
+Very High
+
+Head of the Unit, CISO, CFO, CRO, CEO, ISC and IRMC 
+
+Table 4 – Inherent risk categorization
+
+
+
+Risk Control Rating
+
+Risk control is the set of methods used by the User to evaluate potential losses and then take action to reduce or eliminate such threats. Existing controls that have been put in place to reduce the risk shall be evaluated with the guidance given in the following table. Control rating should be derived by looking at the overall effectiveness in consideration of control design and control operational effectiveness. Control maturity has been defined considering the COBIT 5 Process capability model and gauging both design and operating effectiveness as described below:
+
+In determining the control rating, the following facts/gauges shall be considered individually or in combination. 
+
+Control Rating
+
+No Controls
+
+Ad-hoc Control
+
+Defined Control
+
+Managed Control
+
+Optimized Control
+
+
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Determining the Effectiveness of the Control Design
+
+Defined and Documented Process 
+
+None
+
+Controls are mentioned in arbitrary ways but not properly documented and approved by the authority 
+
+Controls are properly documented and approved by an authorized officer.
+
+Defined controls strengthened with dual controls (maker/checker), etc.  Defined, documented, and approved controls are reviewed periodically, and required improvements are introduced. 
+
+Defined controls strengthened with dual controls (maker/checker), etc., and roles and responsibilities clearly defined. Defined, documented, and approved controls are reviewed periodically in consideration of best practices and industry standards to establish an optimum set of controls
+
+Determining the Effectiveness of the Control Operations
+
+Control Implementation 
+
+None
+
+ Arbitrarily defined controls are followed in an ad-hoc way
+
+The defined process is not fully implemented or not followed by all concerned.
+
+The defined process is fully implemented. Further, the process is partially automated to ensure the enforcement of the control.
+
+The defined process is fully implemented.
+
+A fully automated mechanism is available to enforce the controls in the process.
+
+Control Effectiveness, automation, and monitoring
+
+Implemented control is not effective
+
+Partial effectiveness is observed for the implemented control
+
+Control implementation is effective and meets risk mitigation objectives
+
+Control implementation is partially automated and manually monitored for compliance
+
+Control implementation is fully automated to assure optimum effectiveness and any exceptions are automatically alerted 
+
+Table 5 – Guidance on deriving control rating 
+
+
+
+Residual Risks
+
+Residual Risk is the risk that is not sufficiently eliminated after considering the control mechanisms or mitigating characteristics of the existing controls. The User computes the residual risk by dividing the Inherent Risk rating by the control rating.
+
+Residual Risk Rating = Inherent Risk / Control Rating
+
+The rating of residual risk is categorized into a five-point scale as shown in the table below:
+
+Residual Risk Classification
+
+Residual Risk Rating
+
+Risk Treatment Action
+
+Very Low
+
+<3
+
+Well-controlled at present- No action is required at this juncture.
+
+Low
+
+4-6
+
+Review the controls to reduce the risk to an acceptable level. Risk acceptance shall be approved by the Risk Owner and reported to CISO.
+
+Moderate
+
+7-10
+
+Review the controls to reduce the risk to the acceptable range within a justifiable time. Risk acceptance shall be approved by the Risk Owner, Line VP, Head – Operational Risk, CISO, and IRMC.
+
+High
+
+11-19
+
+Controls need certain improvements on an urgent basis. Risk acceptance shall be approved by the Risk Owner, CFO, CRO, CISO, IRMC, and reported to ISC.
+
+Very High
+
+>20
+
+Controls need significant improvements, on a priority basis. Risk acceptance shall be approved by the Risk Owner, CISO, CFO, CRO, ISC, IRMC, and reported to the Board of Directors
+
+Table 6 –Residual risk categorization
+
+
+
+Information Security Risk Treatment Options
+
+Risk owners shall decide on the best option to treat an information security risk. The following options are available for the risk owners to treat a risk:
+
+Avoiding the risk;
+
+Implementation of additional controls to reduce the impact of risk – Controls can be selected from ISO/IEC 27001:2022 Annexure A.
+
+Transfer of risk – outsourcing with control measures, insurance, etc.; and
+
+Risk acceptance – in line with the risk acceptance criteria stated in this risk assessment procedure.
+
+
+
+Developing an Action Plan
+
+Whenever residual risk of any risk is found to fall in the ‘Moderate’, ‘High’, or ‘Very High’ category, an action plan must be developed for appropriate and prompt corrective action by the risk owner/department head.
+
+The following shall be included in the risk treatment plan:
+
+Official responsibility for the relevant Risk; 
+
+Action plan to resolve the deficiency; and
+
+Implementation date for action plan.
+
+
+
+Vulnerability Assessment
+
+A vulnerability assessment is conducted to determine the adequacy and effectiveness of control measures employed by the User to prevent potential threats from crystallizing. This involves identifying the control weaknesses that could be exploited by a threat leading to a compromise of confidentiality, integrity, and availability of an asset. As part of this phase, inherent security controls are identified and considered.
+
+
+
+Reporting and Monitoring of Risk Treatment Plan 
+
+The department head / Risk owner shall s(Company name)mit the Risk Treatment Plan to ISC. ISC will review the same for completeness/consistency and forward it to ISC for acceptance. ISC will communicate Department head / Risk owner to initiate implementation activities (risk mitigation activities - This is after acceptance by ISC and in consideration of possible ISC feedback) 
+
+Once risk mitigation activities are initiated, the Department head / Risk owner shall report quarterly progress to ISC through ISC, which facilitates ISC to table exceptions or long-delayed mitigation activities to ISC.
+
+
+
+ Risk Acceptance Criteria
+
+The information security risk acceptance shall be based on the following criteria:
+
+the cost of controls is significantly higher than the possible benefits gained from implementing such controls;
+
+acceptance of risk does not violate any legal or statutory requirements;
+
+regional, socioeconomic, and environmental aspects that prevent the implementation of controls; and
+
+the possible adverse impacts on business operations due to the implementation of the controls and the related stakeholders’ concerns and priorities.
+
+
+
+Risks could be accepted if accepting such risks does not impact the User’s ability to effectively operate the ISMS.
+
+
+
+Communication of Risk Acceptance
+
+For information security risks that are suggested for acceptance, the following details shall be presented at the time of requesting approval from ISC. Communication for risk acceptance shall happen with the s(Company name)mission of the Risk Treatment Plan.
+
+An internal memo should be prepared by the asset owner and/or process owners for accepting risks. The memo shall include the following:
+
+Unique Risk ID, department, and business process area affected;
+
+Information assets in consideration;
+
+Description of the risk;
+
+Justification for the risk acceptance;
+
+Criteria for risk acceptance as per this methodology; 
+
+Possible compensating controls; and
+
+Any plans to reduce the risk in the future (if any).
+
+
+
+The memo should be addressed to ISC and copied to the CISO. ISC and/or other committees that are delegated to accept risk (to be confirmed by the CRO) shall validate the risk acceptance criteria by reviewing the documented justification in line with the risk acceptance criteria given in the risk assessment methodology. A member of ISC, on behalf of the ISC, shall sign the memo approving the risk acceptance.
+
+If the acceptance requires approval from the CEO/IRMC, the memo will be communicated by the CISO for approval.
+
+
+
+Documentation requirements
+
+Each department head/risk owner shall maintain the following risk assessment-related documentation: 
+
+Risk assessment documents; 
+
+Risk acceptance memos;
+
+Approval received for risk acceptance; 
+
+Evidence for completing risk mitigation actions;
+
+Other evidence in respect of the process; and
+
+All documents shall be retained for the past seven years’ period.
+

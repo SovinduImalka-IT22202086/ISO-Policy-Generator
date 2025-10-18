@@ -1,0 +1,12 @@
+=== Sheet: Issue Tracker (1/1) ===
+No.	System/Device/Service Name	Vendor	Issue Description	Issue Identified Date & Time	Issue Reported Date & Time	Report to Vendor (Yes/No)	Issue ID (Given By Vendor)	Issue Resolved Date & Time	Status (Open/ Closed)	Comments
+										
+										
+										
+										
+										
+										
+										
+										
+										
+										

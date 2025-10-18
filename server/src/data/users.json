@@ -1,0 +1,35 @@
+[
+  {
+    "id": "u-1760171282856",
+    "name": "Administrator",
+    "email": "admin@local",
+    "role": "admin",
+    "roles": [
+      "admin"
+    ],
+    "status": "active",
+    "createdAt": "2025-10-11T08:28:02.856Z",
+    "password": "$2a$10$qLVpfloQG7rWEWa2oy2ug.Q48VphRc4NOhq8djV/eC/c1GUt.HKeC"
+  },
+  {
+    "id": "u-admin",
+    "name": "Administrator",
+    "email": "admin@local.com",
+    "role": "admin",
+    "roles": [
+      "admin"
+    ],
+    "status": "active",
+    "createdAt": "2025-10-03T00:00:00.000Z",
+    "lastLogin": null,
+    "password": "$2a$10$qLVpfloQG7rWEWa2oy2ug.Q48VphRc4NOhq8djV/eC/c1GUt.HKeC"
+  },
+  {
+    "id": "u-1759486806191",
+    "name": "sachi",
+    "email": "sachi@123gmail.com",
+    "role": "viewer",
+    "status": "active",
+    "createdAt": "2025-10-03T10:20:06.191Z"
+  }
+]

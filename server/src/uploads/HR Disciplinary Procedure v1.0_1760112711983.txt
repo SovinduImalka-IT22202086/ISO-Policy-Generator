@@ -1,0 +1,434 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-018-HR Disciplinary Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-018-HR Disciplinary Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Head of Human Resources
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	2
+
+1.5	Exceptions	2
+
+2	Scope	2
+
+3	Informal Procedure	2
+
+4	Formal Disciplinary Procedure	3
+
+4.1	Investigation	3
+
+4.2	Less Serious Misconduct	3
+
+4.3	Serious Misconduct	5
+
+
+
+
+
+
+
+Purpose
+
+(Company name) (hereafter referred to as “User”) expects a high standard of conduct, attendance, and job performance from staff and it is the responsibility of all employees to ensure that their conduct is conducive to organizational policies and procedures.
+
+The HR Disciplinary Procedure is designed to clarify the rights and responsibilities of management, employees, and representatives where employees become liable to disciplinary action because they are unable to meet or maintain the required standards governing conduct at work.  Confidentiality will be maintained at all stages of the process.
+
+The objectives of the procedure are:
+
+to provide a fair and well-defined framework for dealing with disciplinary matters
+
+to protect the interests of both the organization and its employees
+
+to provide for full and speedy investigation by management of all the relevant facts so that disciplinary action where necessary, can be applied equitably.
+
+The Human Resource Department is involved in the use of the procedure to ensure consistency and fairness and shall also be available for support and guidance concerning the process.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the Head of HR. 
+
+The ISC shall approve this procedure.
+
+The Head of HR and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Head of HR.
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Scope
+
+The process included in this document applies to all employees and temporary staff working with/ for the User.
+
+
+
+Informal Procedure
+
+It is important to recognize that many problems and difficulties can and should be resolved without recourse to the formal disciplinary procedure.  The organization recognizes that before the formal disciplinary procedure is invoked, it may be appropriate to deal with many issues through the discussion of a complaint (concerning, for example, unsatisfactory conduct) with the member of staff and that with appropriate guidance and supervision, the matter may not need to progress to the formal stage.  The formal procedure is intended to be used for problems that are serious in themselves or because they remain unresolved after informal processes have not achieved a satisfactory solution.
+
+Concerns about a member of staff’s conduct may be discussed informally with the member of staff by their supervisor or HR department representative and provide informal advice or a verbal warning, without going for the formal procedures where it is appropriate.  A record of such discussions shall be maintained in the employee’s file if necessary. In these circumstances, the member of staff will have every opportunity to discuss and make any comment on the concern. If the conduct continues to be unsatisfactory following informal discussion/guidance, it will be necessary to progress to the formal procedure.
+
+
+
+Formal Disciplinary Procedure
+
+The organization can enter the disciplinary procedure where it is appropriate at any stage depending on the seriousness of the issues. 
+
+
+
+Investigation
+
+The first stage of the process is to conduct a formal investigation into the alleged misconduct to identify the gravity of the situation.  The investigation is to establish whether there is a case to answer and to ascertain the facts as far as possible to judge whether recourse to any further stage in the procedure is appropriate.  The employee may or may not be suspended during the period of the investigation.  
+
+The investigating officer (usually the Head of HR or appointed staff member by the Head of HR) will investigate thoroughly the facts of the matter, including the employee’s version of events. Any information obtained by the investigating officer during the investigation shall be recorded and may be presented to the higher management if required.
+
+Depending on the circumstances of the allegations, it may not always be necessary to investigate meeting with the employee.  If a meeting is held, the HR department will give the employee a warning and reasonable time to prepare.
+
+If there is no evidence of misconduct, no further action will be taken and all parties concerned in the investigation will be informed.
+
+If further actions are required to handle the misconduct, the User shall invoke the following procedure.
+
+
+
+Less Serious Misconduct
+
+Examples of less serious misconduct may include, but are not limited to: 
+
+Late Attendance 
+
+Unapproved absence or unacceptable levels of absence 
+
+Misuse of working time 
+
+Not adhering to the User process
+
+Where less serious misconduct is deemed to have occurred, the following process will be followed.
+
+Step 1: Give a formal verbal warning on the nature of the misconduct and expected behavior in the future.
+
+Step 2: Give a first formal written warning, the details of which will be placed on employees’ personnel file. The warning will remain on file unless the company decides to remove it.
+
+The first warning letter will include:
+
+The nature of the misconduct;
+
+The fact that it is a written warning under the HR Disciplinary Procedure;
+
+What is expected in the future; and
+
+The date(s) on which disciplinary action will be reviewed if required.
+
+
+
+Step 3: Give a final warning if the formal verbal and written warnings are not heeded or there is further misconduct or poor performance. This will state that further poor performance or misconduct will result in dismissal. This warning will also remain on file unless the company decides to remove it. 
+
+The final warning letter will include:
+
+The nature of the misconduct;
+
+The fact that it is a final written warning under the HR Disciplinary Procedure;
+
+What is expected in the future;
+
+That if these improvements are not made or there is further misconduct this would lead to further disciplinary action to consider the termination of the member’s employment; and
+
+The date(s) on which disciplinary action will be reviewed.
+
+
+
+Step 4: Dismiss you, either summarily or on notice, if the final warning is not heeded, or if there is further poor performance or misconduct. 
+
+A single act of less serious misconduct will not normally justify dismissal, but if the employee commits more than one act of less serious misconduct, not necessarily of the same nature, this may be viewed as serious misconduct and thereby make the employee liable to dismissal.
+
+In addition, less serious misconduct can also result in action being taken against the wrongdoers, based on factors such as the employee’s work history, experience in the company, position in the company, extenuating factors, and frequency of the occurrences. 
+
+Referral to counseling/training 
+
+Withholding of a promotion 
+
+Stoppage of increments 
+
+Transfer 
+
+Temporary suspension without pays
+
+Financial penalties
+
+
+
+Serious Misconduct
+
+Where serious misconduct is deemed to have occurred you may be dismissed without notice and payment instead of notice. 
+
+Examples of serious misconduct may include, but are not limited to: 
+
+Any material breach of the terms of the employment agreement, associate handbook, or ISMS policies and procedures; 
+
+Breach of Non-Disclosure Agreement;
+
+Non-adherence to User Acceptable Usage Policy
+
+Any dishonesty or theft;
+
+Assault;
+
+Ins(Company name)ordination;
+
+Any situation where you behave in a manner likely to bring you, or the company into disrepute; 
+
+Falsification of the company records; 
+
+Willful damage to the company property; 
+
+Any acts of violence, threatened violence, harassment, horseplay, bullying at the workplace or whilst in the course of duties for the organization 
+
+Being drunk or using illegal s(Company name)stances or drugs at the workplace 
+
+Wrongfully disclosing {organization name} information; and 
+
+Unauthorized or inappropriate use, destruction, mutilation, alteration, or disclosure of official information, documents, or records including computerized systems.
+
+
+
+However, to ensure that fair treatment and principles of natural justice are ensured, in instances of serious misconduct the following steps will be followed.
+
+
+
+Step 1: HR or relevant authorized personnel will carry out a preliminary investigation into the matter to verify and clarify the complaint against the alleged employee. 
+
+
+
+Step 2: Based on the recommendation of the preliminary investigators and the evidence gathered the alleged employee will be issued a Show-Cause Letter/Charge sheet. Alleged employees will be required to respond to the letter within 7 days of receiving the Show-cause letter. 
+
+
+
+Step 3: Based on the response of the alleged employee, the company/HR will decide,
+
+To set aside the allegations of misconduct 
+
+To further inquire into the misconduct 
+
+To dismiss the employee
+
+
+
+Step 4: In the event the company decides to inquire into the misconduct further, the company will proceed to hold a domestic inquiry. An independent labor relations specialist will be called upon to be the inquiring officer. This inquiring officer will hold a formal inquiry by providing the opportunity for the alleged employee to prove his/her innocence. No outside representation for the alleged employee will be allowed to get involved in such an inquiry. 
+
+
+
+Step 5: Based on the inquiring officers’ recommendation and factors such as the employee’s work history, experience in the company, position in the company, extenuating factors, and frequency of the occurrences, the management will decide the action to be taken against the employee.
+
+
+
+Disciplinary action will be taken against wrongdoers for serious misconduct,
+
+Withholding of a promotion 
+
+Stoppage of increments 
+
+Transfer 
+
+Temporary suspension without pays
+
+Financial penalties 
+
+Termination of employment
+
+
+

@@ -1,0 +1,12 @@
+[
+  {
+    "email": "admin@local.com",
+    "password": "$2a$10$9jbpPOGw7axMfe2mDNEwfuuDvFUeJXbd0QNp8QDCSRWIySHS./uGO",
+    "name": "Admin"
+  },
+  {
+    "email": "testdev@local.com",
+    "password": "./uGO",
+    "name": "Test Dev"
+  }
+]

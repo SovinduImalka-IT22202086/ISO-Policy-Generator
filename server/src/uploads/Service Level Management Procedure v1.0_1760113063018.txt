@@ -1,0 +1,442 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-004-Service Level Management Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-004-Service Level Management Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	2
+
+3	Service Catalogue	3
+
+4	Service Level Agreement (SLA)	3
+
+5	Service Level Reporting	5
+
+6	Monitoring Service Levels	5
+
+7	Periodic SLA Review	6
+
+8	Secure Exit Process	6
+
+
+
+
+
+
+
+Purpose
+
+This procedure has been developed to comply with the Information Security Management System (ISMS), (Company name) (hereafter referred to as “User”) Information Security Policy.
+
+The purpose of this procedure is to ensure that the User and its third-parties:
+
+Understand their obligations as third-party service providers and service recipients; 
+
+Legitimate and agreed requirements are met within agreed service levels and scope; performance is recorded; and 
+
+Third-party services are monitored to meet business requirements. 
+
+
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CIO. 
+
+The ISC shall approve this procedure.
+
+The CIO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Officer (CIO).
+
+Interested parties can obtain the latest version of this document from the CIO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO.
+
+
+
+Scope
+
+This document outlines a procedure for managing information security risks associated with third-party vendors and suppliers (hereafter referred to as “third-party”) supporting the User. The procedure applies to all third parties whose services fall within the scope and processes defined in the Information Security Management System (ISMS) scope document.
+
+
+
+Service Catalogue
+
+Process owners validate agreements (SLA) with all parties before entering a formal SLA. User will establish a service catalogue that defines all the services provided by third-parties. 
+
+The service catalogue(s) will be maintained and updated by the process owners and reported to the head of the respective department.
+
+The service catalogue will include information such as the following but not limited to:
+
+Name of the service;
+
+Contact details;
+
+Service Level Targets; 
+
+Service hours and exceptions; and 
+
+Security arrangements, etc.
+
+
+
+The respective Head of the Department shall review the service catalogue(s) on a periodic basis to ensure that it remains relevant.
+
+
+
+Service Level Agreement (SLA)
+
+The third-party SLAs will include but not be limited to the following:
+
+Service Level Agreement Overview
+
+This section shall identify all parties participating in the agreement, including the User and the third-party.
+
+Description of Services
+
+Supported Systems: This section shall provide a detailed list of all information systems or IT infrastructure included within the scope of the agreement.
+
+Services Included: This section shall comprehensively outline the specific services the SLA covers. This may include system management, application support, data center services, etc.
+
+Services Excluded: This section shall explicitly define any services not included within the scope of the SLA, ensuring a clear understanding of service boundaries.
+
+Service Delivery Method: This section shall describe how services will be delivered, outlining the Third-party's communication channels and support models.
+
+Validity Period: This section shall define the effective start and end dates of the SLA. This might be a fixed period or remain in effect until a superseding agreement is established.
+
+Termination Clause: This section may outline conditions under which either party can terminate the agreement, along with any associated notification requirements.
+
+Service Performance
+
+This section shall establish specific, measurable, achievable, relevant, and time-bound (SMART) objectives for key service metrics. These metrics will monitor, track, and report on the Third-party's performance in delivering the agreed-upon services.
+
+Service Level Targets (SLTs)
+
+Performance Metrics: This section shall define specific, measurable performance metrics aligned with the previously defined SLOs. These metrics will assess the Third-party's adherence to the agreed-upon service levels. The supporting services on which the delivered service depends will be documented and agreed upon with each third party. This includes internal groups providing part of the third-party’s service.
+
+The contents are formally agreed upon and authorized by business owners and third-party representatives and communicated to all affected parties.
+
+Service Availability
+
+Service Hours: This section shall define the standard operating hours during which services are expected to be available. It may also address any date exceptions like weekends or p(Company name)lic holidays.
+
+Critical Business Periods: This section may define specific periods considered critical for business operations, potentially requiring enhanced service availability or support arrangements.
+
+Out-of-Hours Coverage: This section may outline provisions for out-of-hours support, defining any additional costs or limitations associated with such services.
+
+Communication and Reporting
+
+Communication Channels: This section shall define the designated channels for routine communication, escalation processes, and reporting procedures between both parties.
+
+Reporting Requirements: This section may establish specific reporting formats and frequencies for service performance data and relevant incident reports.
+
+Contact Information
+
+This section shall provide contact information (name, phone number, email address) for designated personnel authorized to handle emergencies, participate in incident resolution, and coordinate recovery or workaround activities.
+
+Scheduled Maintenance and Interruptions
+
+This section shall define the process for notifying the User of scheduled maintenance activities that may cause service interruptions. It might also stipulate minimum notification periods and service impact expectations.
+
+User Responsibilities
+
+This section shall outline the User's responsibilities regarding information security, data protection, and any actions necessary for ensuring the smooth delivery of services.
+
+Third-party Responsibilities and Liabilities
+
+Security and Compliance: This section shall establish the Third-party's obligations for maintaining robust security measures, adhering to relevant data protection regulations, and promptly notifying the User of any security incidents.
+
+Liability Clauses: This section may define the Third-party's limitations of liability for service disruptions or performance failures, adhering to established industry standards.
+
+Impact and Priority Guidelines
+
+This section may define a system for classifying incidents based on their severity and potential business impact. This will guide escalation procedures and response timeframes.
+
+Escalation and Notification Procedures
+
+Escalation Process: This section shall establish a clear escalation protocol for unresolved issues or service disruptions, outlining the chain of communication within the Third-party's organization.
+
+Notification Requirements: This section shall define the timeframe for notifying the User of identified issues, service interruptions, or security incidents.
+
+Complaints Handling Procedure
+
+This section shall describe the process for addressing complaints or disputes regarding service performance, outlining the communication channels and potential resolution pathways.
+
+
+
+Service Level Reporting
+
+The requirements for service reporting shall be agreed upon and recorded for third-parties.
+
+Service level reports will be provided as defined in the SLA with the third party where applicable.
+
+All third parties shall be required to execute non-disclosure agreements (NDAs) by the Information Security Policy.
+
+Process owners may utilize a designated Issue Tracker (maintained either by the User or service third-party) to document and monitor all issues related to third-party services. Identified issues will be escalated to the designated Point of Contact (POC) representing the relevant third-party(s) for resolution.
+
+
+
+Monitoring Service Levels
+
+Agreement owners will review periodic reports from third party service providers annually or whenever a significant change occurs. Process owners, shall review the issue tracker quarterly.
+
+The Head of Department is responsible for implementing appropriate corrective measures in response to non-compliance with established service levels or instances of unsatisfactory performance.
+
+
+
+Periodic SLA Review
+
+Process owners will conduct periodic reviews of existing Service Level Agreements (SLAs) to ensure continued relevance and appropriateness. The frequency of these reviews (e.g., quarterly, semi-annually, or annually) will be determined by the specific terms and duration of each SLA, as outlined within the service catalogue.
+
+Contents of the SLA may be amended as required. The SLA should be changed when events such as the following occur:
+
+The information technology and operating environment have changed;
+
+The internal customer or User’s third-party customer/clients/third party service providers (for third-party SLA) expectations and/or needs have changed;
+
+Changes in workloads;
+
+Metrics, measurement tools, and processes have evolved; and
+
+Any other reason that may improve the effectiveness of the service delivered or the SLA itself.
+
+After obtaining appropriate approvals, mutual agreement on the updated/modified SLA will be obtained and communicated to all affected parties by the department head.
+
+
+
+Secure Exit Process
+
+The User shall establish a formal offboarding process to govern the secure and controlled termination of all engagements with third parties. This process is designed to mitigate disruption to User operations, safeguard sensitive information, and facilitate a seamless transition to alternative solutions, should such a contingency become necessary.
+
+The User will provide a notification to the third party regarding the termination of the agreement, clearly outlining the effective date and any contractual termination clauses that apply.
+
+The User will disable all third-party access to User systems and data, including user accounts, network access, and application privileges.
+
+All relevant documentation associated with the third party's services will be reviewed and updated to reflect the termination of the relationship. This could include system configurations, operational procedures, and user manuals.
+
+Throughout the secure exit process, the User will maintain the confidentiality of sensitive information and adhere to all contractual obligations.
+
+All documentation related to the secure exit process, including notification letters, data inventory reports, and exit meeting minutes, will be retained accordingly.
+

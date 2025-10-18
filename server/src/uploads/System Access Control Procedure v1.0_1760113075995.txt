@@ -1,0 +1,966 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-015-System Access Control Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-015-System Access Control Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	3
+
+3	Application and Information Access Control	3
+
+3.1	Information Access Restrictions	3
+
+3.2	Sensitive System Isolation	4
+
+4	Business Requirements for Access Control	4
+
+5	Mobile Computing and Remote Working	4
+
+5.1	Mobile Computing	4
+
+5.2	Remote Working	5
+
+6	User Account Management	6
+
+6.1	User Identification and Authentication	6
+
+6.2	User Creation	6
+
+6.3	User Registration and Privilege Management	6
+
+6.4	Active Directory and Email Account Creation	7
+
+6.5	Modifications	7
+
+6.6	Termination	7
+
+6.7	Remote Access	7
+
+6.8	User Access Review	8
+
+7	User Account Management for External Parties	9
+
+7.1	Creation/ Modification	9
+
+7.2	Termination	9
+
+8	Administrative Access Rights Procedure	9
+
+8.1	Local Administrative Rights Creation/Modification	9
+
+8.2	Administrative Access Provision/Modification	10
+
+8.3	Administrative Access Reviews	10
+
+8.4	Requirements and Guidelines for Administrative Rights Granted	10
+
+8.5	Administrative Access Monitoring	11
+
+8.6	Admin Rights Termination	11
+
+8.7	Responsibilities	11
+
+9	Access Management for Information System Audits	12
+
+10	Password Management	13
+
+11	Network Security Management	13
+
+11.1	Network Services	13
+
+11.2	Wireless Networks	13
+
+11.3	User Authentication for External Connections	13
+
+11.4	Equipment Identification in Networks	13
+
+11.5	Remote Diagnostic and Configuration Port Protection	14
+
+11.6	Segregation in Networks	14
+
+11.7	Network Connection Control and Network Routing Control	14
+
+11.8	Session Management	15
+
+11.9	Secure Log on Procedures	15
+
+12	Use of Operating System Utilities	15
+
+13	User Responsibilities	16
+
+13.1	Unattended User Equipment	16
+
+
+
+
+
+
+
+Purpose
+
+This procedure has been developed to comply with the Information Security Policy of (Company name), (hereafter referred to as “User”).
+
+The purpose of this procedure is to ensure that only authorized personnel are provided access to information and information processing facilities (including operating systems, networks, and applications). Thus, helps ensure the protection of availability, confidentiality, and integrity of information from unauthorized access, malicious intent, compromise, and theft.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO. 
+
+
+
+
+
+Scope 
+
+This policy applies to all users of information assets of the User, including User employees, temporary employees, vendors, business partners, contractors, and consultants. 
+
+All Information Systems Environments (IS Environments) operated and/or used by the User, including those information systems accessed under formal or informal agreements with external parties and associated entities of the User.
+
+The term "IS environment" defines the total environment within which information is processed, stored, and transmitted, including, but not limited to, all documentation, physical and logical controls, personnel, hardware (e.g., servers, desktops, network devices, and wireless devices), software, information, and media.
+
+The System Administration, IT Infrastructure Team, and IT Development Team (hereafter referred to as “Access Provisioning Team” unless the task/activity is unique to a specific team) shall be responsible for the provisioning, modification, reviewing, and deletion of user IDs.
+
+
+
+Application and Information Access Control
+
+Information Access Restrictions 
+
+Access to information processing facilities shall be restricted by the defined access control policy. 
+
+Access given not according to the access control policy shall be supported with a valid justification and approved by the data owners.
+
+All users must only be provided with the minimum level of access required to perform their duties. It is the responsibility of the Information System owner to ensure the following controls are used to limit user access: 
+
+Logical security within an application;
+
+Controlling access from other applications; 
+
+Limiting the availability of unauthorized options; 
+
+Restricting access to command line-driven navigation; 
+
+Restricting application content and functionality; 
+
+Limiting file permissions, e.g. allowing only read access; and
+
+Controlling the distribution of output media.
+
+Users given command line access to systems must, where feasible, be limited to the access or service needed as identified by the Information System owner. This may include restricted shells, application menu restrictions, and other similar control specifications.
+
+Sensitive System Isolation 
+
+The User must explicitly identify and document systems classified as highly sensitive using a risk assessment. Systems processing or storing highly sensitive information must be logically and physically (as per the technical feasibilities) segregated from other networks or systems as determined by the business requirements.
+
+
+
+Business Requirements for Access Control
+
+The creation, modification, and termination of user access rights and privileges must be controlled and monitored.
+
+Any User information system or information processing facility access shall be granted only after documented approval.
+
+A formal record shall be maintained, and be available, detailing all users registered to use a particular information system or information processing facility. This may be maintained either automatically by the administration of the information processing facility or manually.
+
+Where the records are maintained within an information system, functionality must be available to provide reports to the designated business process owners, providing details of registered users and their access rights.
+
+User must confirm that they understand the conditions of access that they have been granted, by signing the agreement to comply with the acceptable usage policy.
+
+Access to information processing facilities and official information must be authorized and approved with proper business justification. Minimum level of privilege/ access (least privilege) shall be given as required to perform their respective job responsibilities.
+
+For third-party contractors, consultants, temporary workers, or vendor personnel, access to User IT assets will be provided only based on a contractual agreement that requires such parties to abide by the information security policies and procedures of the User.
+
+Access to critical business information assets and activation of user accounts for third-party contractors, consultants, temporary workers, or vendor personnel must only be in effect when the individual is actively performing service for the User.
+
+
+
+Mobile Computing and Remote Working
+
+Mobile Computing
+
+The IT Security and Governance team is entrusted with the implementation of enhanced security measures for all mobile computing and communication devices issued by the User. These robust measures will encompass the following:
+
+Encryption of storage media;
+
+Data loss prevention mechanism;w
+
+Power-on passwords; 
+
+Devices for physically securing mobile equipment; 
+
+Protection of data being transmitted to and from the mobile device, particularly when using wireless access (e.g. VPN, SSL, or PGP); and 
+
+Additional logical authentication controls for network access (e.g. SecureID Tokens)
+
+In accordance with the User's backup procedure, all users are obligated to regularly back up data stored on their User-issued mobile devices.
+
+The User will establish comprehensive processes to address insurance needs, legal implications, and security requirements specific to the use of mobile devices for User activities.
+
+Remote access to the User's information processing systems is strictly limited to authorized users following successful completion of a rigorous authentication process.
+
+An awareness program will be specifically designed and offered to all employees who utilize mobile computing and communication devices. This program will comprehensively address the specific security risks associated with mobile device usage.
+
+
+
+Please refer: Backup and Recovery Procedure
+
+Remote Working
+
+The utilization of remote access software on User computing resources is strictly prohibited unless prior written authorization is obtained from the CISO.
+
+The CISO will only grant approval for remote work environments that demonstrably meet the following stringent security control criteria, which are fully aligned with the User's information security policy:
+
+These environments will be s(Company name)ject to comprehensive assessments to ensure compliance with established physical security requirements.
+
+The implementation of secure communication protocols is mandatory for all approved remote work environments
+
+Controls will be implemented to prevent any unauthorized access to User information assets.
+
+Remote work environments should not create any software licensing obligations or liabilities for the User.
+
+Adequate security solutions must be deployed to guarantee the safety and integrity of remote access connections.
+
+In instances where personal devices do not satisfy the User's stringent security standards, the User will provide suitable equipment and implement appropriate security controls for approved remote work environments.
+
+All users who access User information within a home office environment are obligated to:
+
+Possess a comprehensive understanding of potential security threats that may exist within their work environment; and
+
+Implement appropriate and effective measures to safeguard the confidentiality of all accessed User information.
+
+
+
+User Account Management
+
+User Identification and Authentication
+
+Authorized users will be granted user ID creation and access to information systems after their identities have been verified. The Access Provisioning Team shall ensure that each user is assigned a unique user ID and a complex password. User ID naming convention must be consistent and documented.
+
+
+
+User Creation
+
+The Access Provisioning Team shall control the creation, change, and termination of user access rights and associated privileges of the systems by the process ownership assigned to them to manage and control. 
+
+
+
+User Registration and Privilege Management
+
+Defined workflows and processes for individual information systems and processing facilities shall be followed when granting, modifying, or revoking access rights of a user. This should include user access creation for:
+
+Windows Domain;
+
+Email;
+
+IT infrastructure;
+
+Physical access managed by IT; and
+
+Other systems and applications (controlled and managed by the respective unit).
+
+The process shall include the details of how the access request will come to the IT Department, the forms to fill, department or application owner approval, rights to be given, and things that the IT Department will check before providing approval.
+
+The creation of a shared ID is only permitted in exceptional circumstances. The request for a shared ID must be accompanied by a legitimate business requirement. Before authorizing the creation of a shared user ID, approvers must ensure that the business requirement is valid and cannot be met using one or more unique IDs. Access to such shared IDs must be strictly controlled, with a log book recording each usage of the ID along with the name/employee number of the users gaining access and the reason for gaining access to the ID.
+
+User access shall be terminated as informed by the Human Resources (HR) Department when a user resigns or is terminated, user access shall be disabled when a user is suspended.
+
+A formal record of all user access privileges awarded, changed, or revoked on User information processing facilities must be maintained and made available for examination.
+
+The IT department shall create and adhere to a formal baseline access matrix for its IT systems and information processing facilities, clearly indicating the rights of user roles.
+
+
+
+Active Directory and Email Account Creation
+
+When a new employee joins the User, the HR department will send user information to create the user account. 
+
+The new user will get access to the User’s domain, Email access, internet access, and file server access for the employee’s relevant access.
+
+The Access Provisioning Team will then create the user on the domain, and the username will be created by using the request made by the HR department.
+
+The Access Provisioning Team will generate a random password by the password management procedure for the user's first login to the internal network. Initial login information will be shared with the immediate supervisor. 
+
+Upon the first login to the account, the user will be prompted to change the password.
+
+
+
+Please refer: Password Management Procedure
+
+Modifications
+
+Users will request modifications to their user accounts (first/last name or login) through the Department's head. 
+
+The Access Provisioning Team will then check whether the user already exists and provide the necessary access rights and changes to the accounts.
+
+
+
+Termination
+
+When a user is resigning, the HR Department will share the details of the resigning user details to the Access Provisioning Team to remove access. 
+
+The Access Provisioning Team will remove the domain user account; email and other access revoke immediately after the effective resignation date.
+
+
+
+Exception: When required, after analyzing the business justification, the Access Provisioning Team can enable the user account temporarily for that user, after getting formal approval from the CISO. The Access Provisioning Team shall keep the records of such approvals. 
+
+
+
+Remote Access
+
+Remote Access to protected resources must be secured from unauthorized users from an untrusted environment.
+
+Remote access to the User's network is only permitted for employees or business partners approved by the direct Manager/Business Head and CISO, with a clear business justification provided. 
+
+Access must be granted only on a need-to-know and need-to-access basis.
+
+Requests for remote access to the network must be s(Company name)mitted in writing to the IT Security and Governance team and CISO for review. 
+
+In case the access request is for a non-User employee, the user must be a supplier/consultant approved by the CISO. For identification purposes, Sri Lankan nationals must provide a copy of a valid National ID card, driving license, or passport document, and if the user is a foreign national, a valid passport copy must be provided.
+
+Remote access to business information systems across p(Company name)lic networks (e.g., Internet) must be allowed only after successful identification and authentication of the user. 
+
+Authentication to the User’s network must be based on user IDs assigned to specific individuals. 
+
+Generic and shared IDs must not be allowed.
+
+Remote users must be provided access only to those resources that they are specifically authorized to use.
+
+The Access Provisioning Team shall maintain the list of users with remote access and their access privileges. 
+
+The list of authorized remote users shall be reviewed periodically by the Access Provisioning Team and obtain clearance for the same from the IT Security and Governance team.
+
+
+
+User Access Review
+
+User access privilege reviews must be carried out independently from the user access management function in charge of creating, altering, and deleting user accounts in information systems.
+
+The Access Provisioning Team shall extract a report from business applications/systems that includes the active users in the system and the respective permission given to each user.
+
+The report will be forwarded to the Head of Department in the respective process area to check if the user accounts and permissions are valid and if any changes are needed. 
+
+The Department Head will respond to the Respective Process Owners via email within 7 working days, and the respective Process Owners will make the necessary adjustments. 
+
+If there is no response from the Head of Department Respective process owners will consider that no changes are required, and the accounts are valid.
+
+User information systems must be s(Company name)ject to a periodic review of access rights. The system's criticality will determine the review requirements and frequency. 
+
+The access review initiator is responsible for creating a separate process document that details the review process. Immediate superiors, business process owners, or divisional managers must confirm that users and their access rights remain appropriate. Once an access list is received for review, the access reviewer must confirm the appropriateness of access rights and respond. 
+
+Periodic reviews of user access rights of select IT infrastructure shall be performed by IT process owners and IT unit heads and the results shall be s(Company name)mitted to the Head of Data Center.
+
+Review of users with privileged access rights shall be carried out much more frequently than for the normal users.
+
+User access reviews will be conducted in the frequencies defined below (for normal and privileged users):
+
+Quarterly for critical information systems;
+
+Bi-annually non-critical information systems are exposed to customer data and confidential non-customer data;
+
+At least once every two years for systems where customers and their authorized representatives are registered to use; and
+
+At least on an annual basis for all other information systems.
+
+The rights of the user to access information systems or information processing facilities shall be disabled where accounts are identified: 
+
+To which users no longer have authorized access; or 
+
+That has been inactive for more than three (3) months. 
+
+Before disabling access rights, these inactive accounts shall be evaluated to identify their business need.
+
+
+
+User Account Management for External Parties
+
+Creation/ Modification
+
+Acceptable Usage Policy (AUP) shall be communicated to third parties before giving access to the systems and a Non-Disclosure Agreement shall be signed.
+
+Access for the third-party users will be given on a case-by-case basis only after receiving approval from the respective department head and CISO. 
+
+A user account will be created for third-party users with an expiration date, which coincides with the conclusion of the contracted task with a maximum period of six (6) months and the period can be extended after getting approval from the department head and CISO. 
+
+
+
+Exception: The expiration date can be decided based on the agreement with third-party users. 
+
+
+
+Termination
+
+Any third-party access where the termination shall be required before the expiration should be raised to the Access Provisioning Team and the access will be immediately revoked. 
+
+
+
+Administrative Access Rights Procedure
+
+
+
+
+
+
+
+Local Administrative Rights Creation/Modification
+
+Local administrative rights for workstations shall not be given to users. However, if there’s a considerable business requirement to have local administrative access rights, the request will be raised by the immediate supervisor to the Access Provisioning Team.
+
+
+
+Exception: Local Administrative rights will be provided upon department head and CISO Approval with a considerable business justification from the requestor.
+
+
+
+Administrative Access Provision/Modification
+
+Privileged access request form shall be filled in to request privileged access to any IT infrastructure, application servers, and other servers by a requestor.
+
+Access shall be granted after the department head's and CISO’s approval. 
+
+An administrative account will be created under the employee’s name or unique ID to hold accountability for the activities carried out by the user.
+
+
+
+Exception: Automated schedules and services administrative accounts shall be created under unique names to hold accountability for the automated activities.
+
+
+
+Administrative Access Reviews
+
+Access review frequencies in Section 7.8 user access review shall apply.
+
+Administrative access rights review will be conducted by the Access Provisioning Team.
+
+Any identified discrepancy will be treated as an information security incident and handled according to the Information Security Incident Management procedure.
+
+The risk management department shall conduct an analysis on discrepancies identified during user access privilege reviews and suggest appropriate internal control enhancements to ISC at least on an annual basis.
+
+
+
+Please refer: Information Security Management Procedure
+
+Requirements and Guidelines for Administrative Rights Granted
+
+When assigning administrative user rights always ensure the least privileges are assigned to the user to perform the job responsibilities. 
+
+Users who are granted any level of administrative rights shall adhere to the following: 
+
+Comply with all existing policies and procedures including change control;
+
+Do not apply changes to a desktop, laptop, server, or other end-user device that has not been assigned to the grantee;
+
+Do not install any unauthorized or non-standard software unless specifically approved and authorized by the CISO; and
+
+Take all reasonable steps to ensure that the device with administrative rights is secured from malware or intrusion. 
+
+
+
+Administrative Access Monitoring 
+
+Ensure periodic monitoring of administrative access Provision/Modification to IT Applications, IT Infrastructure Devices (e.g., network devices), and Support Accounts for IT Services.
+
+Any administrative access rights to the IT applications, business applications, IT services, and IT infrastructure devices should be formally requested by the user via the privileged access request form and will be approved by the CIO and CISO after verifying the business justification.
+
+User activity logs maintained shall be adequate to establish accountability without repudiation for any access or modification to customer data or critical information systems.
+
+Logs of privileged users shall be prioritized and reviewed on a near real-time basis using appropriate tools and methods.
+
+
+
+Admin Rights Termination
+
+The Access Provisioning Team will acknowledge the removal of privileged access rights accordingly.
+
+
+
+Responsibilities
+
+Access Provisioning Team
+
+The Access Provisioning Team controls the operating system and files on all desktops, laptops, and servers across the domain. Employees can perform the following activities, but are not limited to: 
+
+Create, modify, and access servers and local user accounts and groups; 
+
+Create, modify, and delete any files; 
+
+Grant local administrative rights; 
+
+Install new hardware and software; 
+
+Run applications that can modify the operating system; 
+
+Modify operating system settings (e.g., network settings, access control, file resource sharing, local firewall, services configuration, etc.); 
+
+Access the network; 
+
+Back up a system and its files;  
+
+Claim logical ownership of files; and 
+
+Upgrade the operating system. 
+
+
+
+Technical Support
+
+The IT Helpdesk team has some rights as a Systems Engineer however, the scope of their power excludes them from being able to make system-level changes, restricting their administrative-level activities to only those specific computers on which their user account is a member of the local system's Administrators user account group.  Such activities on the local computers include the ability to: 
+
+Add new users to the domain.
+
+Delete Active direct computer object
+
+Run applications that can modify the operating system based on User approval;
+
+Administrative Support staff cannot: 
+
+Modify system-level settings; and
+
+Affect other users' data or desktop settings on other computers outside their designated group.
+
+
+
+Access Management for Information System Audits
+
+All requests for access to information systems for audit purposes must be s(Company name)mitted in writing by the respective auditor. The request shall specify the scope of the audit, the systems and data required for access, and the anticipated duration of access.
+
+Business unit representatives are responsible for collaborating with the IT Department and the audit team to identify the appropriate level of access required for specific systems and data
+
+The IT department, in consultation with relevant department heads, will review the access request and grant temporary access only to the minimum data and systems necessary for the audit.
+
+Access will be granted using strong authentication methods and least privilege principles. 
+
+Dedicated user accounts will be created for auditors, and access will be revoked promptly upon completion of the audit.
+
+All access attempts and activities by auditors will be monitored and logged for security and audit purposes.
+
+If test data is required for audit purposes, a formal request outlining the specific test data needs and justification for its use must be s(Company name)mitted.
+
+Test data will be anonymized or pseudonymized to the extent possible to protect the confidentiality of sensitive information.
+
+Test data will be retained only for the duration of the audit and securely disposed of upon completion. 
+
+Retention periods for test data may be s(Company name)ject to specific statutory, legal, contractual, and regulatory requirements.
+
+All audit activity will be logged and monitored, along with a periodic review by the CISO.
+
+After the audit is complete and all audit logs and test data have been reviewed and archived according to legal requirements, the IT department will sanitize any temporary accounts or access points created for the auditors. This sanitization process will involve:
+
+Deleting the temporary user accounts.
+
+Removing access privileges from group accounts used for the audit.
+
+Erasing all temporary data created or accessed during the audit that is no longer required.
+
+Verifying the sanitization process to ensure no residual data remains accessible.
+
+
+
+Password Management
+
+Password parameters for all information systems and account types will be configured according to the password management procedure.
+
+Please refer: Password Management Procedure
+
+
+
+Network Security Management
+
+Network Services
+
+Access to networked services such as servers, shared folders, etc. shall be provided to users as per the access control policy. Wherever required, additional controls such as secure Virtual Private Network (VPN) tunnels shall be used to access remote network services. 
+
+The IT Department shall ensure that its network will not be interconnected with any un-trusted voice or data network unless appropriately configured firewalls and other suitable protection measures are in place. 
+
+The IT Department shall ensure that access to the Internet is controlled by monitoring the Internet access usage logs.
+
+
+
+Wireless Networks 
+
+Access should be provided for a limited duration only; access requests should contain the date of expiry. 
+
+Where internet access is provided to external parties (guests, visitors, contractors, consultants, etc.) this must be through a separate wireless network, such parties must not be given access to the corporate network. 
+
+This network should be separated in a way that no one from the guest network can connect to the corporate network in any way. 
+
+Appropriate encryption mechanisms shall be used to protect data from being disclosed.
+
+
+
+User Authentication for External Connections 
+
+The IT Department will ensure that any remote access is only granted to authorized personnel with proper identification and business requirements. 
+
+Such remote connections shall be authenticated before allowing access. 
+
+The IT Department will monitor remote access for identified critical user accounts.
+
+
+
+Equipment Identification in Networks 
+
+All equipment connected to User Information Systems and Services shall be identifiable and controlled.
+
+All user workstations, servers, and other devices connected to the User network shall be identified by a unique logical or physical identifier. 
+
+Workstation identifiers shall be unalterable by the users. 
+
+The User will have the ability to restrict users or groups of users to specific network segments. This may be necessary where: 
+
+Access to IT systems or services can be achieved from workstations located in insecure areas, such as areas with p(Company name)lic access; 
+
+Access to privileged functions must be restricted. 
+
+The User shall have the ability to restrict applications from being run on specific workstations.
+
+
+
+Remote Diagnostic and Configuration Port Protection
+
+User will ensure that remote access/ configuration of devices and ports are protected against unauthorized access and modification using multi-tier measures including firewalls, physical access controls, logical access controls, and adequate segregation of duties
+
+
+
+Segregation in Networks
+
+The User shall segregate the network into isolated networks to prevent unauthorized access. 
+
+The network shall be appropriately segregated using an appropriate mechanism. 
+
+Except for exceptional cases user access to production servers shall be restricted to the presentation layer of the applications and based on known application ports.
+
+
+
+Network Connection Control and Network Routing Control
+
+The User shall follow various measures including Virtual Private Networks (VPNs), Firewalls, Intrusion Detection Systems (IDS) / Intrusion Prevention Systems (IPS), VLAN segregation; De-Militarized Zones (DMZ) to ensure that computer connections and information flows do not breach the access control policy of the User information system and services. 
+
+The internal network must be segregated from the external networks with different perimeter security controls on each of the networks. The connectivity between internal and external networks must be controlled. 
+
+Appropriate routing control mechanisms must be deployed to restrict information flows to designated network paths within the User network. 
+
+Suitable warning banners and messages should be displayed upon any attempted access to the router and router tables, specifically marking them as “private” and declaring such access as “illegal” or “unauthorized”.
+
+
+
+Session Management
+
+System Administrator / IT department must ensure the system, application, and user sessions that are inactive for a pre-determined amount of time are automatically terminated. Password-protected screensavers or terminal locks must be activated for systems and applications that cannot automatically terminate sessions. Users must not attempt to circumvent the use of these controls. The amount of time allowed before an idle session is terminated must be appropriate for the classification of information stored or processed within the system.
+
+The Access Provisioning Team must ensure that information processing devices are configured with a password-protected screen-saver for devices supporting this capability. The screen-saver must require the entry of a password after the device has been left idle as per the timeframe defined in the password management procedure.
+
+The IT department must ensure that, unless authorized by the user, systems do not allow users to have multiple sessions on the same system.
+
+
+
+Please refer: Password Management Procedure
+
+Secure Log on Procedures
+
+Log-on procedures for User information systems and services shall provide a mechanism to detect multiple unsuccessful attempts at logging on. 
+
+The logon process will invoke a protection mechanism if the authentication process is repeated and unsuccessful more than a specified number of times for the same user. The number of consecutive unsuccessful attempts by the same user is defined in the password management procedure. The protection mechanism shall: 
+
+Reject further login attempts; 
+
+Temporary disable the user’s access; 
+
+Record the event for audit; and 
+
+Raise an alert. 
+
+An advisory warning message must be displayed to the user before initiating an information system login procedure. 
+
+Systems must display a warning message before the user is allowed to log on. The message must inform the person attempting to access the system, that the use of the information system resource is governed by a security policy, contravention, or which may lead to internal disciplinary action or legal proceedings.
+
+
+
+Please refer: Password Management Procedure
+
+Use of Operating System Utilities
+
+Access to system utilities shall be granted only to authorized personnel to carry out administrative or business-required activities. 
+
+Any third-party using system utilities shall be approved by the Head of Data Center and activities carried out shall be logged and reviewed by the User employee sponsoring the work.
+
+IT department is required to ensure the utilities capable of overriding system and application controls or used to perform low-level system maintenance must: 
+
+be identified and have procedures in place for authorizing their use; 
+
+make use of authentication processes before allowing user access; 
+
+be segregated from application systems; 
+
+be restricted to a very limited group of authorized users;
+
+have time restrictions and limitations attached to their use; 
+
+have their authorization levels documented; 
+
+be disabled or removed if they are deemed unnecessary; 
+
+not be used by users who have segregation of duties and responsibilities for the related systems or 
+
+applications; 
+
+be stored off-line if not required daily; and 
+
+include logging facilities to record their use
+
+
+
+
+
+User Responsibilities
+
+All login credentials, tokens, and rights are confidential and not transferable. 
+
+Users must immediately inform the IT Security and Governance Team via Incident Management System on the information system and/ or security breach or foul play about IT systems. 
+
+Users must not circumvent or attempt to circumvent system protection features, such as password control, and encryption. Users shall not knowingly use any system to produce system failure or degraded performance. 
+
+Users shall not use computer resources of (COMPANY NAME)C for private purposes, including, but not limited to, the use of computer resources for profit-making or illegal purposes. 
+
+Users must not alter, modify, or delete data files, executable code, source code, or system files that can be accessed on or through the Internet or intranet unless the staff has been authorized to access and modify such files. 
+
+Users must inform the IT Security and Governance Team via the Incident Management System of irregularities or any discrepancies noticed with the access rights. Users must not knowingly use any system or function for which they have not been authorized (even if such access is technically possible due to system malfunctions, configurations, or system design).
+
+Unattended User Equipment
+
+Equipment such as personal computers, servers, terminals, and other devices shall be protected from unauthorized use and/or access when unattended. 
+
+Appropriate security measures such as password-protected screen savers and/or screen or key locks, and automated termination of active sessions shall be adopted to protect the unattended equipment.
+

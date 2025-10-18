@@ -1,0 +1,562 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-019-Secure Development Lifecycle Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-019-Secure Development Lifecycle Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	3
+
+3	Definitions and Acronyms	3
+
+4	System Development Process	3
+
+5	Requirements	4
+
+6	Design	5
+
+7	Development	7
+
+8	Quality Assurance and UAT	8
+
+9	Test Environment	8
+
+10	Deployment	9
+
+11	Maintenance	9
+
+
+
+
+
+
+
+Purpose
+
+This procedure has been developed to comply with (Company name)'s (hereafter called “User”) Information Security Policy.
+
+This procedure aims to ensure that security is built into information systems during development; access is restricted to system files; source codes are appropriately controlled; unauthorized modification or misuse of application data is prevented; and the security of application systems is maintained.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO. 
+
+
+
+
+
+Scope
+
+This process shall apply to all System Development activities undertaken by the User. This process mentions the documentation required and the steps to be followed throughout the system development lifecycle.
+
+
+
+Definitions and Acronyms
+
+Change Request (CR Form)
+
+A request identifying the IT resource(s) to be changed and a description of the change.
+
+Statement of Work (SOW)
+
+An SOW is a formal document that outlines the scope, objectives, deliverables, timeline, and other crucial details of a project. It is typically used in projects involving services, such as consulting, software development, construction, and other professional services.
+
+Software Requirement Specification (SRS)
+
+It is a comprehensive document that outlines the requirements and specifications for a software system. An SRS includes sections such as an introduction, functional requirements, non-functional requirements, user interface specifications, system interfaces, data requirements, and acceptance criteria.
+
+
+
+System Development Process
+
+
+
+
+
+Requirements
+
+
+
+
+
+
+
+
+
+
+
+
+
+This process shall be initiated when a user s(Company name)mits an approved Change Request Form (CR Form) to the IT department (through the helpdesk or email), indicating a business requirement that is required to be automated.
+
+A comprehensive risk assessment will be conducted to identify and analyze potential risks associated with the proposed development project. This assessment will be performed before development and will be revisited throughout the project lifecycle to ensure ongoing risk mitigation.
+
+Following discussions with relevant stakeholders, the User will determine the optimal approach for project execution. This decision will involve weighing the feasibility of in-house development against outsourcing to a qualified vendor.
+
+Before project initiation, the project team determines whether to proceed with the project or not based on the Technical Feasibility of the automation solution requested. In case the automation is technically feasible, the Development Team (or POC of the team to coordinate with the vendor) shall analyze the business requirement and define the technical specification of the proposed solution to the business requirements.
+
+Once the technical specification is finalized, the specific requirements shall be drawn in the SOW, which ensures that every requirement in the CR has been captured appropriately. The Project Manager is responsible for ensuring that the requirement traceability is maintained.
+
+Once the SOW documents are prepared, these shall be reviewed and approved by the business process owners to ensure that requirements are identified and documented correctly as per the CR.
+
+The Project Team may request clearance from the Risk and Audit Departments (as applicable) for proposed solutions based on the project scope determined by the sponsor. The project shall be coordinated by the business unit that requested the product.
+
+Information security controls shall be reviewed at this stage by the CISO to ensure that they comply with the User’s Information Security Policies.
+
+In case of a current system/ application is being replaced; the requirements shall be documented in detail for better understanding. Development shall not be initiated without a signed-off SOW by the respective stakeholders.
+
+Based on the SOW, the project manager shall perform project scoping and initial planning.
+
+Based on the project scope and the resources required for the project, the project manager shall obtain a commitment from the respective stakeholders of the project on resource allocation to the project. All resources allocated to a project and their respective Unit Heads shall sign off the document before initiating the project.
+
+The project manager shall seek a reasonable understanding of the system and/or functionality that needs to be developed. Based on the information collected, a comprehensive project plan shall be prepared, which contains the following aspects (but not limited to): 
+
+Key phases of the project and goals to be achieved;
+
+Target dates for completion and reaching the goals;
+
+Resources required for completing various phases of the project;
+
+Documentation required during the project;
+
+Formation and resourcing of the project team with business involvement; and estimated project costs.
+
+Once the SOW is finalized and approved, the next step is to gather detailed requirements for the software system, which is documented in the Software Requirements Specification (SRS).
+
+SRS will specify in detail the security, functional, and non-functional requirements of the software to be developed. It captures user needs, system features, constraints, and acceptance criteria.
+
+During this phase, project managers and stakeholders shall identify potential risks that could impact the project's success. These risks may include technical challenges, resource constraints, scope creep, changes in requirements, budget limitations, and external dependencies, among others.
+
+The Project Manager, in collaboration with stakeholders, shall create a training plan and estimate the necessary resources.
+
+
+
+Design
+
+
+
+The system design shall be traceable to the requirements specification and shall be assessed based on its ability to match the requirement.
+
+The solution design made by the development team and documented in the SRS shall include the following but not be limited to (where applicable):
+
+Functionality of the proposed solution based on the requirements;
+
+Input validations on user interfaces, controls, and security requirements;
+
+Integration requirements with other modules within the system, in which the solution is proposed and interfacing requirements with any other external system including compliance and regulatory reporting requirements;
+
+How the availability and continuity requirements of the proposed system are met; and
+
+The development team, wherever necessary may request the business user and other teams to take support to complete SOW for the proposed solution.
+
+The SRS shall contain the component design, interface design, and technical specifications detailing the architecture and the approach or strategy in line with the business requirements.
+
+Based on the solution design, a designated member from the Project Team will prepare a detailed solution design and document the same in the SRS, which shall (wherever required) include the following but not limited to:
+
+Input data validations:
+
+Dual input or other input checks to detect errors like out-of-range values, invalid characters in data fields, missing or incomplete data, exceeding upper and lower data limits, and unauthorized or inconsistent control data;
+
+Procedures for responding to validation errors;
+
+Defining the responsibilities of all users involved in the data input process;
+
+Control of internal processing:
+
+The procedures to prevent programs from running in the wrong order or running after the failure of prior processing;
+
+The use of correct programs to recover from failures to ensure the correct processing of data;
+
+Session or batch controls, to reconcile data file balances after transaction updates;
+
+Balancing controls, to check opening balances against previous closing balances,
+
+Check to ensure availability of required services,
+
+Validation of system-generated data;
+
+Checks on the integrity of data or software downloaded, or uploaded, between central and remote computers;
+
+Hash totals of records and files;
+
+Checks to ensure that application programs are run at the correct time; and
+
+Checks to ensure that programs are run in the correct order and terminate in case of a failure and that further processing is halted until the problem is resolved.
+
+Output data validation:
+
+Plausibility checks to test whether the output data is reasonable;
+
+Reconciliation control counts to ensure processing of all data;
+
+Providing sufficient information for a reader or s(Company name)sequent processing system to determine the accuracy, completeness, precision, and classification of the information;
+
+Procedures for responding to output validation tests; and
+
+Defining the responsibilities of all personnel involved in the data output process.
+
+Message Authentication / Encryption:
+
+Message authentication shall be considered for applications where there is a security requirement to protect the integrity of the message content, e.g. electronic funds transfer, specifications, contracts, proposals, etc. with high importance or other similar electronic data exchanges.
+
+Encryption shall be considered for transferring confidential information across the network. The type of encryption technology used and the strength of the encryption will be identified based on the criticality of the information handled.
+
+The Head of IT Development shall review and approve the system design document and SRS, ensuring that all requirements are reflected in the design elements (for "Major" or "Significant" impact category changes identified in the change request form). 
+
+The SRS and the business requirements identified in the change request form should suffice in the event of a smaller scope or individual program development (for categories "Minor" or "Low").
+
+Before proceeding with the development process The SRS shall then be approved by the requestor and stakeholders.
+
+
+
+Development
+
+
+
+This phase concentrates on building the proposed solution in line with the requirements and technical design as documented.
+
+The Development team shall be responsible for the development/acquisition of solutions by the design. This includes code development/acquisition, testing activities, and the creation of Build/ Installation documents.
+
+The relevant technical teams shall be notified if any new requirements or changes are required for the project.
+
+The following Coding Standard (but not limited to) shall be adhered to by all developers (Additional resources might include: OWASP Top 10).
+
+The following conditions shall be avoided while programming:
+
+Weak file and group permissions;
+
+Race conditions;
+
+Inadequate handling of temporary files;
+
+Overly complex and unnecessary code where possible;
+
+Insecure system calls and switches;
+
+Hard-coding passwords / parameterizable variables.
+
+The following generic guidelines shall be followed in developing programs (where applicable):
+
+Trusted programs or scripts will not invoke un-trusted programs or scripts;
+
+Do not use filenames when checking ownership and permissions within a script or program;
+
+When using input variables, arrays, and arguments, bounds, and length checking will be established;
+
+S(Company name)-routines and s(Company name)-scripts shall not inherit environment variables from other scripts or files;
+
+All user-provided input shall be checked for malicious code;
+
+All temporary files created by a program shall be deleted when the temporary files are no longer needed.
+
+Code developments and changes to software code shall carry a reference to the business requirement documents for their traceability. Also, comments related to all changes shall be maintained by the development team within the source codes for traceability.
+
+The developed code shall be passed to the software testing phase only after test cases have passed at an acceptable level in the development phase, or for exceptions, with a record of known defects (whenever it is not possible to fix same) passed to the QA Team.
+
+Approved Development environments shall be used in this phase.
+
+
+
+
+
+Quality Assurance and UAT
+
+
+
+The assigned QA resource shall develop the test strategy, which contains Testing Objectives, Testing Milestones, Approaches, etc. The QA resources allocated for the project shall create a system test plan document. This Document contains high-level test objectives and scope, test outline, test description, and type of testing to be conducted (e.g., security, functional testing, etc.).
+
+Appropriate testing methods such as Static Application Security Testing (SAST) and Dynamic Application Security Testing (DAST) shall be utilized as applicable.
+
+When the QA testing process is completed, the QA team shall provide the tested solution for UAT.
+
+The project manager or assigned staff shall arrange and facilitate the UAT process.
+
+UAT users affected will receive an email notification detailing the UAT schedule, and instructions on how to participate.
+
+Any changes to the UAT schedule should be informed to the users as appropriate.
+
+Any issues identified during the UAT, should be escalated to the project manager for necessary action. Any fixes proposed for UAT issues should be documented and s(Company name)mitted for QA verification. After QA confirmation, developments/fixes should be released for UAT.
+
+The ITSC will be notified if the remediation action for an issue can have a major impact on the User.
+
+If an issue cannot be resolved due to resource constraints or interdependency issues, the user shall be notified, and the product can be released as-is if it is not destructive to the User's operation or security, and has been approved by the CISO. The possible solutions will be considered in future releases.
+
+After the successful completion of UAT, the results will be sent to the Internal Audit department for approval. S(Company name)sequently, sent to the change requestor's team for confirmation.
+
+
+
+Test Environment
+
+
+
+Tests shall be conducted in test environments identical to the production environment where applicable.
+
+The respective IT team shall be responsible for setting up test environments.
+
+If unmasked production data is used to test the system, the CISO, CIO, and the project sponsor (e.g., Head of Business Unit) may approve the request if proper business justification is provided.
+
+Access to the test environment will be strictly limited to authorized personnel. This includes development team members and quality assurance (QA) testers involved in the project.
+
+Environments (Development, Test, and Production) shall be physically and logically separated from one another as far as possible.
+
+
+
+Deployment
+
+
+
+After User Acceptance Testing (UAT), the software approved by the user, shall be deployed to production.
+
+A release document will be created for each project deployment. This document will detail the implementation steps involved, including a clearly defined rollback process in case of unforeseen issues.
+
+Upon UAT sign-off the system shall be moved to the production environment, after completing all relevant pre-production migration activities.
+
+Infrastructure and application vulnerability assessments shall be conducted before deployment in the production environment (for "Major" or "Significant" impact category changes identified in the change request form).
+
+For other categories of changes ("Low" or "Minor"), vulnerability assessments must be conducted as needed and determined by the CISO.
+
+
+
+ Maintenance
+
+
+
+After developing the product or application, the Application Administration team shall attend to maintenance activities.
+
+Maintenance services and resolution timeframes will be managed through supplier agreements which shall be approved by the Business Unit Head.
+
+For the outsourced development or acquired application/systems, the Maintenance Contract shall be drafted and approved by the client.
+
+The User will provide support based on the requirements stated in the Maintenance Contract.
+

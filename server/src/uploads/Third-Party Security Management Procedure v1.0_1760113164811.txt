@@ -1,0 +1,362 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-021-Third-Party Security Management Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-021-Third-Party Security Management Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Pre-Engagement	2
+
+3	Third-Party Security Controls	3
+
+3.1	Access Controls	3
+
+3.2	Applications Processing Confidential Information	3
+
+3.3	User Support and Communication	3
+
+4	Third-Party Responsibilities	4
+
+4.1	Personnel Management and Access Control	4
+
+4.2	Cooperation with Security Procedures	4
+
+4.3	Change Management and Work Hours	4
+
+5	Data Deletion and Access Revocation	4
+
+
+
+
+
+
+
+Purpose
+
+(Company name) (hereafter referred to as "User") recognizes the value of collaborating with third-party service providers to enhance its operations and service offerings. However, this collaboration necessitates the implementation of robust information security measures to safeguard sensitive User data and systems. 
+
+This procedure outlines the User's expectations and requirements regarding information security throughout the entire lifecycle of a third-party relationship. 
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO. 
+
+
+
+Pre-Engagement
+
+Before engaging with a third party, the User will conduct due diligence to assess its information security controls. Third parties will be required to meet agreed-upon security controls and allow User audits or reviews of existing security audits.
+
+Authorized individuals from the third party must sign a non-disclosure agreement and an agreement to abide by the User's network usage policies before access is granted.
+
+
+
+Third-Party Security Controls
+
+Access Controls
+
+Access to User information and systems will be granted based on the principle of least privilege and need-to-know. Third parties will only be granted access to the minimum resources necessary to fulfill contractual obligations.
+
+The User will manage all third-party access credentials. Upon task completion or contract termination, access will be promptly disabled, and passwords will be reset.
+
+Access to User networks and systems by third parties will be granted only through secure terminals and secure communication techniques (e.g., VPN, HTTPS).
+
+All User personnel interacting with third parties will undergo security awareness training. Third-party personnel must sign a non-disclosure agreement (NDA) acknowledging information confidentiality obligations.
+
+The User will conduct regular monitoring of privileged access granted to third parties.
+
+Upon termination of a third-party contract, the department head or reporting manager will be responsible for immediately notifying HR to disable network access for personnel working on-site.
+
+
+
+Note: Third-party access to IT applications will be granted through secure remote access protocols with the involvement of User IT staff.
+
+
+
+Applications Processing Confidential Information
+
+Third-party access to applications processing confidential information will be s(Company name)ject to additional security controls, such as data segregation, access controls, and encryption.
+
+Specific incident response and notification procedures will be established for applications processing confidential information.
+
+
+
+User Support and Communication
+
+The User will designate staff member(s) to manage and comply with the User’s third-party service management-related requirements.
+
+
+
+Third-Party Responsibilities
+
+Personnel Management and Access Control
+
+Third-party organizations are required to provide the User with a comprehensive list of personnel involved in the contracted services. This list must be updated within twenty-four (24) hours of any staff changes occurring within the third-party organization.
+
+Third-party personnel working on-site at the User's facilities are obligated to always wear User-issued visitor identification badges during their presence.
+
+For access to sensitive information or systems, third-party personnel may be required to obtain necessary security clearances as determined by the User. The specific clearance requirements will be communicated during the contracting process.
+
+Third-party organizations are responsible for establishing a clear process for reporting all security incidents directly to the designated User personnel. These incidents may include, but are not limited to, unauthorized access attempts, data breaches, or suspected malware infections.
+
+
+
+Cooperation with Security Procedures
+
+Third-party organizations must cooperate fully with the User's established security incident management procedures, as outlined in a separate reference document. This cooperation may involve providing relevant information, assisting with investigations, and implementing corrective actions as directed by the User's security team.
+
+
+
+Please refer: Information Security Incident Management Procedure
+
+
+
+Change Management and Work Hours
+
+Changes to service provision will be governed by the User's change management process, with risk reassessment as necessary.
+
+Regular work hours and duties will be defined within the contract. Work outside these parameters must be approved in writing by appropriate User management.
+
+
+
+Data Deletion and Access Revocation
+
+Upon contract termination, the third party is obligated to return, destroy, or dispose of User information in accordance with the agreed-upon methods outlined in the contract. The User will document and maintain records of such data disposition activities
+
+To safeguard sensitive data and systems, upon project completion, contract termination, suspected security incidents, or other security concerns, the User will promptly remove all third-party access.
+
+Department heads/managers will initiate the removal process by notifying the IT department. IT will then disable network access credentials, revoke access to system resources, deactivate tokens/API keys, and verify successful completion. Third-party providers must cooperate by returning access devices/media. Failure to comply may result in disciplinary action. This policy is s(Company name)ject to periodic review and updates.
+
+
+

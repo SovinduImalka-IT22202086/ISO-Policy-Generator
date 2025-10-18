@@ -1,0 +1,648 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-014-IS Risk Assessment and Treatment for Projects Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-014-IS Risk Assessment and Treatment for Projects Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	3
+
+3	Project Roles and Responsibilities	3
+
+3.1	Project Sponsor	3
+
+3.2	Project Owner	3
+
+3.3	Project Manager	4
+
+4	Project Risk Assessment Triggers	4
+
+5	Information Security Risk Assessment for Projects	4
+
+5.1	Identification	5
+
+5.2	Analysis	5
+
+5.3	Evaluation and Treatment	8
+
+6	Results of The Risk Assessment	8
+
+
+
+
+
+
+
+Purpose
+
+This procedure has been developed to comply with the (Company name) (hereafter referred to as “User”), Information Security Policy.
+
+This established procedure outlines the comprehensive risk assessment and treatment process specifically designed for project implementation. Project teams and stakeholders are entrusted with the utilization of this procedure to effectively conduct and manage information security risks within the context of their respective projects. 
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO. 
+
+
+
+
+
+Scope 
+
+This procedure governs information security risk assessment for all User projects within the Information Security Management System (ISMS) scope. 
+
+Project management practices must integrate information security considerations to ensure comprehensive risk mitigation, regardless of project complexity, size, duration, discipline, or application area (e.g., core Usering processes, IT, facility management, or supporting processes).  Information security requirements will be determined for all project types.
+
+
+
+Project Roles and Responsibilities
+
+Project Sponsor
+
+Provides high-level guidance and support to ensure project success, strategic alignment, and adherence to information security regulations. 
+
+Responsibilities include but not limited to:
+
+Secures project funding and resources, including those required for information security measures.
+
+Removes roadblocks and facilitates project progress by managing stakeholder expectations regarding information security.
+
+Acts as an advocate for the project within senior management, highlighting its information security considerations.
+
+Approves major project changes that may impact information security and provides guidance on strategic information security decisions.
+
+
+
+Project Owner
+
+Represents the business needs and ensures the project aligns with overall organizational goals, including information security objectives. 
+
+Responsibilities include but not limited to:
+
+Approves project initiation and defines project objectives, considering information security implications.
+
+Provides resources and funding for information security risk assessments and mitigation strategies.
+
+Champions the project within the User and secures necessary buy-in from relevant stakeholders.
+
+Makes final decisions on project scope changes that may impact information security posture.
+
+Oversees the project's information security performance and receives updates on identified risks and treatment plans.
+
+Approves and prioritizes information security risks requiring escalation to the Information Security Committee (ISC).
+
+Represents the project to external stakeholders, addressing any information security concerns they may raise.
+
+
+
+Project Manager
+
+Leads the day-to-day execution of the project to achieve its objectives within budget, time, and scope constraints, and adhering to information security protocols. 
+
+Responsibilities include but not limited to:
+
+Develop and manage the project plan, schedule, and budget, incorporating information security considerations.
+
+Assigns tasks and manages the project team, ensuring awareness of information security policies and procedures.
+
+Identifies and mitigates information security risks throughout the project lifecycle. This includes conducting risk assessments, developing, and implementing treatment plans, and maintaining the risk register.
+
+Communicates project status and information security risks to relevant stakeholders (e.g., sponsor, owner, manager, CISO).
+
+Ensures quality control and adherence to project standards, including information security best practices.
+
+Manages project issues and escalates information security concerns to the appropriate level (e.g., project owner, CISO).
+
+Oversees project documentation and reporting, including information security aspects.
+
+
+
+Project Risk Assessment Triggers
+
+Projects will be initiated via the following channels:
+
+Business-initiated projects;
+
+Technology-initiated projects; and
+
+New or changes to existing projects.
+
+Following project approval, the department head, project owner, and project manager will collaborate with the project sponsor and CISO (or designated personnel of CISO) to conduct an information security risk assessment using this procedure. 
+
+
+
+Information Security Risk Assessment for Projects
+
+During project initiation, the project manager, in collaboration with the Project Team, will identify information security objectives and potential risks associated with achieving those objectives for the project.
+
+The project manager, in consultation with the Information Security Officer (IS Officer) and other relevant stakeholders, will identify information security objectives and associated risks.
+
+
+
+Identification
+
+Prior to project kickoff, the project manager, in collaboration with the project initiation team that includes the Information Security (IS) Officer, must identify information security objectives and associated risks.
+
+Information security requirements for project deliverables (products or services) will be determined through various approaches including but not limited to:
+
+User's information security policy and relevant topic-specific policies or regulations.
+
+Threat modeling exercises and comprehensive reviews of past security incidents.
+
+Established contingency plans, ensuring that all systems possess the necessary resilience to withstand potential disruptions. This ensures business continuity in the event of unforeseen circumstances.
+
+Access provisioning and authorization protocols will govern all users interacting with project deliverables. This encompasses customers, internal business users, privileged users (including project members and operations staff), and any involved external suppliers.
+
+Strict adherence to relevant intellectual property rights, including copyright law, patent law, and trademark law (depending on the specific context of the project), will be mandatory.
+
+All project deliverables must demonstrably align with the legal, statutory, regulatory, and contractual requirements that govern the User's operations.
+
+Throughout the project lifecycle, the User conducts information security risk assessments for all projects, including those involving third-party vendors. 
+
+Project managers are responsible for documenting identified information security risks and the corresponding risk treatment actions implemented.
+
+
+
+Analysis
+
+The following information security risks should be considered during project risk assessments:
+
+Possibility of data loss:
+
+Information disclosures to unauthorized third parties.
+
+Information leakage during project activities.
+
+Unauthorized access to critical User information.
+
+Potential system disruption:
+
+Project-induced instability affecting existing information security controls.
+
+Changes to information systems or IT infrastructure.
+
+Resource unavailability impacting project execution.
+
+Business continuity:
+
+Disaster recovery and business continuity capabilities during project implementation.
+
+Backup and archival procedures.
+
+External Hosting: This includes risks associated with:
+
+Results from vulnerability assessments for systems hosted within the User's IT infrastructure.
+
+Following the identification of information security risks, project managers will define trigger points. These trigger points indicate when risk treatment actions become necessary during project execution. 
+
+The project manager shall assess the risk with its impact and likelihood using the following table and assign values accordingly. 
+
+
+
+Impact Rating
+
+Guideline
+
+5 – Very High
+
+Materializing the risk will create catastrophic financial and reputational impact.
+
+Customer information, the User’s critical information, and sensitive information will be disclosed to an outside party.
+
+4 – High 
+
+Materializing the risk will create a serious financial and reputational impact.
+
+Customer information, the User’s critical information, and sensitive information will be disclosed to an outside party.
+
+3 – Medium
+
+Materializing the risk will create significant financial and reputational impact.
+
+Customer information, higher chance of User’s critical information and sensitive information may be disclosed to an outside party.
+
+2 – Low
+
+Materializing the risk will create little impact on some business systems.
+
+The User’s internal information and critical information may be disclosed to an outside party. 
+
+1 – Very Low
+
+Materializing the risk will create minute impact on a system.
+
+There will be little to no instances where the User’s critical information will be disclosed to an outside party.
+
+Table 1: Impact Rating
+
+
+
+Likelihood Rating
+
+Guideline
+
+5 – Almost Certain
+
+It is easy for the threat to exploit the vulnerability without any specialist skills or resources or it is expected to occur within 1 – 3 months.
+
+4 – Likely
+
+It is feasible for the threat to exploit the vulnerability with
+
+minimal skills or resources or it is expected to occur within 3 – 6 months.
+
+3 – Possible
+
+It is feasible for the threat to exploit the vulnerability with
+
+moderate skills or resources or it is expected to occur within 6 – 12 months.
+
+2 – Unlikely
+
+It is feasible but would require significant skills or resources for the threat to exploit the vulnerability or it is expected to occur within 1 – 3 years.
+
+1 – Rare
+
+It is difficult for the threat to exploit the vulnerability or it is not expected to occur within 3 years.
+
+Table 2: Likelihood Rating
+
+
+
+
+
+
+
+
+
+
+
+After determining the impact and likelihood value, the following table shall be utilized for determining the risk value.
+
+
+
+Risk Impact
+
+Very Low
+
+Low
+
+Medium
+
+High
+
+Very High
+
+Risk Likelihood
+
+Almost Certain
+
+5
+
+10
+
+15
+
+20
+
+25
+
+Likely
+
+4
+
+8
+
+12
+
+16
+
+20
+
+Possible
+
+3
+
+6
+
+9
+
+12
+
+15
+
+Unlikely
+
+2
+
+4
+
+6
+
+8
+
+10
+
+Rare
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Table 3: Risk Matrix
+
+Residual Risk Classification
+
+Risk Rating
+
+Very Low
+
+<3
+
+Low
+
+4-6
+
+Moderate
+
+8-10
+
+High
+
+12-16
+
+Very High
+
+>20
+
+Table 4: Risk Classification
+
+
+
+Evaluation and Treatment
+
+Risks categorized within the range of eight (8) to twenty-five (25) on the established risk severity scale mandate the development and execution of corresponding risk treatment plans.
+
+The project manager can take the following actions to manage such risks:
+
+Control and mitigate;
+
+Transfer;
+
+Avoid; or
+
+Accept.
+
+Risk mitigation strategies may only be deemed sufficient, and s(Company name)sequent risk acceptance authorized, following a comprehensive review and approval by the Information Security Committee (ISC). 
+
+Project Owners have the authority to approve information security objectives, risks, and action plans for projects with a risk value below eight (8).
+
+Project risks with a value of eight (8) and above require review and approval by the Project Owner (in consultation with the CISO/CIO) along with their corresponding action plans. 
+
+The project risk assessment process is a continuous exercise that undergoes iterative revisions throughout the entire project lifecycle. The Project Manager bears the responsibility for ensuring the ongoing maintenance and updates to both the risk assessment itself and the corresponding risk treatment plans.
+
+
+
+Results of The Risk Assessment
+
+The project owner takes responsibility for managing information security risks. This includes maintaining the risk register, updating information security risk assessments, and corresponding treatment plans, and presenting risks to the Information Security Committee (ISC) meetings for review throughout the project lifecycle.
+
+To ensure information security throughout the project lifecycle, the project owner reviews progress on risk treatment plans, continuously evaluating and testing their effectiveness.
+

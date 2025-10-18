@@ -1,0 +1,68 @@
+version: "3.8"
+
+services:
+  # MongoDB Database
+  mongo:
+    image: mongo:5.0
+    container_name: iso27001-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    environment:
+      - MONGO_INITDB_DATABASE=iso27001
+    networks:
+      - iso27001-network
+    restart: unless-stopped
+
+  # ML Recommendation Engine
+  ml-engine:
+    build: ./ml-engine
+    container_name: iso27001-ml
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./ml-engine/models:/app/models
+    environment:
+      - PORT=8000
+    restart: unless-stopped
+
+  # Backend API Server
+  server:
+    build: ./server
+    container_name: iso27001-server
+    ports:
+      - "5000:5000"
+    env_file:
+      - ./server/.env
+    environment:
+      - MONGODB_URI=mongodb://mongo:27017/iso27001
+      - ML_SERVICE_URL=http://ml-engine:8000
+    depends_on:
+      - mongo
+      - ml-engine
+    networks:
+      - iso27001-network
+    restart: unless-stopped
+
+  # Frontend React App
+  client:
+    build: ./client
+    container_name: iso27001-client
+    ports:
+      - "3000:3000"
+    environment:
+      - REACT_APP_API_URL=http://localhost:5000
+    depends_on:
+      - server
+    networks:
+      - iso27001-network
+    restart: unless-stopped
+
+volumes:
+  mongo-data:
+    driver: local
+
+networks:
+  iso27001-network:
+    driver: bridge

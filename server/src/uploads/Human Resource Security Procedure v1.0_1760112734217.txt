@@ -1,0 +1,366 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-017-Human Resource Security Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-017-Human Resource Security Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Head of Human Resources
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	3
+
+3	Including Information Security in Job Responsibilities	3
+
+4	Personnel screening and confidentiality agreements	3
+
+5	Terms and conditions of employment	4
+
+6	Training and Awareness	4
+
+7	Access Revocation and Return of Assets	4
+
+
+
+
+
+
+
+Purpose
+
+This procedure has been developed to comply with the (Company name) (hereafter referred to as “User”) Information Security Policy.
+
+The purpose of this process is to ensure that User staff, third parties, and temporary staff understand their responsibilities, and are suitable for the roles they are considered for, and to reduce the risk of theft, fraud, or misuse of Information, IT systems, and IT facilities. 
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the Head of HR. 
+
+The ISC shall approve this procedure.
+
+The Head of HR and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Head of HR.
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO. 
+
+
+
+
+
+Scope
+
+The process included in this document applies to all staff and third parties working with/ for the User.
+
+
+
+Including Information Security in Job Responsibilities
+
+The CISO will identify relevant information security roles and responsibilities for staff members, temporary staff, and third parties who directly or indirectly perform business operations at the User.
+
+The information security roles and responsibilities procedure document the roles and responsibilities for information security. 
+
+All staff are considered as information asset users. As a result, staff must understand and comply with the information asset user responsibilities defined within the acceptable use policy.
+
+The CISO will maintain and review the roles and responsibilities defined in the information security roles and responsibilities procedure on an annual basis, and the ISC will verify and approve them.
+
+The CISO shall undertake revisions of the information security roles and responsibilities procedure based on the following changes:
+
+Changes in the information security management system scope and boundaries;
+
+Significant changes to the IT infrastructure and/or IT operating model;
+
+Implementation of new IT and/or information security solutions such as access control systems, log consolidation solutions, etc.; and
+
+Significant changes to services provided by the User’s business lines. 
+
+The HR department will incorporate and communicate information security roles and responsibilities into employment contracts, third-party contracts, and service-level agreements. This will be done when a new employee begins working for the User, when employee job responsibilities change, or when a third party is hired. 
+
+A sufficient induction must be completed during onboarding, and the IT Department must provide security instructions regarding best practices. 
+
+
+
+Please refer: Information Security Roles and Responsibilities
+
+
+
+Personnel screening and confidentiality agreements
+
+The HR team will conduct an identity check using a copy of the National Identity Card (NIC), a copy of the birth certificate, and a police clearance certificate. 
+
+The HR team will conduct screening/background verification or reference checks when recruiting new staff for any position, and records will be kept with HR. 
+
+Employees with outstanding required documents will receive a reminder email from the HR Team. This email will highlight the importance of timely s(Company name)mission for maintaining complete personnel files.
+
+The vendor may be responsible for conducting background checks on third-party and contract staff and s(Company name)mitting such records to the CISO for verification. The clauses will be included in the Service Level Agreement with the vendor. 
+
+
+
+Terms and conditions of employment
+
+The acceptable usage policy will be included in the terms and conditions, and any violation of User policies will result in disciplinary action. 
+
+All staff will be required to read, understand, and acknowledge the terms and conditions of employment, code of conduct, and acceptable usage policy.
+
+All staff (both permanent and temporary) and third parties must sign and acknowledge the Non-Disclosure Agreements.
+
+Temporary staff and third parties must sign the terms and conditions of employment as well as the Acceptable Usage Policy, and HR will maintain these records.
+
+The HR Department must review and verify that all staff have signed off or acknowledged the Acceptable Usage Policy.
+
+
+
+Training and Awareness
+
+The HR team in collaboration with the CISO will provide appropriate information security awareness training to all staff, regularly, as per approved policies and procedures.
+
+The information security training and awareness activities will include:
+
+Induction programs for new staff and third parties;
+
+Staff awareness discussions by the IT Department;
+
+Email communications that would be communicated to all staff; and
+
+Posters and other alerts.
+
+Attendance on participation in all Information Security training and awareness programs will be recorded by the HR team, for future reference. 
+
+
+
+Access Revocation and Return of Assets
+
+The HR team and IT Department shall be responsible for all employee termination activities.
+
+When an employee resigns, the HR Department must send them the user clearance form. Resigning employees must fill out and s(Company name)mit the clearance form to the HR department. 
+
+The IT Department shall deactivate the user accounts in accordance with the system access control procedure.
+
+All other assets given to the employee will be returned in accordance with the exit clearance process.
+
+
+
+Please refer: System Access Control Procedure
+
+
+

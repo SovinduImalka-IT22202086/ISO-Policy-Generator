@@ -1,0 +1,218 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ISMS-MN-001-ISMS Scope Document
+
+
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+ISMS-MN-001-ISMS Scope Document
+
+Classification
+
+Confidential
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+ company 
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+2	Scope Statement	1
+
+3	Locations	1
+
+4	Operation	1
+
+
+
+
+
+Purpose
+
+Company name (hereafter referred to as “user”) intends to obtain ISO/IEC 27001:2022 certification. This document sets out the Information Security Management System (ISMS) scope and boundaries for the implementation of ISO/IEC 27001:2022.
+
+
+
+Scope Statement
+
+The scope and boundary of the Information Security Management System (ISMS) shall be covered to secure information of the user and its customers: 
+
+“Management of information security pertaining to IT operations and support services provided to internal departments and its customers in accordance with the latest version of the Statement of Applicability”. 
+
+
+
+Statement of Applicability: Version 1.0
+
+
+
+Locations
+
+
+
+Operation
+
+IT Department:
+
+IT Infrastructure
+
+IT Operations
+
+IT Development
+
+IT Help Desk
+
+Application Administration
+
+IT Assurance
+
+IT Security and Governance
+
+Digital Transformation
+
+
+
+Supporting Services:
+
+Human Resources Department
+
+Premises Department
+
+Administration Department
+
+Risk Department
+
+System Administration Department
+

@@ -1,0 +1,1307 @@
+[
+  {
+    "id": "doc_1760776278494_cgppc8h9d",
+    "orgId": "default",
+    "policyId": "pol_002",
+    "policyName": "ISMS Scope Document",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# ISMS Scope Document\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n\n## 1. ISMS Scope Definition\nThe scope of Your Organization's Information Security Management System (ISMS) includes all information systems, processes, and assets that support our core business operations.\n\n## 2. Included in Scope\n- IT infrastructure and networks\n- Business applications and databases\n- Cloud services and hosted platforms\n- Physical security of offices and data centers\n- Information security processes and procedures\n- All employees and contractors\n\n## 3. Exclusions\nItems explicitly excluded from the ISMS scope:\n- Legacy systems scheduled for decommissioning\n- Third-party managed services with separate security frameworks\n\n## 4. Physical Locations\nPrimary business locations\n\n## 5. Interfaces and Dependencies\nExternal parties and interfaces:\n- Cloud service providers\n- IT support vendors\n- Business partners\n- Customers and clients\n\n## 6. Internal and External Issues\n**Internal Context:** Organizational structure, culture, policies, objectives, and capabilities\n**External Context:** Legal, regulatory, competitive, market, cultural, social, and economic environments",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T08:31:18.494Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": {
+      "title": "ISMS Scope Document",
+      "extractedTextFile": "ISMS Scope Document_1760113579548.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760772785460_w67pyumv4",
+    "orgId": "default",
+    "policyId": "pol_011",
+    "policyName": "IS Risk Assessment and Treatment",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# IS Risk Assessment and Treatment\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for IS Risk Assessment and Treatment at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T07:33:05.460Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "IS Risk Assessment And Treatment For Projects Procedure V1.0",
+      "extractedTextFile": "IS Risk Assessment and Treatment for Projects Procedure v1.0_1760112878289.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760772785439_pjyoqzaqn",
+    "orgId": "default",
+    "policyId": "pol_010",
+    "policyName": "Information Security Risk Assessment",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# Information Security Risk Assessment\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Information Security Risk Assessment at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T07:33:05.439Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Information Security Risk Assessment Methodology V1.0",
+      "extractedTextFile": "Information Security Risk Assessment Methodology v1.0_1760113424488.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760770838774_d65jljlwi",
+    "orgId": "default",
+    "policyId": "pol_036",
+    "policyName": "Performance, Availability and Capacity Management",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# Performance, Availability and Capacity Management\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Performance, Availability and Capacity Management at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T07:00:38.774Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Performance, Availability And Capacity Management Procedure V1.0",
+      "extractedTextFile": "Performance, Availability and Capacity Management Procedure v1.0_1760112996259.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760770766734_xpvaonttv",
+    "orgId": "default",
+    "policyId": "pol_018",
+    "policyName": "Offsite Backup Movement Register",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# Offsite Backup Movement Register\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Offsite Backup Movement Register at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T06:59:26.734Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Offsite Backup Movement Register 1.0",
+      "extractedTextFile": "Offsite Backup Movement Register 1.0_1760113554249.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760770766717_m188q6ezz",
+    "orgId": "default",
+    "policyId": "pol_008",
+    "policyName": "Information Assets Inventory",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# Information Assets Inventory\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Information Assets Inventory at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T06:59:26.717Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Information Assets Inventory V1.0",
+      "extractedTextFile": "Information Assets Inventory v1.0_1760114146455.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760770398422_eid7tqdej",
+    "orgId": "default",
+    "policyId": "pol_007",
+    "policyName": "Information Assets Management",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# Information Assets Management\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Information Assets Management at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T06:53:18.422Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Information Assets Management Procedure V1.0",
+      "extractedTextFile": "Information Assets Management Procedure v1.0_1760113491043.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760770398398_skpeo8cbn",
+    "orgId": "default",
+    "policyId": "pol_002",
+    "policyName": "ISMS Scope Document",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# ISMS Scope Document\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n\n## 1. ISMS Scope Definition\nThe scope of Your Organization's Information Security Management System (ISMS) includes all information systems, processes, and assets that support our core business operations.\n\n## 2. Included in Scope\n- IT infrastructure and networks\n- Business applications and databases\n- Cloud services and hosted platforms\n- Physical security of offices and data centers\n- Information security processes and procedures\n- All employees and contractors\n\n## 3. Exclusions\nItems explicitly excluded from the ISMS scope:\n- Legacy systems scheduled for decommissioning\n- Third-party managed services with separate security frameworks\n\n## 4. Physical Locations\nPrimary business locations\n\n## 5. Interfaces and Dependencies\nExternal parties and interfaces:\n- Cloud service providers\n- IT support vendors\n- Business partners\n- Customers and clients\n\n## 6. Internal and External Issues\n**Internal Context:** Organizational structure, culture, policies, objectives, and capabilities\n**External Context:** Legal, regulatory, competitive, market, cultural, social, and economic environments",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T06:53:18.398Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": {
+      "title": "ISMS Scope Document",
+      "extractedTextFile": "ISMS Scope Document_1760113579548.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760770338168_d674ennvt",
+    "orgId": "default",
+    "policyId": "pol_003",
+    "policyName": "Statement of Applicability",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# Statement of Applicability (SoA)\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n\n## Purpose\nThis Statement of Applicability (SoA) documents the information security controls selected for implementation in Your Organization's ISMS, based on ISO/IEC 27001:2022 Annex A.\n\n## Control Selection Methodology\nControls were selected based on:\n- Risk assessment results\n- Legal and regulatory requirements\n- Contractual obligations\n- Business requirements\n\n## Annex A Controls Summary\n**Total Controls:** 93\n**Implemented:** To be determined through risk assessment\n**Planned:** To be determined\n**Not Applicable:** To be determined\n\n## Control Domains\n1. Organizational Controls (A.5)\n2. People Controls (A.6)\n3. Physical Controls (A.7)\n4. Technological Controls (A.8)\n\n## Justification\nEach control's applicability status is justified based on risk assessment outcomes and organizational context.",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T06:52:18.168Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": {
+      "title": "Statement Of Applicability",
+      "extractedTextFile": "Statement of Applicability_1760113593824.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760769830330_tybabsifx",
+    "orgId": "default",
+    "policyId": "pol_044",
+    "policyName": "ISMS Mandatory Procedure",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# ISMS Mandatory Procedure\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for ISMS Mandatory Procedure at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T06:43:50.330Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "ISMS Mandatory Procedure V1.0",
+      "extractedTextFile": "ISMS Mandatory Procedure v1.0_1760112898448.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760769559730_gbc0assqa",
+    "orgId": "default",
+    "policyId": "pol_005",
+    "policyName": "Human Resource Security",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# Human Resource Security Policy\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n\n## 1. Purpose\nEnsure that employees and contractors understand their information security responsibilities before, during, and after their employment or engagement.\n\n## 2. Pre-Employment\n- Background verification for all new hires\n- Security screening appropriate to role sensitivity\n- Non-disclosure agreements (NDAs)\n- Review and acknowledgment of security policies\n\n## 3. During Employment\n- Regular security awareness training\n- Defined roles and responsibilities\n- Access controls based on job requirements\n- Performance reviews include security compliance\n- Disciplinary process for security violations\n\n## 4. Termination or Change\n- Timely removal of access rights\n- Return of organizational assets\n- Reminder of ongoing confidentiality obligations\n- Exit interviews including security topics\n- Access review for role changes\n\n## 5. Security Awareness and Training\n- Mandatory annual security training for all staff\n- Role-specific training for IT and security personnel\n- Ongoing awareness campaigns\n- Testing and evaluation of training effectiveness\n\n## 6. Remote Work Security\n- Secure remote access methods\n- Device security requirements\n- Home office security guidelines\n- Data protection when working remotely",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T06:39:19.730Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": {
+      "title": "Human Resource Security Procedure V1.0",
+      "extractedTextFile": "Human Resource Security Procedure v1.0_1760112734217.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760769448132_hkrk12icl",
+    "orgId": "default",
+    "policyId": "pol_006",
+    "policyName": "Security Awareness and Training Procedure",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# Security Awareness and Training Procedure\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Security Awareness and Training Procedure at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T06:37:28.132Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": null
+  },
+  {
+    "id": "doc_1760769448111_ygd03yjr0",
+    "orgId": "default",
+    "policyId": "pol_031",
+    "policyName": "Information Security Policy",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# Information Security Policy\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Information Security Policy at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T06:37:28.111Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Information Security Policy",
+      "extractedTextFile": "Information Security Policy_1760112590629.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760767836725_g9xhsr0cb",
+    "orgId": "default",
+    "policyId": "pol_023",
+    "policyName": "System Access Control",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# System Access Control\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for System Access Control at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T06:10:36.725Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "System Access Control Procedure V1.0",
+      "extractedTextFile": "System Access Control Procedure v1.0_1760113075995.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760767836708_zanclx6t5",
+    "orgId": "default",
+    "policyId": "pol_002",
+    "policyName": "ISMS Scope Document",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-18"
+    },
+    "content": "# ISMS Scope Document\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-18\n**Document Owner:** Data Protection Officer\n\n## 1. ISMS Scope Definition\nThe scope of Your Organization's Information Security Management System (ISMS) includes all information systems, processes, and assets that support our core business operations.\n\n## 2. Included in Scope\n- IT infrastructure and networks\n- Business applications and databases\n- Cloud services and hosted platforms\n- Physical security of offices and data centers\n- Information security processes and procedures\n- All employees and contractors\n\n## 3. Exclusions\nItems explicitly excluded from the ISMS scope:\n- Legacy systems scheduled for decommissioning\n- Third-party managed services with separate security frameworks\n\n## 4. Physical Locations\nPrimary business locations\n\n## 5. Interfaces and Dependencies\nExternal parties and interfaces:\n- Cloud service providers\n- IT support vendors\n- Business partners\n- Customers and clients\n\n## 6. Internal and External Issues\n**Internal Context:** Organizational structure, culture, policies, objectives, and capabilities\n**External Context:** Legal, regulatory, competitive, market, cultural, social, and economic environments",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-18T06:10:36.708Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": {
+      "title": "ISMS Scope Document",
+      "extractedTextFile": "ISMS Scope Document_1760113579548.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760521257067_wt44909n1",
+    "orgId": "default",
+    "policyId": "pol_035",
+    "policyName": "Information Assets Management",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-15"
+    },
+    "content": "# Information Assets Management\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-15\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Information Assets Management at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-15T09:40:57.067Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Information Assets Management Procedure V1.0",
+      "extractedTextFile": "Information Assets Management Procedure v1.0_1760113491043.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760521257054_xdts8txqz",
+    "orgId": "default",
+    "policyId": "pol_034",
+    "policyName": "Media Disposal Register",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-15"
+    },
+    "content": "# Media Disposal Register\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-15\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Media Disposal Register at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-15T09:40:57.054Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Media Disposal Register V1.0",
+      "extractedTextFile": "Media Disposal Register v1.0_1760113844982.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760520222290_w88jw337o",
+    "orgId": "default",
+    "policyId": "pol_016",
+    "policyName": "Backup and Recovery",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-15"
+    },
+    "content": "# Backup and Recovery Policy\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-15\n**Document Owner:** Data Protection Officer\n\n## 1. Purpose\nEnsure the availability and recoverability of critical data and systems through regular backups.\n\n## 2. Scope\nAll critical business data, systems, and applications operated by Your Organization.\n\n## 3. Backup Requirements\n\n### 3.1 Backup Frequency\n- **Critical Systems:** Daily full backups, hourly incremental\n- **Business Systems:** Daily incremental, weekly full\n- **User Data:** Daily backups\n- **Configuration Data:** After any change\n\n### 3.2 Backup Retention\n- Daily backups: Retained for 30 days\n- Weekly backups: Retained for 90 days\n- Monthly backups: Retained for 1 year\n- Yearly backups: Retained for 7 years (or as required by law)\n\n## 4. Backup Storage\n- **Onsite:** Fast recovery from local storage\n- **Offsite:** Disaster recovery from remote location\n- **Cloud:** Additional redundancy in cloud storage\n- Backups must be encrypted in transit and at rest\n\n## 5. Backup Testing\n- Monthly restoration tests\n- Quarterly full disaster recovery drills\n- Annual comprehensive testing of all systems\n- Document all test results\n\n## 6. Recovery Objectives\n- **RTO (Recovery Time Objective):** \n  - Critical systems: 4 hours\n  - Business systems: 24 hours\n- **RPO (Recovery Point Objective):**\n  - Critical systems: 1 hour\n  - Business systems: 24 hours\n\n## 7. Backup Monitoring\n- Automated backup monitoring and alerting\n- Daily verification of backup completion\n- Regular review of backup logs\n- Capacity planning and storage management\n\n## 8. Responsibilities\n- **IT Team:** Execute and monitor backups\n- **System Owners:** Identify critical data\n- **Management:** Approve backup strategy and budget\n- **DPO:** Ensure compliance with data protection regulations\n\n## 9. Disaster Recovery\nThis policy supports the organization's Business Continuity and Disaster Recovery Plan.",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-15T09:23:42.290Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": {
+      "title": "Backup And Recovery Procedure V1.0",
+      "extractedTextFile": "Backup and Recovery Procedure v1.0_1760112639336.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760520222269_f5p5o8ltn",
+    "orgId": "default",
+    "policyId": "pol_001",
+    "policyName": "Information Security Policy",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-15"
+    },
+    "content": "# Information Security Policy\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-15\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis Information Security Policy establishes the framework for protecting Your Organization's information assets. It defines management direction and support for information security in accordance with ISO/IEC 27001:2022 requirements.\n\n## 2. Scope\nThis policy applies to:\n- All employees, contractors, consultants, and third parties\n- All information systems, networks, and IT infrastructure\n- Physical and digital information assets\n- All locations where Your Organization operates\n\n## 3. Policy Statement\nYour Organization is committed to:\n- Protecting the confidentiality, integrity, and availability of information\n- Complying with legal, regulatory, and contractual requirements\n- Continually improving the Information Security Management System (ISMS)\n- Preventing unauthorized access, disclosure, modification, or destruction of information\n- Maintaining business continuity and minimizing the impact of security incidents\n\n## 4. Information Security Objectives\n- Maintain 99.9% system availability\n- Achieve zero critical security incidents\n- Ensure 100% compliance with applicable regulations\n- Complete annual security awareness training for all staff\n- Conduct regular security assessments and audits\n\n## 5. Roles and Responsibilities\n**Management:** Provide resources and support for information security\n**Data Protection Officer:** Oversee ISMS implementation and compliance\n**IT Team:** Implement and maintain security controls\n**All Staff:** Comply with security policies and report incidents\n\n## 6. Risk Management\nYour Organization conducts regular risk assessments to identify, analyze, and treat information security risks. Risk treatment options include risk acceptance, mitigation, transfer, or avoidance.\n\n## 7. Compliance and Review\nThis policy will be reviewed annually and updated as necessary to reflect changes in:\n- Business requirements\n- Legal and regulatory obligations\n- Security threats and vulnerabilities\n- Organizational structure or operations\n\n## 8. Enforcement\nViolations of this policy may result in disciplinary action, up to and including termination of employment or contract.\n\n**Approved by:** Executive Management\n**Next Review Date:** 2026-10-15",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-15T09:23:42.269Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": {
+      "title": "Information Security Policy",
+      "extractedTextFile": "Information Security Policy_1760112590629.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760519767821_t7wo6w9xi",
+    "orgId": "default",
+    "policyId": "pol_026",
+    "policyName": "Change and Release Management",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-15"
+    },
+    "content": "# Change and Release Management\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-15\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Change and Release Management at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-15T09:16:07.821Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Change And Release Management Procedure V1.0",
+      "extractedTextFile": "Change and Release Management Procedure v1.0_1760112665423.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760519767801_b5n1x3bt3",
+    "orgId": "default",
+    "policyId": "pol_024",
+    "policyName": "Secure Development Lifecycle",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-15"
+    },
+    "content": "# Secure Development Lifecycle\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-15\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Secure Development Lifecycle at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-15T09:16:07.801Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Secure Development Lifecycle Procedure V1.0",
+      "extractedTextFile": "Secure Development Lifecycle Procedure v1.0_1760113045102.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760426602486_yn605afsl",
+    "orgId": "default",
+    "policyId": "pol_016",
+    "policyName": "Backup and Recovery",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-14"
+    },
+    "content": "# Backup and Recovery Policy\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-14\n**Document Owner:** Data Protection Officer\n\n## 1. Purpose\nEnsure the availability and recoverability of critical data and systems through regular backups.\n\n## 2. Scope\nAll critical business data, systems, and applications operated by Your Organization.\n\n## 3. Backup Requirements\n\n### 3.1 Backup Frequency\n- **Critical Systems:** Daily full backups, hourly incremental\n- **Business Systems:** Daily incremental, weekly full\n- **User Data:** Daily backups\n- **Configuration Data:** After any change\n\n### 3.2 Backup Retention\n- Daily backups: Retained for 30 days\n- Weekly backups: Retained for 90 days\n- Monthly backups: Retained for 1 year\n- Yearly backups: Retained for 7 years (or as required by law)\n\n## 4. Backup Storage\n- **Onsite:** Fast recovery from local storage\n- **Offsite:** Disaster recovery from remote location\n- **Cloud:** Additional redundancy in cloud storage\n- Backups must be encrypted in transit and at rest\n\n## 5. Backup Testing\n- Monthly restoration tests\n- Quarterly full disaster recovery drills\n- Annual comprehensive testing of all systems\n- Document all test results\n\n## 6. Recovery Objectives\n- **RTO (Recovery Time Objective):** \n  - Critical systems: 4 hours\n  - Business systems: 24 hours\n- **RPO (Recovery Point Objective):**\n  - Critical systems: 1 hour\n  - Business systems: 24 hours\n\n## 7. Backup Monitoring\n- Automated backup monitoring and alerting\n- Daily verification of backup completion\n- Regular review of backup logs\n- Capacity planning and storage management\n\n## 8. Responsibilities\n- **IT Team:** Execute and monitor backups\n- **System Owners:** Identify critical data\n- **Management:** Approve backup strategy and budget\n- **DPO:** Ensure compliance with data protection regulations\n\n## 9. Disaster Recovery\nThis policy supports the organization's Business Continuity and Disaster Recovery Plan.",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-14T07:23:22.486Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": {
+      "title": "Backup And Recovery Procedure V1.0",
+      "extractedTextFile": "Backup and Recovery Procedure v1.0_1760112639336.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760426602472_vb9f0r8ak",
+    "orgId": "default",
+    "policyId": "pol_001",
+    "policyName": "Information Security Policy",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-14"
+    },
+    "content": "# Information Security Policy\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-14\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis Information Security Policy establishes the framework for protecting Your Organization's information assets. It defines management direction and support for information security in accordance with ISO/IEC 27001:2022 requirements.\n\n## 2. Scope\nThis policy applies to:\n- All employees, contractors, consultants, and third parties\n- All information systems, networks, and IT infrastructure\n- Physical and digital information assets\n- All locations where Your Organization operates\n\n## 3. Policy Statement\nYour Organization is committed to:\n- Protecting the confidentiality, integrity, and availability of information\n- Complying with legal, regulatory, and contractual requirements\n- Continually improving the Information Security Management System (ISMS)\n- Preventing unauthorized access, disclosure, modification, or destruction of information\n- Maintaining business continuity and minimizing the impact of security incidents\n\n## 4. Information Security Objectives\n- Maintain 99.9% system availability\n- Achieve zero critical security incidents\n- Ensure 100% compliance with applicable regulations\n- Complete annual security awareness training for all staff\n- Conduct regular security assessments and audits\n\n## 5. Roles and Responsibilities\n**Management:** Provide resources and support for information security\n**Data Protection Officer:** Oversee ISMS implementation and compliance\n**IT Team:** Implement and maintain security controls\n**All Staff:** Comply with security policies and report incidents\n\n## 6. Risk Management\nYour Organization conducts regular risk assessments to identify, analyze, and treat information security risks. Risk treatment options include risk acceptance, mitigation, transfer, or avoidance.\n\n## 7. Compliance and Review\nThis policy will be reviewed annually and updated as necessary to reflect changes in:\n- Business requirements\n- Legal and regulatory obligations\n- Security threats and vulnerabilities\n- Organizational structure or operations\n\n## 8. Enforcement\nViolations of this policy may result in disciplinary action, up to and including termination of employment or contract.\n\n**Approved by:** Executive Management\n**Next Review Date:** 2026-10-14",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-14T07:23:22.472Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": {
+      "title": "Information Security Policy",
+      "extractedTextFile": "Information Security Policy_1760112590629.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760423598872_hqrb56xol",
+    "orgId": "default",
+    "policyId": "pol_019",
+    "policyName": "Change and Release Management",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-14"
+    },
+    "content": "# Change and Release Management\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-14\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Change and Release Management at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "zip",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-14T06:33:18.872Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Change And Release Management Procedure V1.0",
+      "extractedTextFile": "Change and Release Management Procedure v1.0_1760112665423.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760423598850_dwl5dusfi",
+    "orgId": "default",
+    "policyId": "pol_003",
+    "policyName": "Statement of Applicability",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-14"
+    },
+    "content": "# Statement of Applicability (SoA)\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-14\n**Document Owner:** Data Protection Officer\n\n## Purpose\nThis Statement of Applicability (SoA) documents the information security controls selected for implementation in Your Organization's ISMS, based on ISO/IEC 27001:2022 Annex A.\n\n## Control Selection Methodology\nControls were selected based on:\n- Risk assessment results\n- Legal and regulatory requirements\n- Contractual obligations\n- Business requirements\n\n## Annex A Controls Summary\n**Total Controls:** 93\n**Implemented:** To be determined through risk assessment\n**Planned:** To be determined\n**Not Applicable:** To be determined\n\n## Control Domains\n1. Organizational Controls (A.5)\n2. People Controls (A.6)\n3. Physical Controls (A.7)\n4. Technological Controls (A.8)\n\n## Justification\nEach control's applicability status is justified based on risk assessment outcomes and organizational context.",
+    "format": "zip",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-14T06:33:18.850Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": {
+      "title": "Statement Of Applicability",
+      "extractedTextFile": "Statement of Applicability_1760113593824.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760343373720_lcdineobu",
+    "orgId": "default",
+    "policyId": "pol_023",
+    "policyName": "System Access Control",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-13"
+    },
+    "content": "# System Access Control\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-13\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for System Access Control at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-13T08:16:13.720Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "System Access Control Procedure V1.0",
+      "extractedTextFile": "System Access Control Procedure v1.0_1760113075995.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760343373706_1r0mjj740",
+    "orgId": "default",
+    "policyId": "pol_022",
+    "policyName": "Password Management",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-13"
+    },
+    "content": "# Password Management Policy\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-13\n**Document Owner:** Data Protection Officer\n\n## 1. Purpose\nEstablish standards for creating, protecting, and managing passwords to prevent unauthorized access.\n\n## 2. Scope\nAll users and systems requiring password authentication.\n\n## 3. Password Requirements\n\n### 3.1 Password Complexity\nPasswords must be:\n- Minimum 12 characters in length\n- Include uppercase and lowercase letters\n- Include at least one number\n- Include at least one special character (!@#$%^&*)\n- Not contain username or organization name\n- Not be a dictionary word or common pattern\n\n### 3.2 Password Expiration\n- User passwords: Change every 90 days\n- Administrator passwords: Change every 60 days\n- Service account passwords: Change annually or after access\n- System passwords: Change after any suspected compromise\n\n## 4. Password Protection\nUsers must:\n- Never share passwords with anyone\n- Never write passwords down in unsecured locations\n- Never send passwords via email or messaging\n- Never use the same password across multiple systems\n- Never store passwords in browsers without encryption\n- Use password managers for complex passwords\n\n## 5. Multi-Factor Authentication (MFA)\nMFA is required for:\n- All remote access (VPN, cloud services)\n- Administrative accounts\n- Access to sensitive systems\n- Email and collaboration platforms\n\n## 6. Account Lockout\n- Accounts lock after 5 failed login attempts\n- Lockout duration: 30 minutes\n- Administrators can unlock accounts after verification\n\n## 7. Password Reset Process\n- Users must verify identity before password reset\n- Temporary passwords must be changed on first login\n- Password history: Cannot reuse last 12 passwords\n\n## 8. Service Account Passwords\n- Stored in secured password vault\n- Access restricted to authorized personnel\n- Rotated regularly\n- Documented with purpose and owner\n\n## 9. Enforcement\nSystems must enforce password complexity and expiration requirements through technical controls.",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-13T08:16:13.706Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": {
+      "title": "Password Management Procedure V1.0",
+      "extractedTextFile": "Password Management Procedure v1.0_1760112953341.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760343201377_krc83a1d4",
+    "orgId": "default",
+    "policyId": "pol_010",
+    "policyName": "Information Security Risk Assessment",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-13"
+    },
+    "content": "# Information Security Risk Assessment\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-13\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Information Security Risk Assessment at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-13T08:13:21.377Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Information Security Risk Assessment Methodology V1.0",
+      "extractedTextFile": "Information Security Risk Assessment Methodology v1.0_1760113424488.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760343201356_8lbxigacc",
+    "orgId": "default",
+    "policyId": "pol_007",
+    "policyName": "Information Assets Management",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-13"
+    },
+    "content": "# Information Assets Management\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-13\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Information Assets Management at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-13T08:13:21.356Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Information Assets Management Procedure V1.0",
+      "extractedTextFile": "Information Assets Management Procedure v1.0_1760113491043.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760289854776_c8srtz7i0",
+    "orgId": "default",
+    "policyId": "pol_028",
+    "policyName": "Vendor Issue Tracker",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-12"
+    },
+    "content": "# Vendor Issue Tracker\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-12\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Vendor Issue Tracker at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-12T17:24:14.776Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Vendor Issue Tracker V1.0",
+      "extractedTextFile": "Vendor Issue Tracker v1.0_1760113724339.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760289854764_5kcl0c5fg",
+    "orgId": "default",
+    "policyId": "pol_002",
+    "policyName": "ISMS Scope Document",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-12"
+    },
+    "content": "# ISMS Scope Document\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-12\n**Document Owner:** Data Protection Officer\n\n## 1. ISMS Scope Definition\nThe scope of Your Organization's Information Security Management System (ISMS) includes all information systems, processes, and assets that support our core business operations.\n\n## 2. Included in Scope\n- IT infrastructure and networks\n- Business applications and databases\n- Cloud services and hosted platforms\n- Physical security of offices and data centers\n- Information security processes and procedures\n- All employees and contractors\n\n## 3. Exclusions\nItems explicitly excluded from the ISMS scope:\n- Legacy systems scheduled for decommissioning\n- Third-party managed services with separate security frameworks\n\n## 4. Physical Locations\nPrimary business locations\n\n## 5. Interfaces and Dependencies\nExternal parties and interfaces:\n- Cloud service providers\n- IT support vendors\n- Business partners\n- Customers and clients\n\n## 6. Internal and External Issues\n**Internal Context:** Organizational structure, culture, policies, objectives, and capabilities\n**External Context:** Legal, regulatory, competitive, market, cultural, social, and economic environments",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-12T17:24:14.764Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": {
+      "title": "ISMS Scope Document",
+      "extractedTextFile": "ISMS Scope Document_1760113579548.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760169761761_bt92ik32j",
+    "orgId": "default",
+    "policyId": "pol_018",
+    "policyName": "Offsite Backup Movement Register",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Offsite Backup Movement Register\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-11\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Offsite Backup Movement Register at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "zip",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T08:02:41.761Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Offsite Backup Movement Register 1.0",
+      "extractedTextFile": "Offsite Backup Movement Register 1.0_1760113554249.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760169601674_6hgvkacmu",
+    "orgId": "default",
+    "policyId": "pol_018",
+    "policyName": "Offsite Backup Movement Register",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Offsite Backup Movement Register\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-11\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Offsite Backup Movement Register at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T08:00:01.674Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Offsite Backup Movement Register 1.0",
+      "extractedTextFile": "Offsite Backup Movement Register 1.0_1760113554249.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760168689761_yt436r7dz",
+    "orgId": "default",
+    "policyId": "pol_007",
+    "policyName": "Information Assets Management",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Information Assets Management\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-11\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Information Assets Management at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T07:44:49.761Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "Information Assets Management Procedure V1.0",
+      "extractedTextFile": "Information Assets Management Procedure v1.0_1760113491043.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760168598754_2gwr8wbwe",
+    "orgId": "default",
+    "policyId": "pol_005",
+    "policyName": "Human Resource Security",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Human Resource Security Policy\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-11\n**Document Owner:** Data Protection Officer\n\n## 1. Purpose\nEnsure that employees and contractors understand their information security responsibilities before, during, and after their employment or engagement.\n\n## 2. Pre-Employment\n- Background verification for all new hires\n- Security screening appropriate to role sensitivity\n- Non-disclosure agreements (NDAs)\n- Review and acknowledgment of security policies\n\n## 3. During Employment\n- Regular security awareness training\n- Defined roles and responsibilities\n- Access controls based on job requirements\n- Performance reviews include security compliance\n- Disciplinary process for security violations\n\n## 4. Termination or Change\n- Timely removal of access rights\n- Return of organizational assets\n- Reminder of ongoing confidentiality obligations\n- Exit interviews including security topics\n- Access review for role changes\n\n## 5. Security Awareness and Training\n- Mandatory annual security training for all staff\n- Role-specific training for IT and security personnel\n- Ongoing awareness campaigns\n- Testing and evaluation of training effectiveness\n\n## 6. Remote Work Security\n- Secure remote access methods\n- Device security requirements\n- Home office security guidelines\n- Data protection when working remotely",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T07:43:18.754Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": {
+      "title": "Human Resource Security Procedure V1.0",
+      "extractedTextFile": "Human Resource Security Procedure v1.0_1760112734217.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760168598731_m749mtzyo",
+    "orgId": "default",
+    "policyId": "pol_004",
+    "policyName": "Acceptable Usage Policy",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Acceptable Usage Policy\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-11\n**Document Owner:** Data Protection Officer\n\n## 1. Purpose\nDefine acceptable and unacceptable use of Your Organization's IT resources and information systems.\n\n## 2. Scope\nAll users of organizational IT resources including employees, contractors, consultants, and temporary staff.\n\n## 3. Acceptable Use\nUsers are authorized to use IT resources for:\n- Legitimate business purposes\n- Professional development activities approved by management\n- Reasonable personal use that does not interfere with work duties\n\n## 4. Unacceptable Use\nProhibited activities include:\n- Unauthorized access to systems or data\n- Installation of unauthorized software\n- Sharing passwords or access credentials\n- Downloading or distributing inappropriate content\n- Using systems for illegal activities\n- Circumventing security controls\n- Excessive personal use affecting productivity\n\n## 5. Email and Internet Use\n- Email is for business communication\n- Internet use should be primarily business-related\n- No accessing illegal, offensive, or inappropriate websites\n- No sending mass unsolicited emails (spam)\n\n## 6. Software and Licensing\n- Only approved software may be installed\n- All software must be properly licensed\n- No pirated or unlicensed software\n\n## 7. Data Protection\n- Handle sensitive data in accordance with data classification policy\n- Encrypt sensitive data when transmitting or storing\n- Report data breaches immediately\n\n## 8. Monitoring\nYour Organization reserves the right to monitor system usage to ensure compliance with this policy.\n\n## 9. Violations\nNon-compliance may result in disciplinary action, up to and including termination.",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T07:43:18.731Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": null
+  },
+  {
+    "id": "doc_1760168048326_y02i14xsl",
+    "orgId": "default",
+    "policyId": "pol_023",
+    "policyName": "System Access Control",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# System Access Control\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-11\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for System Access Control at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T07:34:08.326Z",
+    "templateSource": "default",
+    "uploadedTemplateMeta": {
+      "title": "System Access Control Procedure V1.0",
+      "extractedTextFile": "System Access Control Procedure v1.0_1760113075995.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760168048314_1owll8wb8",
+    "orgId": "default",
+    "policyId": "pol_022",
+    "policyName": "Password Management",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Password Management Policy\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-11\n**Document Owner:** Data Protection Officer\n\n## 1. Purpose\nEstablish standards for creating, protecting, and managing passwords to prevent unauthorized access.\n\n## 2. Scope\nAll users and systems requiring password authentication.\n\n## 3. Password Requirements\n\n### 3.1 Password Complexity\nPasswords must be:\n- Minimum 12 characters in length\n- Include uppercase and lowercase letters\n- Include at least one number\n- Include at least one special character (!@#$%^&*)\n- Not contain username or organization name\n- Not be a dictionary word or common pattern\n\n### 3.2 Password Expiration\n- User passwords: Change every 90 days\n- Administrator passwords: Change every 60 days\n- Service account passwords: Change annually or after access\n- System passwords: Change after any suspected compromise\n\n## 4. Password Protection\nUsers must:\n- Never share passwords with anyone\n- Never write passwords down in unsecured locations\n- Never send passwords via email or messaging\n- Never use the same password across multiple systems\n- Never store passwords in browsers without encryption\n- Use password managers for complex passwords\n\n## 5. Multi-Factor Authentication (MFA)\nMFA is required for:\n- All remote access (VPN, cloud services)\n- Administrative accounts\n- Access to sensitive systems\n- Email and collaboration platforms\n\n## 6. Account Lockout\n- Accounts lock after 5 failed login attempts\n- Lockout duration: 30 minutes\n- Administrators can unlock accounts after verification\n\n## 7. Password Reset Process\n- Users must verify identity before password reset\n- Temporary passwords must be changed on first login\n- Password history: Cannot reuse last 12 passwords\n\n## 8. Service Account Passwords\n- Stored in secured password vault\n- Access restricted to authorized personnel\n- Rotated regularly\n- Documented with purpose and owner\n\n## 9. Enforcement\nSystems must enforce password complexity and expiration requirements through technical controls.",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T07:34:08.314Z",
+    "templateSource": "hardcoded",
+    "uploadedTemplateMeta": {
+      "title": "Password Management Procedure V1.0",
+      "extractedTextFile": "Password Management Procedure v1.0_1760112953341.txt",
+      "sourceFile": null
+    }
+  },
+  {
+    "id": "doc_1760166861425_6uv74tm1y",
+    "orgId": "default",
+    "policyId": "pol_010",
+    "policyName": "Information Security Risk Assessment",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Information Security Risk Assessment\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-11\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Information Security Risk Assessment at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T07:14:21.425Z",
+    "templateSource": "default"
+  },
+  {
+    "id": "doc_1760166644462_vcar3mfn4",
+    "orgId": "default",
+    "policyId": "pol_010",
+    "policyName": "Information Security Risk Assessment",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Information Security Risk Assessment\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-11\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis policy establishes requirements for Information Security Risk Assessment at Your Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, systems, and information assets of Your Organization.\n\n## 3. Policy Statement\nYour Organization is committed to maintaining appropriate security controls to protect information assets and ensure compliance with applicable regulations.\n\n## 4. Requirements\n- Comply with all organizational security policies\n- Report security incidents immediately\n- Participate in required security training\n- Protect confidential and sensitive information\n- Follow secure practices in all activities\n\n## 5. Roles and Responsibilities\n**Management:** Provide support and resources\n**Security Team:** Implement and monitor controls\n**All Staff:** Follow security requirements\n**Data Protection Officer:** Oversee compliance\n\n## 6. Compliance\nThis policy is mandatory for all personnel and will be reviewed annually.\n\n## 7. Enforcement\nViolations may result in disciplinary action up to and including termination.\n\n**Approved by:** Executive Management\n**Contact:** security@organization.com",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T07:10:44.462Z",
+    "templateSource": "default"
+  },
+  {
+    "id": "doc_1760166602736_m3odoznvs",
+    "orgId": "default",
+    "policyId": "pol_001",
+    "policyName": "Information Security Policy",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Information Security Policy\n\n**Organization:** Your Organization\n**Effective Date:** 2025-10-11\n**Document Owner:** Data Protection Officer\n**Version:** 1.0\n\n## 1. Purpose\nThis Information Security Policy establishes the framework for protecting Your Organization's information assets. It defines management direction and support for information security in accordance with ISO/IEC 27001:2022 requirements.\n\n## 2. Scope\nThis policy applies to:\n- All employees, contractors, consultants, and third parties\n- All information systems, networks, and IT infrastructure\n- Physical and digital information assets\n- All locations where Your Organization operates\n\n## 3. Policy Statement\nYour Organization is committed to:\n- Protecting the confidentiality, integrity, and availability of information\n- Complying with legal, regulatory, and contractual requirements\n- Continually improving the Information Security Management System (ISMS)\n- Preventing unauthorized access, disclosure, modification, or destruction of information\n- Maintaining business continuity and minimizing the impact of security incidents\n\n## 4. Information Security Objectives\n- Maintain 99.9% system availability\n- Achieve zero critical security incidents\n- Ensure 100% compliance with applicable regulations\n- Complete annual security awareness training for all staff\n- Conduct regular security assessments and audits\n\n## 5. Roles and Responsibilities\n**Management:** Provide resources and support for information security\n**Data Protection Officer:** Oversee ISMS implementation and compliance\n**IT Team:** Implement and maintain security controls\n**All Staff:** Comply with security policies and report incidents\n\n## 6. Risk Management\nYour Organization conducts regular risk assessments to identify, analyze, and treat information security risks. Risk treatment options include risk acceptance, mitigation, transfer, or avoidance.\n\n## 7. Compliance and Review\nThis policy will be reviewed annually and updated as necessary to reflect changes in:\n- Business requirements\n- Legal and regulatory obligations\n- Security threats and vulnerabilities\n- Organizational structure or operations\n\n## 8. Enforcement\nViolations of this policy may result in disciplinary action, up to and including termination of employment or contract.\n\n**Approved by:** Executive Management\n**Next Review Date:** 2026-10-11",
+    "format": "docx",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T07:10:02.736Z",
+    "templateSource": "hardcoded"
+  },
+  {
+    "id": "doc_1760165871880_q4vfcryv9",
+    "orgId": "default",
+    "policyId": "pol_016",
+    "policyName": "Backup and Recovery",
+    "variables": {
+      "orgName": "Acme Corporation",
+      "address": "123 Main St",
+      "dpo": "John Doe",
+      "dpoEmail": "john@acme.com",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "\n# Backup and Recovery\n\n**Organization:** Acme Corporation\n**Effective Date:** 2025-10-11\n**Document Owner:** John Doe\n**Version:** v1.0\n\n---\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n(COMPANY NAME)-ISMS-PR-006-Backup and Recovery Procedure\n\n\n\n\n\n(Company name)\n\nInformation Security Management System (ISMS)\n\n\n\n\n\n\n\n\n\n\n\nThis is an internal document of (Company name) and is meant for limited distribution within the authorized parties\n\n\n\n\n\nDocument Version Control\n\n\n\nDocument Details\n\n\n\nDocument Name and Number\n\n(COMPANY NAME)-ISMS-PR-006-Backup and Recovery Procedure\n\nClassification\n\nInternal\n\nDocument Owner\n\nChief Information Officer\n\nReview Frequency\n\nAnnually or whenever a significant change occurs\n\nCurrent Version\n\n1.0\n\nCurrent Version Effective Date\n\n \n\n\n\nDocument Approvers\n\n\n\nApprover\n\nApproved Through Nominee\n\n Information Security Committee\n\n \n\n \n\n \n\n\n\n\n\nDocument History\n\n\n\nRevision No.\n\nDate of Review / Release\n\nDescription of amendments\n\nAuthor (s)\n\nReviewed by\n\nApproved by\n\n1.0\n\n\n\nInitial Version\n\n(Company name)\n\n\n\nISC\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTable of Content\n\n\n\n1\tPurpose\t1\n\n1.1\tKey Roles and Responsibility\t1\n\n1.2\tReview\t1\n\n1.3\tDistribution\t1\n\n1.4\tEnforcement\t1\n\n1.5\tExceptions\t2\n\n1.6\tNon-compliance and Disciplinary Action\t2\n\n2\tScope\t3\n\n3\tIdentification of Data to be Protected\t3\n\n4\tBackup Process\t4\n\n5\tInfrastructure Device Configuration Backup\t5\n\n6\tBackup Media and Storage\t5\n\n7\tBackup Vault Key Management\t6\n\n8\tBackup Restoration and Testing\t6\n\n9\tMonitoring of Backup\t6\n\n10\tProcedures for Disposal of Backup Media\t6\n\n\n\n\n\n\n\nPurpose\n\nThis procedure defines the backup and recovery process for computer/network devices within (Company name) (hereafter referred to as “User”) IT department.  The User needs to ensure that all critical information that is stored electronically is backed up periodically to ensure its safety and availability in the event of a severe hardware interruption, software interruption, virus attack, or other disaster.  These activities are performed by the IT Infrastructure and IT Operations Team.\n\nLikewise, all critical operating software and application software necessary to access, recreate, or generate the information should also be backed up.\n\n\n\nKey Roles and Responsibility \n\nThe owner of this procedure is the CIO. \n\nThe ISC shall approve this procedure.\n\nThe CIO and the ISC are responsible for the maintenance and accuracy of these procedures.\n\nThe relevant departments as per the ISMS scope shall implement the requirements of this procedure.\n\n\n\nReview\n\nPolicies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.\n\n\n\nDistribution\n\nThis is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Officer (CIO).\n\nInterested parties can obtain the latest version of this document from the CIO upon approval from the ISC. \n\n\n\nEnforcement\n\nAll stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. \n\n\n\nExceptions\n\nApproval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. \n\nExceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. \n\nApproval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.\n\n\n\nNon-compliance and Disciplinary Action\n\nAll violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: \n\nWarning/Caution; \n\nSuspension; \n\nTermination; or \n\nLegal proceedings. \n\n\n\nAction taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.\n\nAll violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. \n\nAll violations of the Information Security Policies must be reported to the CISO.\n\n\n\n\n\nScope\n\nThis procedure applies to staff designated to ensure that all relevant data are backed up, stored in secure locations, and can be recovered in the event of an equipment failure, intentional destruction of data, or disaster. \n\nData to be backed up include but not limited to the following information:\n\nCore Usering and surrounding system data.\n\nData stored on the file server\n\nSystems to be backed up shall be included in the backup schedule.\n\nThis procedure applies to the data restoration based on the defined backup schedules and retention periods.\n\nThis procedure applies to both the IT Infrastructure and Operations Teams (collectively referred to as the \"Team\" except for tasks specific to a single team).\n\n\n\n\n\nIdentification of Data to be Protected\n\nThe respective owner, custodian, or user of the information will identify and decide on what is critical and not. \n\nBusiness applications, operating systems, their configuration information, and log files from various systems that need to be backed up shall be communicated to the Head of Data Center. \n\nBackups should be scheduled according to Recovery Point Objectives (RPO), and they should be stored in two different locations.\n\nSystems will be categorized under the following backup frequencies upon the identification of the RPO of the data to be backed up.\n\nBackup Frequency\n\nRPO\n\nDescription\n\nDaily\n\n24 Hours\n\nInformation that requires backup every 24 hours.\n\nWeekly\n\n1 Week\n\nInformation that requires backup every week as per the severity or volume of information.\n\nMonthly\n\n30 Days\n\nInformation that requires backup every month\n\n\n\nData owners, custodians, or users are responsible for defining and documenting a comprehensive backup plan for their data. This plan should include:\n\nFrequency of backups;\n\nBackup medium (e.g., tape);\n\nBackup type (full, incremental, differential);\n\nBackup location and storage methods;\n\nBackup retention period;\n\nBackup testing and restoration schedule.\n\nThe frequency of backup will depend on the significance of the information and its frequency of change.\n\nA backup plan must be drawn up for each identified system/infrastructure by the respective process owner.\n\nUnder supervision from the Chief Manager – IT Operations, the relevant member (i.e. EOD Operator) will execute the manually executed backup plans for identified information and systems.\n\nFor systems that run under an automatic backup schedule shall be overseen by the respective process owner.\n\n\n\nBackup Process\n\nIf this backup schedule in some way interferes with a critical work process, then the affected user(s) will be notified by the Backup Administrator so that exceptions or alternative arrangements can be made. \n\nBackup media will be classified according to the information asset classification scheme outlined in the information asset management procedure.\n\nBackup system logs should be reviewed by the Chief Manager – IT Operations Team/ Head of Data Center or by a member appointed by them, every week to ensure all backup processes are completed as per the backup schedule.\n\nThe IT Infrastructure Team regularly monitors backup success and failures using monitoring systems. \n\nIf a backup process fails, the respective Team will immediately investigate the cause of the backup failure and take immediate measures to mitigate the risk of backup failure. This may include:\n\nIf a backup media is failing, duplicate the network backup copy of the same data to a new tape.\n\nIf a network backup is failing, by duplicating the backup media. \n\nIf restoration device failures (e.g., tape drive or network file server) occur, the respective Team must take immediate action to minimize risk. This includes prioritizing the repair or replacement of the device and escalating unresolved issues to the relevant third-party service provider for rectification. A ticket will be created to track the issue until resolution.\n\nIf the respective Team can resolve the issue immediately, will restart or continue the backup manually from where it failed, and complete the backup. \n\nIn case of consecutive backup failures, the respective team will document the issue and reschedule the backup. \n\nIf a critical backup fails and needs to be restarted or continued, it may be scheduled to run during the following business day while the system is operational. This will minimize disruption to ongoing user activities.\n\n\n\nPlease refer: Information Asset Management Procedure\n\n\n\nInfrastructure Device Configuration Backup\n\nBackups should be updated following major or business-critical changes to the live configuration.\n\nCritical network devices, such as firewalls and switches, must have their configurations backed up before any updates are applied.\n\n\n\nBackup Media and Storage\n\nSensitive Data should not be backed up to portable storage devices such as CDs, DVDs, USB Flash Drives, Portable External Storage devices, etc. unless there is a valid business requirement with the approval of the CIO.\n\nSensitive Data backups should not be stored in any other location except in authorized backup media.\n\nOn-site backup data will be stored on a dedicated server equipped with appropriate physical and environmental security measures to safeguard the backup media. \n\nBackup media should be physically secured and stored in a temperature and humidity-controlled environment.\n\nCritical backup data will be encrypted using strong encryption algorithms and secured with unique, complex encryption keys.\n\nInformation Custodians, considering the criticality of the data, will develop off-site backup rotation and retention schedules for each application and system they support.\n\nThe respective Team must ensure that backups of all critical applications are sent off-site to a remote location at a sufficient distance from the source.\n\nBoth on-site and off-site backups will be securely stored. Access to backup storage will be restricted to authorized personnel, including system owners, custodians, and users. Backup media will be transported to the off-site location with an adequate level of security.\n\nThe User should ensure that all media sent outside is logged and authorized by management and sent via a secure courier or other delivery method that can be tracked.\n\nAll off-site backup movements shall be logged in a separate register. The Chief Manager – IT Operations will conduct quarterly reviews and approvals of this register.\n\nOff-site backup storage should meet equivalent physical and environmental security standards as the primary facility. This includes appropriate security controls like physical access restrictions and environmental safeguards.\n\nThe backup media with monthly and annual backups are stored will be labeled as [Day or week or Month/Year/ Tape Number]\n\nTapes that carry daily backups must be labeled with a unique identification number. The tape and corresponding date information must be maintained in the backup register.\n\nBackups of all information systems exposed to customer data must be kept for at least seven years.\n\nBackup procedures for PCI DSS in-scope systems are mentioned in the Payment Card Security Policy.\n\nPlease refer: Payment Card Security Policy\n\n\n\nBackup Vault Key Management\n\nAll keys related to the backup vault will be under the custodianship of the IT Operations Team.\n\nAll key movements shall be recorded in a key-movement tracker/book.\n\n\n\nBackup Restoration and Testing\n\nInformation Custodians must ensure that successful restorations of backups are performed.\n\nThe restoration activity must test the capability of restoring backups against the information owner's defined time constraints.\n\nRestoration testing must be performed with live production backup data in the test environment. Records of the same should also be maintained.\n\nRestoration testing will be conducted according to the backup schedule for each system.\n\nThe following steps would summarize the process:\n\nAll backup media (e.g., tapes, network backups) must be tested regularly to ensure they are usable in disaster recovery.\n\nFrequency of restoration testing must correspond with the useful life of the backup media.\n\nPeriodic restoration for backup integrity validation will require prior approval from both the Unit Head and the Head of Data Center.\n\nRestoring a previous backup during an incident requires approval with justification. The requester must provide a valid reason via email or a change request (CR).\n\n\n\nMonitoring of Backup\n\nThe IT Infrastructure Team will, daily monitor the automated backup execution process to identify backup successes and failures immediately.\n\nChief Manager – IT Operations will review the Backup Schedule and Register to verify whether any errors or failures have been rectified and preventive measures have been taken appropriately. Logs should be kept according to the rules and regulations imposed by the government and other applicable regulatory bodies.\n\nThe respective Team member will report backup errors to the Chief Manager – IT Operations or Head of Data Center. This report should include a summary of the error, its cause, and any actions taken.\n\n\n\n\n\nProcedures for Disposal of Backup Media\n\nThe disposal of the backup media will follow the media handling and disposal procedure.\n\n\n\nPlease refer: Media Handling and Disposal Procedure\n\n",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T06:57:51.880Z",
+    "templateSource": "uploaded"
+  },
+  {
+    "id": "doc_1760165871866_dwn29mi3e",
+    "orgId": "default",
+    "policyId": "pol_004",
+    "policyName": "Acceptable Usage Policy",
+    "variables": {
+      "orgName": "Acme Corporation",
+      "address": "123 Main St",
+      "dpo": "John Doe",
+      "dpoEmail": "john@acme.com",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Acceptable Usage Policy\n\n**Organization:** Acme Corporation\n**Effective Date:** 2025-10-11\n**Document Owner:** John Doe\n\n## 1. Purpose\nDefine acceptable and unacceptable use of Acme Corporation's IT resources and information systems.\n\n## 2. Scope\nAll users of organizational IT resources including employees, contractors, consultants, and temporary staff.\n\n## 3. Acceptable Use\nUsers are authorized to use IT resources for:\n- Legitimate business purposes\n- Professional development activities approved by management\n- Reasonable personal use that does not interfere with work duties\n\n## 4. Unacceptable Use\nProhibited activities include:\n- Unauthorized access to systems or data\n- Installation of unauthorized software\n- Sharing passwords or access credentials\n- Downloading or distributing inappropriate content\n- Using systems for illegal activities\n- Circumventing security controls\n- Excessive personal use affecting productivity\n\n## 5. Email and Internet Use\n- Email is for business communication\n- Internet use should be primarily business-related\n- No accessing illegal, offensive, or inappropriate websites\n- No sending mass unsolicited emails (spam)\n\n## 6. Software and Licensing\n- Only approved software may be installed\n- All software must be properly licensed\n- No pirated or unlicensed software\n\n## 7. Data Protection\n- Handle sensitive data in accordance with data classification policy\n- Encrypt sensitive data when transmitting or storing\n- Report data breaches immediately\n\n## 8. Monitoring\nAcme Corporation reserves the right to monitor system usage to ensure compliance with this policy.\n\n## 9. Violations\nNon-compliance may result in disciplinary action, up to and including termination.",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T06:57:51.866Z",
+    "templateSource": "hardcoded"
+  },
+  {
+    "id": "doc_1760165836899_kn0hfkb23",
+    "orgId": "default",
+    "policyId": "pol_015",
+    "policyName": "Log Management",
+    "variables": {
+      "orgName": "Test Corp",
+      "dpo": "Jane Smith",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "\n# Log Management\n\n**Organization:** Test Corp\n**Effective Date:** 2025-10-11\n**Document Owner:** Jane Smith\n**Version:** v1.0\n\n---\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n(COMPANY NAME)-ISMS-PR-008-Log Management Procedure\n\n\n\n\n\n(Company name)\n\nInformation Security Management System (ISMS)\n\n\n\n\n\n\n\n\n\n\n\nThis is an internal document of (Company name) and is meant for limited distribution within the authorized parties\n\n\n\n\n\nDocument Version Control\n\n\n\nDocument Details\n\n\n\nDocument Name and Number\n\n(COMPANY NAME)-ISMS-PR-008-Log Management Procedure\n\nClassification\n\nInternal\n\nDocument Owner\n\nChief Information Security Officer\n\nReview Frequency\n\nAnnually or whenever a significant change occurs\n\nCurrent Version\n\n1.0\n\nCurrent Version Effective Date\n\n \n\n\n\nDocument Approvers\n\n\n\nApprover\n\nApproved Through Nominee\n\n Information Security Committee\n\n \n\n \n\n \n\n\n\n\n\nDocument History\n\n\n\nRevision No.\n\nDate of Review / Release\n\nDescription of amendments\n\nAuthor (s)\n\nReviewed by\n\nApproved by\n\n1.0\n\n\n\nInitial Version\n\n(Company name)\n\n\n\nISC\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTable of Content\n\n\n\n1\tPurpose\t1\n\n1.1\tKey Roles and Responsibility\t1\n\n1.2\tReview\t1\n\n1.3\tDistribution\t1\n\n1.4\tEnforcement\t1\n\n1.5\tExceptions\t1\n\n1.6\tNon-compliance and Disciplinary Action\t2\n\n2\tScope\t2\n\n3\tDefinitions\t3\n\n4\tProcedure\t3\n\n5\tSystem Logging and Monitoring\t3\n\n5.1\tLog Elements\t3\n\n5.2\tLog Events\t4\n\n5.3\tRecords of Information\t4\n\n5.4\tLog Management\t6\n\n5.5\tLog monitoring\t6\n\n5.6\tLog review\t7\n\n5.7\tLog Processing and Retention\t8\n\n\n\n\n\n\n\nPurpose\n\nThis procedure has been developed to comply with the Information Security Policy of (Company name), (hereafter referred to as “USer”).\n\nThe purpose of this document is to establish a standard process for log retention, monitoring, analysis, and report generation of the USer.\n\n\n\nKey Roles and Responsibility \n\nThe owner of this procedure is the CISO. \n\nThe ISC shall approve this procedure.\n\nThe CISO and the ISC are responsible for the maintenance and accuracy of these procedures.\n\nThe relevant departments as per the ISMS scope shall implement the requirements of this procedure.\n\n\n\nReview\n\nPolicies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the USer.\n\n\n\nDistribution\n\nThis is an internal document and should only be shared with all Staff at the USer and intended parties determined by the Chief Information Security Officer (CISO).\n\nInterested parties can obtain the latest version of this document from the CISO upon approval from the ISC. \n\n\n\nEnforcement\n\nAll stakeholders including (staff and third-party vendors) having access to the USer's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the USer agreeing to abide by the Policy. \n\n\n\nExceptions\n\nApproval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. \n\nExceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. \n\nApproval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.\n\n\n\nNon-compliance and Disciplinary Action\n\nAll violations and attempted violations of this document and requirements therein by the staff of the USer are to be reported to an individual’s manager or the appropriate USer official and the CISO. This may result in disciplinary action by applicable USer Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: \n\nWarning/Caution; \n\nSuspension; \n\nTermination; or \n\nLegal proceedings. \n\n\n\nAction taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.\n\nAll violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. \n\nAll violations of the Information Security Policies must be reported to the CISO.\n\n\n\nScope \n\nThis process shall apply to the business information systems, databases, and IT infrastructure managed by the USer and third-party service providers. This procedure shall only be applicable to critical information systems and information systems exposed to customer data.\n\n\n\nDefinitions\n\nLog\n\nA computer file that records program events, such as user access or data manipulation as they occur, to serve as an audit trail or security measure.\n\nRetention\n\nThe continued possession or control of information.\n\n\n\nProcedure\n\nThe procedure will be implemented by the IT department. Activities performed by system users and administrators must be recorded. The list of activities to be logged is provided in the following sections. Such logs must be reviewed by appropriate personnel and maintained as evidence for review.\n\nIt is the responsibility of the IT Security and Governance team to conduct a log review of all critical information systems and information systems exposed to customer data (hereafter referred to as “information systems”). \n\nThe frequency of log review shall be determined by the associated risk. The following risk factors should be considered:\n\nCriticality of the system processes;\n\nValue, sensitivity, and criticality of the information involved;\n\nExperience of past system infiltration and misuse, and the frequency of vulnerabilities being exploited;\n\nExtent of system interconnection (particularly p(Company name)lic networks); and\n\nLogging facility being de-activated.\n\nSystem Logging and Monitoring\n\nLog Elements\n\nWhere applicable, audit logs must be enabled for identified applications, operating systems, and network devices.\n\nThe following factors may be considered when configuring log files for USer systems that handle confidential information:\n\nWhat activity was performed?\n\nWho (user) or what (service etc.) performed the activity, including where or on what system the activity was performed (s(Company name)ject)?\n\nWhat activity was performed on (object)?\n\nWhen was the activity performed?\n\nWhat tool(s) was used to perform the activity?\n\nWhat was the status (such as success vs. failure), outcome, or result of the activity?\n\nInformation systems should be configured with logging solutions that include actions taken by any individual with root or administrative privileges.\n\nOther actions that require monitoring will be identified based on the specific risks identified in business systems and related infrastructure.\n\n\n\nLog Events\n\nIntroduction\n\nA log event specifies which information system components engage in logging activities. Logging activities can affect the performance of information systems. As a result, a risk assessment will be used to determine which events should be logged consistently and which should be logged in response to specific situations. Log events shall be enabled based on the technical feasibility of the information systems. \n\n\n\nTypes of Events\n\nThe following list of events, while not exhaustive, will be considered applicable:\n\nAdministrator logins, changes to the administrator group, and account lockouts.\n\nAll administrator actions performed on information systems;\n\nSuccessful and unsuccessful logons and logoffs;\n\nGrant, modify, or revoke access rights, including adding a new user or group, changing user privilege levels, changing confidential files permissions, changing database object permissions, changing firewall rules, and user password changes;\n\nCreate, read, or update confidential information, including confidential authentication information such as passwords;\n\nSystem, network, or application configuration changes, including installation of software patches and updates, or other installed software changes;\n\nCritical application start-up, shutdown, or restart;\n\nAbort, failure, or abnormal end of an application process, particularly due to resource exhaustion or reaching a resource limit or threshold (such as for business applications, firewalls, network connections, network bandwidth, disk space, or other resources), network service failure, or hardware fault for critical applications;\n\nDetection of suspicious/malicious activity from an Intrusion Detection or Prevention System (IDS/IPS), anti-virus system, or anti-spyware system; and\n\nChanges in the time of critical assets or NTP server(s).\n\n\n\nRecords of Information\n\nBased on the technical feasibility, the following events described below will be monitored and reviewed.\n\n\n\nServer Operating System Logs\n\nThe following Operating System Events may be configured for logging, and monitoring:\n\nAny additions, modifications, or deletions of user accounts;\n\nAny failed or unauthorized attempt at user logon;\n\nAny access to the server, or application running on the server; Actions taken by any individual with administrative privileges; and\n\nAny user access to audit trails.\n\n\n\nFirewall Logs\n\nThe following Firewall Events may be configured for logging and monitoring: \n\nACL violations;\n\nInvalid user authentication attempts;\n\nLogon and actions taken by any individual using privileged accounts;\n\nIPS/IDS logs;\n\nConfiguration changes made to the firewall (e.g. policies or rules disabled, added, deleted, or \n\nmodified); and\n\nIntrusion attempts.\n\n\n\nNetwork Device Logs\n\nThe following network device events may be configured for logging and monitoring: \n\nLogon and actions taken by any individual using privileged accounts; and \n\nConfiguration changes made to the switch (e.g. configuration disabled, added, deleted, or modified).\n\n\n\nDatabase Logs\n\nThe following Database System Events may be configured at a minimum for logging and monitoring:\n\nUser failed login attempts to the Oracle database;\n\nAny user account has been added or removed from the database;\n\nAny database role granted to the user;\n\nAny database role that has been added or removed from a database; and\n\nAny alteration to database configuration using DBA privileges.\n\n\n\nApplication Logs\n\nThe following application events should be configured for logging and monitoring: \n\nAuthorized access, including details such as:\n\nThe user ID;\n\nThe date and the time of key events;\n\nThe types of events;\n\nThe files accessed; \n\nThe program/utilities used; and\n\nTerminal identification and location.\n\nAll privileged operations, such as: \n\nUse of privileged accounts (e.g. supervisor, administrator, etc.);\n\nSystem start-up and stop;\n\nI/O device attachment/detachment;\n\nSuccessful and unsuccessful resource access attempts; and\n\nSystem configuration changes.\n\nUnauthorized access attempts, such as:\n\nFailed or rejected user actions; \n\nFailed or rejected actions involving data and other resources;\n\nSystem and application utility use;\n\nSystem alerts or failures, such as:\n\nConsole alerts or messages;\n\nSystem log exceptions; and\n\nAlarms raised by access control systems.\n\n\n\nLog Management \n\nLogs will be managed in a central log management system that is capable of automatically recording logs received from the data sources and will support the processing and storage of audit logs in such a way that ensures the integrity of the logs and supports analysis and reporting. \n\nThe central log management system will support the formatting and storage of audit logs in such a way that ensures the integrity of the logs as well as supports analysis and reporting.\n\n\n\nLog monitoring\n\nAll information systems in scope, including network devices, should be monitored for errors, failures, and abnormal traffic patterns. \n\nThe IT Security and Governance team should check the logs weekly and address any issues identified.\n\nAny suspicious activity or alleged violation will be reported to the CIO. \n\nIf raised as an incident, it must be reported to the CIO and should adhere to the incident management process.\n\n\n\nLog review\n\nThe IT Security and Governance team will review logs generated by applications, servers, databases, and network devices weekly to identify any inappropriate or unusual activity, or as needed.\n\nReviewed logs need to be retained for at least one year with three months of immediate access.\n\nSensitive systems Log review\n\nSystems that are considered critical and the review of access and operations of administrative accounts must be performed separately on a weekly basis.\n\nLogs of the applications, operating systems, and databases of these mentioned systems should be performed as follows:\n\nOS and DB logs:\n\nIT Security and Governance team: Generate log reports on at least six selected dates per month on all critical systems hosted in the USer’s data centers, excluding credit cards. The IT infrastructure/operations team will verify this report.\n\nInternal Audit team: Will verify the process quarterly using selected sample reviews for IT team verifications. The IT team will s(Company name)mit reports based on Internal Audit requests.\n\nInformation Security Officer: A bi-annual sample verification will be performed independently. (Adequate sampling will be completed). The IT team will s(Company name)mit reports based on the IS Officer’s (ISO) requests.\n\nApplication Logs:\n\nThe PCO team: will generate logs for identified sensitive systems, which will be reviewed by the PCO team's head. \n\nThe Internal Audit team: will verify the process quarterly using selected sample reviews for PCO verifications. PCO will s(Company name)mit reports in response to internal audit requests.\n\nInformation Security Officer: A bi-annual sample verification will be performed independently. (Adequate sampling will be completed). PCO will s(Company name)mit reports to ISO upon request.\n\nFinancially sensitive systems Log review\n\nFor any confirmed suspicious event, the following must be recorded:\n\nUser Identification; \n\nEvent Type;\n\nDate & Time; \n\nSuccess or Failure indication;\n\nEvent Origination (e.g. IP address); and\n\nReference to the data, system component, or resource affected. \n\nFollowing this initial investigation, an incident should be reported following the incident management procedure.\n\nPlease refer: Information Security Incident Management Procedure\n\n\n\nLog Processing and Retention\n\nSecurity logs will be kept available for three months online and up to one year.\n\nLogs will be retained for a specified time to support post-mortem investigations of incidents and to meet any USer's information retention requirements.\n\nThe USer will allocate adequate log storage capacity and configure logging to prevent such capacity from being exceeded to meet backup and retention requirements.\n\nLogs from all systems must be collected and archived according to the applicable statutory, regulatory, legal, and contractual requirements of the USer. \n\nWhere storing the full log for the required period is not feasible in a log collection device, logs may be archived and backed up in secure locations to facilitate any future investigative needs.\n\n",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T06:57:16.899Z",
+    "templateSource": "uploaded"
+  },
+  {
+    "id": "doc_1760165551660_kml0xla0j",
+    "orgId": "default",
+    "policyId": "pol_001",
+    "policyName": "Information Security Policy",
+    "variables": {
+      "orgName": "Acme Corporation",
+      "address": "123 Main St",
+      "dpo": "John Doe",
+      "dpoEmail": "john@acme.com",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Information Security Policy\n\n**Organization:** Acme Corporation\n**Effective Date:** 2025-10-11\n**Document Owner:** John Doe\n**Version:** 1.0\n\n## 1. Purpose\nThis Information Security Policy establishes the framework for protecting Acme Corporation's information assets. It defines management direction and support for information security in accordance with ISO/IEC 27001:2022 requirements.\n\n## 2. Scope\nThis policy applies to:\n- All employees, contractors, consultants, and third parties\n- All information systems, networks, and IT infrastructure\n- Physical and digital information assets\n- All locations where Acme Corporation operates\n\n## 3. Policy Statement\nAcme Corporation is committed to:\n- Protecting the confidentiality, integrity, and availability of information\n- Complying with legal, regulatory, and contractual requirements\n- Continually improving the Information Security Management System (ISMS)\n- Preventing unauthorized access, disclosure, modification, or destruction of information\n- Maintaining business continuity and minimizing the impact of security incidents\n\n## 4. Information Security Objectives\n- Maintain 99.9% system availability\n- Achieve zero critical security incidents\n- Ensure 100% compliance with applicable regulations\n- Complete annual security awareness training for all staff\n- Conduct regular security assessments and audits\n\n## 5. Roles and Responsibilities\n**Management:** Provide resources and support for information security\n**Data Protection Officer:** Oversee ISMS implementation and compliance\n**IT Team:** Implement and maintain security controls\n**All Staff:** Comply with security policies and report incidents\n\n## 6. Risk Management\nAcme Corporation conducts regular risk assessments to identify, analyze, and treat information security risks. Risk treatment options include risk acceptance, mitigation, transfer, or avoidance.\n\n## 7. Compliance and Review\nThis policy will be reviewed annually and updated as necessary to reflect changes in:\n- Business requirements\n- Legal and regulatory obligations\n- Security threats and vulnerabilities\n- Organizational structure or operations\n\n## 8. Enforcement\nViolations of this policy may result in disciplinary action, up to and including termination of employment or contract.\n\n**Approved by:** Executive Management\n**Next Review Date:** 2026-10-11",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T06:52:31.660Z"
+  },
+  {
+    "id": "doc_1760165493754_4b1q230iu",
+    "orgId": "default",
+    "policyId": "pol_022",
+    "policyName": "Password Management",
+    "variables": {
+      "orgName": "Acme Corporation",
+      "address": "123 Main St, City",
+      "dpo": "John Doe",
+      "dpoEmail": "john@acme.com",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Password Management Policy\n\n**Organization:** Acme Corporation\n**Effective Date:** 2025-10-11\n**Document Owner:** John Doe\n\n## 1. Purpose\nEstablish standards for creating, protecting, and managing passwords to prevent unauthorized access.\n\n## 2. Scope\nAll users and systems requiring password authentication.\n\n## 3. Password Requirements\n\n### 3.1 Password Complexity\nPasswords must be:\n- Minimum 12 characters in length\n- Include uppercase and lowercase letters\n- Include at least one number\n- Include at least one special character (!@#$%^&*)\n- Not contain username or organization name\n- Not be a dictionary word or common pattern\n\n### 3.2 Password Expiration\n- User passwords: Change every 90 days\n- Administrator passwords: Change every 60 days\n- Service account passwords: Change annually or after access\n- System passwords: Change after any suspected compromise\n\n## 4. Password Protection\nUsers must:\n- Never share passwords with anyone\n- Never write passwords down in unsecured locations\n- Never send passwords via email or messaging\n- Never use the same password across multiple systems\n- Never store passwords in browsers without encryption\n- Use password managers for complex passwords\n\n## 5. Multi-Factor Authentication (MFA)\nMFA is required for:\n- All remote access (VPN, cloud services)\n- Administrative accounts\n- Access to sensitive systems\n- Email and collaboration platforms\n\n## 6. Account Lockout\n- Accounts lock after 5 failed login attempts\n- Lockout duration: 30 minutes\n- Administrators can unlock accounts after verification\n\n## 7. Password Reset Process\n- Users must verify identity before password reset\n- Temporary passwords must be changed on first login\n- Password history: Cannot reuse last 12 passwords\n\n## 8. Service Account Passwords\n- Stored in secured password vault\n- Access restricted to authorized personnel\n- Rotated regularly\n- Documented with purpose and owner\n\n## 9. Enforcement\nSystems must enforce password complexity and expiration requirements through technical controls.",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T06:51:33.754Z"
+  },
+  {
+    "id": "doc_1760165493754_egb17yyji",
+    "orgId": "default",
+    "policyId": "pol_001",
+    "policyName": "Information Security Policy",
+    "variables": {
+      "orgName": "Acme Corporation",
+      "address": "123 Main St, City",
+      "dpo": "John Doe",
+      "dpoEmail": "john@acme.com",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Information Security Policy\n\n**Organization:** Acme Corporation\n**Effective Date:** 2025-10-11\n**Document Owner:** John Doe\n**Version:** 1.0\n\n## 1. Purpose\nThis Information Security Policy establishes the framework for protecting Acme Corporation's information assets. It defines management direction and support for information security in accordance with ISO/IEC 27001:2022 requirements.\n\n## 2. Scope\nThis policy applies to:\n- All employees, contractors, consultants, and third parties\n- All information systems, networks, and IT infrastructure\n- Physical and digital information assets\n- All locations where Acme Corporation operates\n\n## 3. Policy Statement\nAcme Corporation is committed to:\n- Protecting the confidentiality, integrity, and availability of information\n- Complying with legal, regulatory, and contractual requirements\n- Continually improving the Information Security Management System (ISMS)\n- Preventing unauthorized access, disclosure, modification, or destruction of information\n- Maintaining business continuity and minimizing the impact of security incidents\n\n## 4. Information Security Objectives\n- Maintain 99.9% system availability\n- Achieve zero critical security incidents\n- Ensure 100% compliance with applicable regulations\n- Complete annual security awareness training for all staff\n- Conduct regular security assessments and audits\n\n## 5. Roles and Responsibilities\n**Management:** Provide resources and support for information security\n**Data Protection Officer:** Oversee ISMS implementation and compliance\n**IT Team:** Implement and maintain security controls\n**All Staff:** Comply with security policies and report incidents\n\n## 6. Risk Management\nAcme Corporation conducts regular risk assessments to identify, analyze, and treat information security risks. Risk treatment options include risk acceptance, mitigation, transfer, or avoidance.\n\n## 7. Compliance and Review\nThis policy will be reviewed annually and updated as necessary to reflect changes in:\n- Business requirements\n- Legal and regulatory obligations\n- Security threats and vulnerabilities\n- Organizational structure or operations\n\n## 8. Enforcement\nViolations of this policy may result in disciplinary action, up to and including termination of employment or contract.\n\n**Approved by:** Executive Management\n**Next Review Date:** 2026-10-11",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T06:51:33.754Z"
+  },
+  {
+    "id": "doc_1760165329951_djadz4qwi",
+    "orgId": "default",
+    "policyId": "pol_001",
+    "policyName": "Information Security Policy",
+    "variables": {
+      "orgName": "Test Organization",
+      "dpo": "John Doe",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Information Security Policy\n\n**Organization:** Test Organization\n**Effective Date:** 2025-10-11\n**Document Owner:** John Doe\n\n## 1. Purpose\nThis policy establishes the framework for information security management at Test Organization.\n\n## 2. Scope\nThis policy applies to all employees, contractors, and third parties.\n\n## 3. Policy Statement\nTest Organization is committed to protecting information assets from all threats.",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T06:48:49.951Z"
+  },
+  {
+    "id": "doc_1760164871460_svrcktw9n",
+    "orgId": "default",
+    "policyId": "pol_038",
+    "policyName": "Log Management",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Log Management\n\nTemplate not found for Log Management",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T06:41:11.460Z"
+  },
+  {
+    "id": "doc_1760164871460_yu4q20uvn",
+    "orgId": "default",
+    "policyId": "pol_037",
+    "policyName": "Capacity and Threshold Values",
+    "variables": {
+      "orgName": "Your Organization",
+      "address": "",
+      "dpo": "Data Protection Officer",
+      "dpoEmail": "",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Capacity and Threshold Values\n\nTemplate not found for Capacity and Threshold Values",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T06:41:11.460Z"
+  },
+  {
+    "id": "doc_1760164834074_kajgbzd11",
+    "orgId": "default",
+    "policyId": "pol_001",
+    "policyName": "Test Policy",
+    "variables": {
+      "orgName": "Test Org",
+      "dpo": "Test DPO",
+      "effectiveDate": "2025-10-11"
+    },
+    "content": "# Information Security Policy\n\n**Organization:** Test Org\n**Effective Date:** 2025-10-11\n**Document Owner:** Test DPO\n\n## 1. Purpose\nThis policy establishes the framework for information security management at Test Org.\n\n## 2. Scope\nThis policy applies to all employees, contractors, and third parties.\n\n## 3. Policy Statement\nTest Org is committed to protecting information assets from all threats.",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-11T06:40:34.074Z"
+  },
+  {
+    "id": "doc_1760127406791_kdua26uge",
+    "orgId": "default",
+    "policyId": "pol_001",
+    "policyName": "Information Security Policy",
+    "variables": {
+      "dpoEmail": "john@test.com",
+      "orgName": "Test Corp",
+      "effectiveDate": "2025-10-11",
+      "dpo": "John Doe"
+    },
+    "content": "# Information Security Policy\n\n**Organization:** Test Corp\n**Effective Date:** 2025-10-11\n**Document Owner:** John Doe\n\n## 1. Purpose\nThis policy establishes the framework for information security management at Test Corp.\n\n## 2. Scope\nThis policy applies to all employees, contractors, and third parties.\n\n## 3. Policy Statement\nTest Corp is committed to protecting information assets from all threats.",
+    "format": "pdf",
+    "version": "v1.0",
+    "status": "generated",
+    "createdBy": "system",
+    "createdAt": "2025-10-10T20:16:46.791Z"
+  },
+  {
+    "id": "5",
+    "document_version_id": "dv_1759512017853",
+    "template": "information_security_policy",
+    "name": "Information Security Policy",
+    "variables": {
+      "OrgName": "ACME"
+    },
+    "content": "PDF GENERATED FROM TEMPLATE: Information Security Policy\n\n# INFORMATION SECURITY POLICY\n\nThis is a sample Information Security Policy template. Replace with real content.",
+    "mime": "application/pdf",
+    "size": 170,
+    "createdAt": "2025-10-03T17:20:28.253Z"
+  },
+  {
+    "id": "4",
+    "document_version_id": "dv_1759511242275",
+    "template": "information_security_policy",
+    "name": "Information Security Policy",
+    "variables": {
+      "OrgName": "ACME"
+    },
+    "content": "# INFORMATION SECURITY POLICY\n\nThis is a sample Information Security Policy template. Replace with real content.",
+    "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "size": 112,
+    "createdAt": "2025-10-03T17:07:32.837Z"
+  },
+  {
+    "id": "3",
+    "document_version_id": "dv_1759473977919",
+    "template": "incident_response_policy",
+    "name": "incident response policy",
+    "variables": {
+      "OrgName": "abc",
+      "DPO": "asdf",
+      "DPOEmail": "abc@gmail.com",
+      "BackupFrequency": "daily",
+      "RTOHours": "8",
+      "RPOHours": "4",
+      "BackupRetention": "30",
+      "IncidentResponseTime": "4",
+      "SecurityOfficer": "smt",
+      "ReviewFrequency": "quarterly",
+      "DataClassification": "confidential",
+      "EncryptionStandard": "AES-256"
+    },
+    "content": "# incident_response_policy\n\n**OrgName:** abc\n**DPO:** asdf\n**DPOEmail:** abc@gmail.com\n**BackupFrequency:** daily\n**RTOHours:** 8\n**RPOHours:** 4\n**BackupRetention:** 30\n**IncidentResponseTime:** 4\n**SecurityOfficer:** smt\n**ReviewFrequency:** quarterly\n**DataClassification:** confidential\n**EncryptionStandard:** AES-256",
+    "mime": "text/markdown",
+    "createdAt": "2025-10-03T06:46:17.919Z",
+    "size": 322
+  },
+  {
+    "id": "2",
+    "document_version_id": "dv_1759473977913",
+    "template": "backup_recovery_policy",
+    "name": "backup recovery policy",
+    "variables": {
+      "OrgName": "abc",
+      "DPO": "asdf",
+      "DPOEmail": "abc@gmail.com",
+      "BackupFrequency": "daily",
+      "RTOHours": "8",
+      "RPOHours": "4",
+      "BackupRetention": "30",
+      "IncidentResponseTime": "4",
+      "SecurityOfficer": "smt",
+      "ReviewFrequency": "quarterly",
+      "DataClassification": "confidential",
+      "EncryptionStandard": "AES-256"
+    },
+    "content": "# backup_recovery_policy\n\n**OrgName:** abc\n**DPO:** asdf\n**DPOEmail:** abc@gmail.com\n**BackupFrequency:** daily\n**RTOHours:** 8\n**RPOHours:** 4\n**BackupRetention:** 30\n**IncidentResponseTime:** 4\n**SecurityOfficer:** smt\n**ReviewFrequency:** quarterly\n**DataClassification:** confidential\n**EncryptionStandard:** AES-256",
+    "mime": "text/markdown",
+    "createdAt": "2025-10-03T06:46:17.913Z",
+    "size": 320
+  },
+  {
+    "id": "1",
+    "document_version_id": "dv_1759473977901",
+    "template": "information_security_policy",
+    "name": "information security policy",
+    "variables": {
+      "OrgName": "abc",
+      "DPO": "asdf",
+      "DPOEmail": "abc@gmail.com",
+      "BackupFrequency": "daily",
+      "RTOHours": "8",
+      "RPOHours": "4",
+      "BackupRetention": "30",
+      "IncidentResponseTime": "4",
+      "SecurityOfficer": "smt",
+      "ReviewFrequency": "quarterly",
+      "DataClassification": "confidential",
+      "EncryptionStandard": "AES-256"
+    },
+    "content": "# information_security_policy\n\n**OrgName:** abc\n**DPO:** asdf\n**DPOEmail:** abc@gmail.com\n**BackupFrequency:** daily\n**RTOHours:** 8\n**RPOHours:** 4\n**BackupRetention:** 30\n**IncidentResponseTime:** 4\n**SecurityOfficer:** smt\n**ReviewFrequency:** quarterly\n**DataClassification:** confidential\n**EncryptionStandard:** AES-256",
+    "mime": "text/markdown",
+    "createdAt": "2025-10-03T06:46:17.901Z",
+    "size": 325
+  }
+]

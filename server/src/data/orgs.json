@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1",
+    "organizationName": "helabitz",
+    "industry": "Software",
+    "size": "11-50",
+    "countries": [],
+    "cloudStack": [
+      "Other"
+    ],
+    "onPrem": false,
+    "regulations": [
+      "ISO 27001:2022"
+    ],
+    "name": "helabitz",
+    "createdAt": "2025-10-03T06:11:22.120Z",
+    "plan": "Free",
+    "userCount": 20
+  },
+  {
+    "id": "1",
+    "organizationName": "helabitz",
+    "industry": "Software",
+    "size": "11-50",
+    "countries": [],
+    "cloudStack": [
+      "Other"
+    ],
+    "onPrem": false,
+    "regulations": [
+      "ISO 27001:2022"
+    ],
+    "name": "helabitz",
+    "createdAt": "2025-10-03T06:15:08.721Z"
+  },
+  {
+    "id": "1",
+    "organizationName": "abc",
+    "industry": "Finance",
+    "size": "51-200",
+    "countries": [],
+    "cloudStack": [
+      "Other",
+      "Azure"
+    ],
+    "onPrem": false,
+    "regulations": [
+      "ISO 27001:2022",
+      "GDPR"
+    ],
+    "name": "helabitz",
+    "createdAt": "2025-10-03T08:48:28.654Z"
+  }
+]

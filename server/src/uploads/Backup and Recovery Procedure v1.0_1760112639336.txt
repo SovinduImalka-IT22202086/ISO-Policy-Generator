@@ -1,0 +1,480 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-006-Backup and Recovery Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-006-Backup and Recovery Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	3
+
+3	Identification of Data to be Protected	3
+
+4	Backup Process	4
+
+5	Infrastructure Device Configuration Backup	5
+
+6	Backup Media and Storage	5
+
+7	Backup Vault Key Management	6
+
+8	Backup Restoration and Testing	6
+
+9	Monitoring of Backup	6
+
+10	Procedures for Disposal of Backup Media	6
+
+
+
+
+
+
+
+Purpose
+
+This procedure defines the backup and recovery process for computer/network devices within (Company name) (hereafter referred to as “User”) IT department.  The User needs to ensure that all critical information that is stored electronically is backed up periodically to ensure its safety and availability in the event of a severe hardware interruption, software interruption, virus attack, or other disaster.  These activities are performed by the IT Infrastructure and IT Operations Team.
+
+Likewise, all critical operating software and application software necessary to access, recreate, or generate the information should also be backed up.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CIO. 
+
+The ISC shall approve this procedure.
+
+The CIO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Officer (CIO).
+
+Interested parties can obtain the latest version of this document from the CIO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO.
+
+
+
+
+
+Scope
+
+This procedure applies to staff designated to ensure that all relevant data are backed up, stored in secure locations, and can be recovered in the event of an equipment failure, intentional destruction of data, or disaster. 
+
+Data to be backed up include but not limited to the following information:
+
+Core Usering and surrounding system data.
+
+Data stored on the file server
+
+Systems to be backed up shall be included in the backup schedule.
+
+This procedure applies to the data restoration based on the defined backup schedules and retention periods.
+
+This procedure applies to both the IT Infrastructure and Operations Teams (collectively referred to as the "Team" except for tasks specific to a single team).
+
+
+
+
+
+Identification of Data to be Protected
+
+The respective owner, custodian, or user of the information will identify and decide on what is critical and not. 
+
+Business applications, operating systems, their configuration information, and log files from various systems that need to be backed up shall be communicated to the Head of Data Center. 
+
+Backups should be scheduled according to Recovery Point Objectives (RPO), and they should be stored in two different locations.
+
+Systems will be categorized under the following backup frequencies upon the identification of the RPO of the data to be backed up.
+
+Backup Frequency
+
+RPO
+
+Description
+
+Daily
+
+24 Hours
+
+Information that requires backup every 24 hours.
+
+Weekly
+
+1 Week
+
+Information that requires backup every week as per the severity or volume of information.
+
+Monthly
+
+30 Days
+
+Information that requires backup every month
+
+
+
+Data owners, custodians, or users are responsible for defining and documenting a comprehensive backup plan for their data. This plan should include:
+
+Frequency of backups;
+
+Backup medium (e.g., tape);
+
+Backup type (full, incremental, differential);
+
+Backup location and storage methods;
+
+Backup retention period;
+
+Backup testing and restoration schedule.
+
+The frequency of backup will depend on the significance of the information and its frequency of change.
+
+A backup plan must be drawn up for each identified system/infrastructure by the respective process owner.
+
+Under supervision from the Chief Manager – IT Operations, the relevant member (i.e. EOD Operator) will execute the manually executed backup plans for identified information and systems.
+
+For systems that run under an automatic backup schedule shall be overseen by the respective process owner.
+
+
+
+Backup Process
+
+If this backup schedule in some way interferes with a critical work process, then the affected user(s) will be notified by the Backup Administrator so that exceptions or alternative arrangements can be made. 
+
+Backup media will be classified according to the information asset classification scheme outlined in the information asset management procedure.
+
+Backup system logs should be reviewed by the Chief Manager – IT Operations Team/ Head of Data Center or by a member appointed by them, every week to ensure all backup processes are completed as per the backup schedule.
+
+The IT Infrastructure Team regularly monitors backup success and failures using monitoring systems. 
+
+If a backup process fails, the respective Team will immediately investigate the cause of the backup failure and take immediate measures to mitigate the risk of backup failure. This may include:
+
+If a backup media is failing, duplicate the network backup copy of the same data to a new tape.
+
+If a network backup is failing, by duplicating the backup media. 
+
+If restoration device failures (e.g., tape drive or network file server) occur, the respective Team must take immediate action to minimize risk. This includes prioritizing the repair or replacement of the device and escalating unresolved issues to the relevant third-party service provider for rectification. A ticket will be created to track the issue until resolution.
+
+If the respective Team can resolve the issue immediately, will restart or continue the backup manually from where it failed, and complete the backup. 
+
+In case of consecutive backup failures, the respective team will document the issue and reschedule the backup. 
+
+If a critical backup fails and needs to be restarted or continued, it may be scheduled to run during the following business day while the system is operational. This will minimize disruption to ongoing user activities.
+
+
+
+Please refer: Information Asset Management Procedure
+
+
+
+Infrastructure Device Configuration Backup
+
+Backups should be updated following major or business-critical changes to the live configuration.
+
+Critical network devices, such as firewalls and switches, must have their configurations backed up before any updates are applied.
+
+
+
+Backup Media and Storage
+
+Sensitive Data should not be backed up to portable storage devices such as CDs, DVDs, USB Flash Drives, Portable External Storage devices, etc. unless there is a valid business requirement with the approval of the CIO.
+
+Sensitive Data backups should not be stored in any other location except in authorized backup media.
+
+On-site backup data will be stored on a dedicated server equipped with appropriate physical and environmental security measures to safeguard the backup media. 
+
+Backup media should be physically secured and stored in a temperature and humidity-controlled environment.
+
+Critical backup data will be encrypted using strong encryption algorithms and secured with unique, complex encryption keys.
+
+Information Custodians, considering the criticality of the data, will develop off-site backup rotation and retention schedules for each application and system they support.
+
+The respective Team must ensure that backups of all critical applications are sent off-site to a remote location at a sufficient distance from the source.
+
+Both on-site and off-site backups will be securely stored. Access to backup storage will be restricted to authorized personnel, including system owners, custodians, and users. Backup media will be transported to the off-site location with an adequate level of security.
+
+The User should ensure that all media sent outside is logged and authorized by management and sent via a secure courier or other delivery method that can be tracked.
+
+All off-site backup movements shall be logged in a separate register. The Chief Manager – IT Operations will conduct quarterly reviews and approvals of this register.
+
+Off-site backup storage should meet equivalent physical and environmental security standards as the primary facility. This includes appropriate security controls like physical access restrictions and environmental safeguards.
+
+The backup media with monthly and annual backups are stored will be labeled as [Day or week or Month/Year/ Tape Number]
+
+Tapes that carry daily backups must be labeled with a unique identification number. The tape and corresponding date information must be maintained in the backup register.
+
+Backups of all information systems exposed to customer data must be kept for at least seven years.
+
+Backup procedures for PCI DSS in-scope systems are mentioned in the Payment Card Security Policy.
+
+Please refer: Payment Card Security Policy
+
+
+
+Backup Vault Key Management
+
+All keys related to the backup vault will be under the custodianship of the IT Operations Team.
+
+All key movements shall be recorded in a key-movement tracker/book.
+
+
+
+Backup Restoration and Testing
+
+Information Custodians must ensure that successful restorations of backups are performed.
+
+The restoration activity must test the capability of restoring backups against the information owner's defined time constraints.
+
+Restoration testing must be performed with live production backup data in the test environment. Records of the same should also be maintained.
+
+Restoration testing will be conducted according to the backup schedule for each system.
+
+The following steps would summarize the process:
+
+All backup media (e.g., tapes, network backups) must be tested regularly to ensure they are usable in disaster recovery.
+
+Frequency of restoration testing must correspond with the useful life of the backup media.
+
+Periodic restoration for backup integrity validation will require prior approval from both the Unit Head and the Head of Data Center.
+
+Restoring a previous backup during an incident requires approval with justification. The requester must provide a valid reason via email or a change request (CR).
+
+
+
+Monitoring of Backup
+
+The IT Infrastructure Team will, daily monitor the automated backup execution process to identify backup successes and failures immediately.
+
+Chief Manager – IT Operations will review the Backup Schedule and Register to verify whether any errors or failures have been rectified and preventive measures have been taken appropriately. Logs should be kept according to the rules and regulations imposed by the government and other applicable regulatory bodies.
+
+The respective Team member will report backup errors to the Chief Manager – IT Operations or Head of Data Center. This report should include a summary of the error, its cause, and any actions taken.
+
+
+
+
+
+Procedures for Disposal of Backup Media
+
+The disposal of the backup media will follow the media handling and disposal procedure.
+
+
+
+Please refer: Media Handling and Disposal Procedure
+

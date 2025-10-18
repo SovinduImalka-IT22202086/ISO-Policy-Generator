@@ -1,0 +1,628 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-013-Change and Release Management Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-013-Change and Release Management Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	2
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	3
+
+3	Procedure	3
+
+3.1	Documented Change	3
+
+3.2	Types of Changes	4
+
+3.3	Approval	5
+
+3.4	Communicating changes	5
+
+3.5	Implementation	5
+
+3.6	Fall back	6
+
+3.7	Exceptions	6
+
+3.8	Change Monitoring	6
+
+3.9	System Changes Testing	6
+
+3.10	Updating relevant documentation	6
+
+3.11	Emergency changes handling procedure	7
+
+4	Annexure	8
+
+4.1	Annexure-A - Change Request Form	8
+
+4.2	Annexure-B - System Requirement Specification	8
+
+4.3	Annexure-C - Flow Charts	8
+
+4.4	Annexure-D – Determination of criteria for change impact and urgency	8
+
+
+
+
+
+
+
+Purpose
+
+This procedure details how to manage all requests for change within the (Company name) (“User”) network environments, and aims to:
+
+Identify the requirements for change;
+
+Put in place a process for s(Company name)mitting Change Requests;
+
+Determine the feasibility of changes requested;
+
+Formally approve each change before execution;
+
+Schedule proposed changes; and
+
+Review the impact of each change.
+
+
+
+The purpose of the Change and Release Management Procedure document is to ensure that standardized methods and procedures are used for efficient and prompt handling of all changes regarding the IT network infrastructure, to minimize the impact of change-related incidents, and to improve the User's day-to-day operations.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO. 
+
+Scope
+
+This implementation of the procedure is to handle the approval of requests for IT infrastructure and Data Centre (Applications, Databases) related changes and server Patch installation within the User.
+
+
+
+Procedure
+
+Documented Change
+
+All change requests shall be logged in a systematic manner. The approval of all change requests and the results thereof shall be documented. 
+
+A documented audit trail, maintained at a department, containing relevant information shall always be maintained. This should include change request documentation, change authorization, and the outcome of the change. No single person should be able to effect changes to production information systems without the approval of other authorized personnel.
+
+A change request should include the below-mentioned information at a minimum;
+
+Detailed business justification for the requested change;
+
+Relevant approvals;
+
+Impact and priority analysis;
+
+Cost considerations (if any);
+
+Roll-back procedure (as required); and
+
+Outcome of testing.
+
+
+
+Change Request Form
+
+Change management is a systematic approach to dealing with the transition or transformation of the goals, processes, or technologies of the User.
+
+Within the User, such changes are documented in the Change Request Form (CRF), and it is maintained as per the following stages: 
+
+Requirement - Details the requirement of the change request.
+
+Analysis - Details the analysis conducted on the provided change request. 
+
+Execution - Details the process of how the requested change was conducted. 
+
+Testing – Details of the testing activities conducted. 
+
+Production Transfer - Details the process of how the change was transferred to the Production environment. 
+
+Closure Sign-Offs - Details the sign-offs obtained on the implemented change.
+
+Post-implementation Review - Details the post-implementation tasks conducted on the implemented change.
+
+
+
+Please refer: Annexure-A - Change Request Form 
+
+Please refer: Annexure-D – Determination of criteria for change impact, urgency, and priority to determine the impact and priority.
+
+
+
+ Types of Changes
+
+Type
+
+Description
+
+Workflow
+
+New System Requirements
+
+In-house developed systems
+
+System modifications and new implementations performed in-house while ensuring adherence to the established software development life cycle.
+
+Annexure C: System Enhancement/Modifications - Inhouse
+
+External vendor-developed systems
+
+System modifications and new implementations performed by an external party to any of the existing systems as per various business requirements.
+
+Annexure C: System Enhancement/Modifications - Outsourced
+
+Firewall changes
+
+Firewall modifications primarily involve adjustments to the firewall rules governing connectivity between IT equipment.
+
+<Please include reference>
+
+Runtime Error Rectification
+
+Runtime errors manifest during system operation, hindering the execution of intended functionalities. These errors can arise from various causes, including concurrent file access conflicts (multiple users attempting to modify the same file simultaneously), network congestion leading to performance degradation and system freezes, or other unforeseen circumstances.
+
+Refer Annexure C: Data Alteration
+
+Data Alteration
+
+In limited circumstances, rectifying specific errors may necessitate the direct manipulation of system tables or the s(Company name)mission of batch data entries.  Such actions must be initiated by a change request and s(Company name)sequently approved internal audit department.
+
+Refer Annexure C: Data Alteration
+
+
+
+Approval
+
+All changes shall be approved before implementation. Approval of changes shall be based on formal acceptance criteria i.e., the change request was done by an authorized user, the impact assessment was performed, and proposed changes were tested. 
+
+A Change Advisory Board (CAB) within the IT Department shall be established to provide necessary approvals to conduct the change management activities.  
+
+Any change that incurs a significant cost that exceeds the defined threshold should be referred to the CR committee. 
+
+
+
+Communicating changes
+
+All users that are significantly affected by a change, shall be notified of the in a timely manner. 
+
+
+
+Implementation
+
+Implementation will only be undertaken after appropriate testing and approval by the CAB. All Major changes shall be treated as new system implementation and shall be established as a project. Major changes will be classified according to the effort required to develop and implement said changes. 
+
+
+
+Fall back
+
+Procedures for aborting and recovering from unsuccessful changes shall be documented. Should the outcome of a change be different from the expected result (as identified in the testing of the change), procedures and responsibilities shall be noted for the recovery and continuity of the affected areas. If the rollback procedure in the CRF fails, there should be backup fallback procedures in place to ensure systems can revert to what they were, before implementation of changes.
+
+
+
+Exceptions
+
+All exceptions to the testing of changes shall be approved by the CAB with a proper justification from the change requester.
+
+
+
+Change Monitoring
+
+All changes will be monitored once those have been rolled out to the production environment as agreed by the relevant stakeholders of the respective change. Deviations from design specifications and test results will be documented and escalated to the solution owner for ratification.
+
+
+
+System Changes Testing
+
+Changes shall be tested in an isolated, controlled, and representative environment (where such an environment is feasible) before implementation to minimize the effect on the relevant business process, assess its impact on operations and security, and verify that only intended and approved changes were made. 
+
+Test results should be documented and maintained for each change.
+
+Any software change and/or update shall be controlled with version control. Older versions shall be retained by corporate retention and storage management policies. 
+
+
+
+Updating relevant documentation 
+
+Arrangements should be made to ensure that once changes have been applied documents associated with information systems and networks are updated.
+
+Operational Procedures
+
+The key changes to the User’s information systems or infrastructure should be reflected upon the relevant system documentation and operating procedures accordingly and immediately after the changes are tested on the information systems. The Minor changes should be reflected in the procedures within the next review. 
+
+
+
+Changes Affecting SLAs
+
+The impact of change on existing SLAs shall be considered. Where applicable, changes to the SLA shall be controlled through a formal change process which includes contractual amendments. 
+
+Please refer: Service Level Management Procedure
+
+
+
+Emergency changes handling procedure
+
+Only those persons authorized by information owners or the User's IT Department are allowed to make emergency changes to the Union User networks/systems. These changes must be clearly and completely documented and approved within 48 hours of resolution of the problem at which time a permanent course of action must be determined.
+
+IT Department must ensure that all emergency requests are documented using the standard CRF. 
+
+An audit trail of the emergency activity must also be generated which logs all activity performed on the system including but not limited to the following:
+
+The identification code making the change;
+
+Time and date;
+
+The program and data files affected.
+
+
+
+The completed and documented emergency changes shall be presented at the Emergency Change Advisory Board (E-CAB) meeting. 
+
+The person making the emergency change must also provide a written description of the operations performed during the emergency to the CIO / DCIO for approval as per the change management process.
+
+A controlled temporary version or a patch must be created and executed until the production source can be changed following the change management standards and the executable updated.
+
+IT Department and information owners must jointly decide whether to back-out emergency fixes or allow them to remain in effect until a permanent fix is available.
+
+Such changes may be communicated to the Internal Audit department quarterly at the end of each quarter.
+
+
+
+Annexure 
+
+Annexure-A - Change Request Form
+
+
+
+Annexure-B - System Requirement Specification
+
+
+
+
+
+Annexure-C - Flow Charts
+
+
+
+
+
+
+
+Annexure-D – Determination of criteria for change impact and urgency
+
+Change impact 
+
+A criterion to determine the impact associated with the change.
+
+Impact
+
+Areas of consideration
+
+Regulatory requirement
+
+Number of impacted information systems
+
+The nature of information systems impacted
+
+Number of involved departments (excluding IT) to implement the change
+
+Estimated cost to implement (in LKR)
+
+Major
+
+Yes
+
+More than 03
+
+Core Usering System and related components
+
+Business critical information systems
+
+More than 03
+
+1,000,000 or more
+
+Significant
+
+No
+
+03
+
+Business critical information systems and devices excluding Core Usering System
+
+03
+
+200,000 - 999,999
+
+Minor
+
+No
+
+02
+
+Information systems or devices excluding Core Usering Systems or Business Critical Systems
+
+02
+
+50,000 - 199,999
+
+Low
+
+No
+
+01
+
+Information systems or devices excluding Core Usering Systems or Business Critical Systems
+
+01
+
+0 - 49,999
+
+
+
+Change urgency
+
+A criterion to determine the sequence to conduct the change.
+
+Urgency
+
+Description
+
+Time to resolve
+
+Critical
+
+The change is immediately necessary to prevent severe business impact. Change approval is needed by the CAB or Emergency Committee (CAB/E-CAB).
+
+Less than 2 hours
+
+High
+
+The change is needed as soon as possible because of potentially damaging service impact.
+
+2 - 8 hours
+
+Medium
+
+The change will solve irritating problems or repair missing functionality. This change can be scheduled.
+
+1 - 5 business days
+
+Low
+
+The change will lead to improvements, changes in workflow, or configuration. This change can be scheduled.
+
+More than five (05) business days
+
+
+

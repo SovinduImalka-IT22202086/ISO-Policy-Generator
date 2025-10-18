@@ -1,0 +1,580 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-012-Performance, Availability and Capacity Management Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-012-Performance, Availability and Capacity Management Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	2
+
+3	Definitions	3
+
+4	Procedure	3
+
+5	Performance and Capacity Management	3
+
+5.1	Responsibility	3
+
+5.2	Key Inputs	4
+
+5.3	Performance and System Usage Monitoring	4
+
+5.4	Capacity Management Worksheet and the Monitoring System	5
+
+5.5	Analysis	5
+
+5.6	Tuning	5
+
+5.7	Implementation	5
+
+5.8	Key Outputs	6
+
+6	Availability Management	6
+
+6.1	Responsibility	6
+
+6.2	Key inputs	6
+
+6.3	Availability Planning	6
+
+6.4	Designing for Availability	7
+
+6.5	IT Availability Capability Review	7
+
+6.6	Designing for Recovery	7
+
+6.7	Managing Planned Downtime	8
+
+6.8	Key Outputs	8
+
+7	Equipment Maintenance	8
+
+
+
+
+
+Purpose
+
+This procedure has been developed to comply with the (Company name), (hereafter referred to as “User”) Information Security Management System (ISMS).
+
+The purpose of this procedure is to ensure that the performance, capacity, and availability of IT applications and infrastructure are measured and monitored on an ongoing basis to identify and correct deficiencies and that the use of such IT applications and infrastructure is optimized to provide cost-effective improvements that deliver tangible benefits and match the changing demands of the business and users.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CIO. 
+
+The ISC shall approve this procedure.
+
+The CIO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Officer (CIO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO. 
+
+
+
+Scope
+
+The performance and capacity management procedures are consistent with the User's Information Security Policy. This document applies to the IT Department, which oversees capacity planning. This document includes procedures for operational and environments including:
+
+Core-Usering system; and
+
+All critical systems.
+
+
+
+The procedure described in this document applies to critical IT services that may have an impact on availability, such as customer service, policy, and procedure effectiveness, where Service Level Agreements (SLAs) have been established or no formal SLA exists. 
+
+
+
+Definitions
+
+Performance Management
+
+Performance Management refers to the monitoring and measurement of relevant performance metrics to assess the performance of IT resources.
+
+Availability Management
+
+Availability Management is performed to optimize the capability of the IT infrastructure, and services, and support the User to deliver a cost-effective and sustained level of service availability that meets business requirements.
+
+Capacity Management
+
+Capacity Management is the discipline that ensures IT infrastructure is provided in the right volume at the right size and ensures that information technology is used most efficiently.
+
+
+
+Procedure
+
+The Capacity Management process shall identify Capacity requirements based on business plans, business requirements, SLAs, and risk assessments, in the development and negotiation of SLAs.
+
+The Capacity Management process shall be s(Company name)jected to a Continuous Process Improvement.
+
+In new implementations, the capability to enhance system performance/storage/bandwidth must be considered relevant to the annual expected growth of resource utilization and the expected lifetime of the system.
+
+
+
+ Performance and Capacity Management
+
+
+
+
+
+Responsibility
+
+The monitoring of system performance and capacity utilization will be the responsibility of the IT infrastructure Team.
+
+The IT Infrastructure Team will produce current performance reports on demand for system and service availability and capacity. Any exceptions should be notified to the CIO.
+
+The asset owners together with the IT Infrastructure Team are responsible for performing capacity forecasting and planning. 
+
+The review and approval of such forecasts and plans will be the responsibility of the CIO.
+
+
+
+Key Inputs
+
+Several sources of information are relevant to the capacity management process. These include but are not limited to:
+
+External suppliers of new technology; 
+
+The User and IT strategy and current budgets;
+
+The incident management procedure, with incidents related to poor performance;
+
+The IT Infrastructure Team schedules, including the work that needs to be completed and information on the dependencies between different services and the interdependencies within a service; and
+
+Any new initiatives. 
+
+
+
+Performance and System Usage Monitoring
+
+The asset owners, in coordination with the IT Infrastructure Team, will ensure thresholds and baselines for normal operating levels based on their analysis of previously recorded data.
+
+The IT Infrastructure Team will monitor the performance and system usage quarterly to ensure: 
+
+Performance of each resource and service to ensure the optimum use of the hardware and software resources; and
+
+All agreed service levels can be achieved.
+
+Data to be monitored may include but are not limited to;
+
+System availability;
+
+CPU utilization;
+
+Memory utilization; 
+
+Disk space utilization;
+
+Network bandwidth utilization;
+
+Available and utilized licenses; and
+
+License expiry.
+
+If the systems fail to meet the minimum baselines, notifications should be raised to the asset owners of the IT Infrastructure Team to ensure that exception reports are produced, and appropriate action is taken for resolution after analysis has been performed.
+
+
+
+Capacity Management Worksheet and the Monitoring System
+
+Data relating to performance and system utilization; generated while performing the activities of the performance availability and capacity management procedure; will be stored in a worksheet, to which only the IT Infrastructure Team members have access. 
+
+
+
+Analysis
+
+The IT Infrastructure Team will analyze the data collected, to identify trends of the normal utilization. This data will then be used to predict future resource usage or to monitor actual resource requirement growth against predicted growth.
+
+Analysis of the data may lead to the identification of issues such as:
+
+Contention (data, file, memory, processor);
+
+Inappropriate distribution of workload across available resources; 
+
+An unexpected increase in transaction rates; and
+
+Inefficient use of memory. 
+
+The use of each resource and service needs to be considered over the short, medium, and long term and the maximum utilization for these periods should be recorded manually or by the monitoring system.
+
+
+
+Tuning
+
+The analysis of the monitored data may identify areas of system configuration that can be tuned to better utilize the system resource or improve the performance of the service. 
+
+Tuning techniques that the IT Infrastructure Team may employ may include:
+
+Balancing workloads – transactions may arrive at the host or server at a particular gateway, depending on where the transaction was initiated; balancing the ratio of initiation points to gateways can provide tuning benefits. 
+
+Balancing disk traffic – storing data on disk efficiently and strategically, e.g. striping data across many spindles may reduce data contention. 
+
+Efficient use of memory – includes looking to utilize memory depending upon the circumstances. 
+
+
+
+Implementation
+
+The implementation of changes arising and identified in the monitoring, analysis, and tuning activities will be undertaken through the Change and Release Management Procedure.
+
+Please refer: Change and Release Management Procedure
+
+
+
+Key Outputs
+
+The outputs of Performance and Capacity Management shall be used by different parties of the User, as follows:
+
+The respective Service Owners in the IT Infrastructure Team shall verify the resource requirements;
+
+Performance and Capacity Management support, Service Level Management (SLM) to help ensure that performance and capacity targets for new or changed requirements can be achieved; and
+
+Performance is dependent on a given workload; therefore, both are required in a Service Level Agreement with specific performance targets. Similarly, there may be a requirement for Performance and Capacity Management to assist SLM in drafting and reviewing external SLAs where capacity or performance issues are involved.
+
+
+
+ Availability Management
+
+
+
+
+
+Responsibility
+
+The Head of Data Center shall consider the availability requirements of the business to come up with adequate redundancy for the IT infrastructure, systems, and applications.
+
+Availability shall be considered in the design process at the earliest possible stage of the development lifecycle. The CIO will be responsible for all activities relating to designing for maximum availability.
+
+
+
+Key inputs
+
+The following inputs shall be considered when determining the availability requirements for information processing facilities:
+
+Results from the risk assessment; 
+
+Current capacity utilization; and
+
+The criticality of the IT Services provided.
+
+
+
+Availability Planning
+
+This procedure applies not only to new IT services that are being introduced but also to any requested changes to the availability requirements of existing IT Services.
+
+The business requirements for IT Availability shall include:
+
+A definition of the vital business functions supported by the IT Service;
+
+Quantitative availability requirements, i.e. the extent to which the business tolerates IT Service downtime or degraded service;
+
+The required service hours, i.e. when the service is to be provided;
+
+An assessment of the relative importance of different working periods; and
+
+Specific security requirements in all circumstances. 
+
+The User should consider high availability requirements by applying redundancy to all applicable IT infrastructure, systems, and applications to ensure adequate availability.
+
+The IT Infrastructure Team will assess the capability of the IT infrastructure design and IT support services of the User after the assessments to confirm if the availability requirements can be met.
+
+Where shortfalls are identified, they will be discussed with the business or specific vendor to present all options available for improving the proposed design to meet the availability requirements. This allows the business to reassess whether lower or higher levels of availability are required, as well as understand the appropriate impact and costs of their decision.
+
+
+
+Designing for Availability
+
+Availability Management shall use a framework that meets the following availability requirements when evaluating a design:
+
+The minimum levels of availability required by the business for the IT Services;
+
+The proposed technical design should cover the full end-to-end configuration;
+
+Identification of internal and external suppliers; and
+
+The minimum reliability, maintainability, and serviceability levels for each critical device.
+
+
+
+IT Availability Capability Review
+
+The first stage is to understand the vulnerability(s) that could lead to failure of the proposed and/or current IT Infrastructure and Application design.
+
+It is important to ensure that no unrecognized single points of failure for critical infrastructure exist within the IT Infrastructure.
+
+The next stage is to re-evaluate the IT Infrastructure design if the availability requirements cannot be met and identify design changes.
+
+To assess if new components within the design can match the stated requirements, it is important that the testing process implemented (where applicable) ensures that the availability expected can be achieved.
+
+
+
+Designing for Recovery
+
+The backup and recovery requirements for the components underpinning a new IT Service will be identified as early as possible within the design and development phase. These requirements will cover hardware, software, and data. The outcome of this activity will be a documented set of recovery requirements that enable the development of appropriate recovery plans.
+
+To anticipate and prepare for performing recovery such that reinstatement of service is effective and efficient, requires the development and testing of appropriate recovery plans based on the documented recovery requirements. The outcome of this activity shall be clear, operable, and accurate recovery plans that are available to the appropriate parties immediately after the new IT Service is introduced.
+
+Where possible, recovery plans will be tested. Testing of the recovery plans will provide approximate timings required for recovery. These approximate recovery timings will be used to update and enhance the overall disaster recovery plans and activities.
+
+
+
+Managing Planned Downtime
+
+All IT components will be s(Company name)jected to planned maintenance. The frequency and levels of maintenance required will vary from component to component considering the technologies involved, criticality, and the potential business benefits that may be introduced.
+
+The IT Infrastructure Team will determine the most effective approach in balancing the requirements for planned maintenance against the loss of service to the business. 
+
+The time to schedule planned downtime is when the impact on the business is least. This information will be provided initially by the business management when determining availability requirements.
+
+For an existing IT Service or once the new service has been established, monitoring of those IT services helps to identify the usage at its lowest. This will determine the most appropriate timing window for the component(s) to be removed for planned maintenance activity.
+
+
+
+Key Outputs
+
+The key outputs from the Availability Management procedure are:
+
+Availability and recovery design criteria for each new or enhanced IT Service;
+
+Agreed targets of availability for the IT Infrastructure components that underpin the IT Service(s); and
+
+The monitoring requirements for IT components to ensure that deviations in availability are detected and reported. 
+
+Availability, when measured and reported reflects the uptime of the system and provides a more representative view of overall IT Service quality.
+
+
+
+Equipment Maintenance
+
+The equipment maintenance shall be done as per equipment maintenance standards and procedures, taking into consideration the sensitivity and criticality of the equipment, the vendor specifications/ recommendations, and insurance, warranty, and contractual requirements. 
+
+Maintenance of the User’s equipment will be performed only by authorized and qualified maintenance personnel. 
+
+A downtime log shall be maintained for equipment servicing, along with the details of corrective actions.
+

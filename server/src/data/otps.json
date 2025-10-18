@@ -1,0 +1,19 @@
+[
+  {
+    "email": "admin@local.com",
+    "expiresAt": 1760773935863
+  },
+  {
+    "email": "ztech@ztech.com",
+    "expiresAt": 1760766966267
+  },
+  {
+    "email": "helabitz@gmail.com",
+    "expiresAt": 1760537344143
+  },
+  {
+    "email": "testdev@local.com",
+    "code": "932282",
+    "expiresAt": 1760512076900
+  }
+]

@@ -1,0 +1,532 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-GL-001-Secure Coding Practices
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-GL-001-Secure Coding Practices
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	2
+
+3	Secure Coding Guidelines	3
+
+3.1	Password Management	3
+
+3.2	Session Management	3
+
+3.3	Secure Authentication	4
+
+3.4	Coding Best Practices for Web Applications	5
+
+
+
+
+
+Purpose
+
+This procedure has been developed to comply with (Company name), (hereafter referred to as “user”) Information Security Policy.
+
+The purpose of this procedure is to ensure that security is built into information systems during development; access is restricted to system files; source codes are appropriately controlled; unauthorized modification or misuse of application data is prevented; and the security of application systems is maintained.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO. 
+
+
+
+Scope
+
+This process shall apply to all System Development activities undertaken by the user. This process mentions the documentation required and the steps to be followed throughout the lifecycle of system development.
+
+
+
+Secure Coding Guidelines
+
+Password Management
+
+Passwords are the first line of defense, and their strength directly impacts the overall security posture of an application. Here's how we ensure impenetrable passwords:
+
+Deployment of robust one-way hashing algorithms (e.g., bcrypt or Argon2) transforms passwords into uncrackable strings. These algorithms act as irreversible mathematical functions, guaranteeing passwords are never stored in plain text.
+
+To elevate password strength, complexity requirements are enforced. This includes mandating a minimum password length and a combination of uppercase, lowercase, numbers, and special characters.
+
+An additional layer of security is achieved through password salting. A random string is added to each password before hashing. This significantly hinders pre-computed rainbow table attacks, a common technique employed by attackers.
+
+Users are provided with a secure mechanism for resetting forgotten passwords. This process involves strong password selection requirements to prevent attackers from exploiting weak password resets.
+
+Embedding passwords directly within the code creates a significant security vulnerability. This practice is strictly avoided. Environment variables or secure configuration files are used instead to manage sensitive credentials.
+
+
+
+Please refer: Password Management Procedure
+
+
+
+Session Management
+
+Sessions play a vital role in user authentication, and their proper management is crucial for preventing unauthorized access. Here's how we ensure secure session handling:
+
+Session IDs:
+
+Utilize cryptographically secure, long, and random session IDs. This significantly increases the difficulty for attackers to guess or brute-force valid session IDs.
+
+Never generate predictable session IDs based on user information, timestamps, or other easily guessable patterns.
+
+Minimize the exposure of session IDs in URLs, log files, or error messages. Consider using alternative methods for session management, such as cookies with the HttpOnly flag set, when appropriate.
+
+
+
+Session Timeouts:
+
+
+
+Enforce session timeouts to automatically invalidate sessions after a predefined period of inactivity. This mitigates the risk of attackers exploiting abandoned sessions.
+
+Configure session timeout values based on application requirements and security considerations. Consider shorter timeouts for highly sensitive applications and longer timeouts for user-convenience-focused applications.
+
+
+
+Session Invalidation:
+
+Invalidate user sessions immediately upon explicit user logout or detected inactivity. This ensures that an attacker cannot exploit a valid session even after the user has logged out.
+
+If utilizing a session management library, ensure proper configuration and implementation of session invalidation mechanisms.
+
+
+
+CSRF Protection:
+
+Implement CSRF (Cross-Site Request Forgery) protection mechanisms to prevent unauthorized state changes. This can be achieved by leveraging CSRF tokens embedded within forms or HTTP headers. These tokens validate the user's intent and prevent malicious cross-site requests.
+
+Consider using do(Company name)le s(Company name)mit cookies as an additional layer of CSRF protection. These cookies contain a secret value that is validated along with the CSRF token for enhanced security.
+
+
+
+HTTPS Communication:
+
+Ensure all communication involving session data (login forms, session cookies) occurs over HTTPS encryption. This safeguards sensitive data transmission and prevents eavesdropping attempts.
+
+
+
+Secure Authentication
+
+Authentication is the cornerstone of access control, and a robust approach is essential. Here's how we fortify our authentication mechanisms:
+
+Password Management
+
+Always utilize one-way hashing algorithms (bcrypt, Argon2) with password salting when storing user passwords. Password salting adds a random string to each password before hashing, making it significantly harder to crack passwords using pre-computed rainbow table attacks.
+
+Enforce strong password complexity requirements. Mandate a minimum password length and a combination of uppercase, lowercase, numbers, and special characters.
+
+Implement secure password reset procedures. Require strong password selection during resets and avoid sending passwords in plain text emails. Consider utilizing one-time password tokens for password resets.
+
+Implement MFA (Multi-Factor Authentication) for critical applications and user accounts. MFA adds an extra layer of security beyond just a password, requiring a secondary verification factor (e.g., security token, code from a mobile app) for login.
+
+
+
+Session Management
+
+Follow secure coding practices for session management to protect user sessions from unauthorized access. Refer to the Secure Coding Guidelines: Session Management document for detailed recommendations.
+
+Don't solely rely on session IDs for authentication. Utilize CSRF tokens to mitigate session fixation attacks, where attackers attempt to exploit existing user sessions.
+
+
+
+Input Validation and Sanitization:
+
+Validate all user input (login credentials, user registration data) to prevent injection attacks like SQL injection and XSS (Cross-Site Scripting). This involves filtering out malicious code and special characters that could be exploited to gain unauthorized access.
+
+Sanitize user input before it's processed to prevent XSS attacks. This process involves escaping potentially harmful characters to prevent them from being interpreted as code by the user's browser.
+
+
+
+Account Lockout Policies:
+
+Implement account lockout policies to deter brute-force attacks. These policies lock user accounts after a certain number of failed login attempts, forcing attackers to reset their attempts.
+
+
+
+Secure Login Mechanisms:
+
+Ensure all login forms and communication involving authentication data occur over HTTPS encryption. This safeguards sensitive data transmission and prevents eavesdropping attempts.
+
+Consider implementing rate limiting mechanisms to restrict the number of login attempts from a single IP address within a specific timeframe. This can further deter brute-force attacks.
+
+
+
+Coding Best Practices for Web Applications
+
+Input Validation: 
+
+Conduct all data validation on a trusted system (e.g., The server) 
+
+Identify all data sources and classify them into trusted and untrusted. Validate all data from untrusted sources (e.g., Databases, file streams, etc.) 
+
+There should be a centralized input validation routine for the application 
+
+Specify proper character sets, such as UTF-8, for all sources of input 
+
+Encode data to a common character set before validating 
+
+All validation failures should result in input rejection 
+
+Determine if the system supports UTF-8 extended character sets and if so, validate after UTF-8 decoding is completed 
+
+Validate all client-provided data before processing, including all parameters, URLs and HTTP header content (e.g., Cookie names and values). Be sure to include automated postbacks from JavaScript, Flash or other embedded code.
+
+Verify that header values in both requests and responses contain only ASCII characters 
+
+Validate data from redirects (An attacker may s(Company name)mit malicious content directly to the target of the redirect, thus circumventing application logic and any validation performed before the redirect)
+
+Validate for expected data types 
+
+Validate data range 
+
+Validate data length 
+
+Validate all input against a "white" list of allowed characters, whenever possible 
+
+If any potentially hazardous characters must be allowed as input, be sure that you implement additional controls like output encoding, secure task specific APIs and accounting for the utilization of that data throughout the application. Examples of common hazardous characters include: < > " ' % () and + \ \' \" 
+
+If your standard validation routine cannot address the following inputs, then they should be checked discretely o Check for null bytes (%00) o Check for new line characters (%0d, %0a, \r, \n) 
+
+Check for “dot-dot-slash" (.../ or..\) path alterations characters. In cases where UTF-8 extended character set encoding is supported, address alternate representation like: %c0%ae%c0%ae/ (Utilize canonicalization to address do(Company name)le encoding or other forms of obfuscation attacks)
+
+
+
+Output Encoding: 
+
+Conduct all encoding on a trusted system (e.g., The server) 
+
+Utilize a standard, tested routine for each type of outbound encoding 
+
+Contextually output encode all data returned to the client that originated outside the 
+
+application's trust boundary. HTML entity encoding is one example, but does not work in all cases 
+
+Encode all characters unless they are known to be safe for the intended interpreter 
+
+Contextually sanitize all output of un-trusted data to queries for SQL, XML, and LDAP 
+
+Sanitize all output of un-trusted data to operating system commands
+
+
+
+Database Security:
+
+Use strongly typed parameterized queries 
+
+Utilize input validation and output encoding and be sure to address Meta characters. If these fails, do not run the database command 
+
+Ensure that variables are strongly typed 
+
+The application should use the lowest possible level of privilege when accessing the database 
+
+Use secure credentials for database access 
+
+Connection strings should not be hard coded within the application. Connection strings should be stored in a separate configuration file on a trusted system, and they should be encrypted. 
+
+Use stored procedures to abstract data access and allow for the removal of permissions 
+
+to the base tables in the database 
+
+Close the connection as soon as possible 
+
+Remove or change all default database administrative passwords. Utilize strong passwords/phrases or implement multi-factor authentication 
+
+Turn off all unnecessary database functionality (e.g., unnecessary stored procedures or services, utility packages, install only the minimum set of features and options required (surface area reduction)) 
+
+Remove unnecessary default vendor content (e.g., sample schemas) 
+
+Disable any default accounts that are not required to support business requirements 
+
+The application should connect to the database with different credentials for every trust distinction (e.g., user, read-only user, guest, administrators).
+
+
+
+File Management: 
+
+Do not pass user supplied data directly to any dynamic include function 
+
+Require authentication before allowing a file to be uploaded 
+
+Limit the type of files that can be uploaded to only those types that are needed for business purposes 
+
+Validate uploaded files are the expected type by checking file headers. Checking for file type by extension alone is not sufficient 
+
+Do not save files in the same web context as the application. Files should either go to the content server or in the database. 
+
+Prevent or restrict the uploading of any file that may be interpreted by the web server. 
+
+Turn off execution privileges on file upload directories 
+
+Implement safe uploading in UNIX by mounting the targeted file directory as a logical drive using the associated path
+
+
+
+Cryptographic Practices:
+
+All cryptographic functions used to protect secrets from the application user must be implemented on a trusted system (e.g., The server) 
+
+Protect master secrets from unauthorized access 
+
+Cryptographic modules should fail securely 
+
+All random numbers, random file names, random GUIDs, and random strings should be generated using the cryptographic module’s approved random number generator when these random values are intended to be un-guessable 
+
+Cryptographic modules used by the application should be compliant with FIPS 140-2 or an equivalent standard. (See http://csrc.nist.gov/groups/STM/cmvp/validation.html)
+
+Establish and utilize a policy and process for how cryptographic keys will be managed.
+
+
+
+Communication Security: 
+
+Implement encryption for the transmission of all sensitive information. This should include TLS for protecting the connection and may be supplemented by discrete encryption of sensitive files or non-HTTP-based connections 
+
+TLS certificates should be valid and have the correct domain name, not be expired, and be installed with intermediate certificates when required 
+
+Failed TLS connections should not fall back to an insecure connection 
+
+Utilize TLS connections for all content requiring authenticated access and for all other sensitive information 
+
+Utilize TLS for connections to external systems that involve sensitive information or functions 
+
+Utilize a single standard TLS implementation that is configured appropriately 
+
+Specify character encodings for all connections 
+
+Filter parameters containing sensitive information from the HTTP refer, when linking to external sites
+
+
+

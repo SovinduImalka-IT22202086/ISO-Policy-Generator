@@ -1,0 +1,157 @@
+=== Sheet: Legend (1/6) ===
+This report has been established to allow the organisation to monitor and improve the Information Security process based on ISO 27001 Standard on an on-going basis.		
+		
+Information Security Metrics legend		
+		
+Ratings Legend		
+		
+Domain Score	Description	Color
+0 - 0.69	Controls are not operating as expected.	
+0.7 - 0.89	Controls are operating however the expected results are moderate.	
+0.9 - 1	Controls related to the domain is operating as expected.	
+		
+		
+
+=== Sheet: Process (2/6) ===
+Process of measuring metrics:
+1. Metrics will be measured on a Quarterly basis.
+2. The IS Officer will collect the information from respective process owners.
+3. Results of the metrics will be discussed during the management reviews.
+4. Any metrics that are falling behind will be considered and appropriate corrective and preventive actions will be taken.
+
+=== Sheet: Objectives (3/6) ===
+#	Information Security Objective	Description	ISO 27001:2022 Reference	Measurement	Frequency	Resources Required 	Responsibility	Target Date	IS Dashboard Reference	Current Status
+1	Protecting the Bank's information security posture by safeguarding its Confidentiality, Integrity, and Availability	Develop and maintain an inventory of information and associated assets, including owners. 	5.9	New information assets have been evaluated for their CIA, and a risk treatment plan (if necessary) has been created.	Annually		CISO		1.A.1	
+				A risk treatment strategy (if necessary) has been established for the assets that were included during the timeframe.	Annually		CISO		1.A.2	
+2	Provide proper awareness to all employees about best information security practices	Bank personnel and interested parties must receive information security awareness, education, and training, as well as regular updates on the bank's policy, topic-specific policies, and procedures relevant to their job functions.	6.3	Percentage of new employees who participated in the information security awareness training during induction.	Quarterly		CISO		2.A.1	
+				Percentage of existing staff who have attended the awareness session.	Annually		CISO		2.A.2	
+		The information security policy and topic-specific policies will be communicated to, acknowledged by, and reviewed with relevant personnel and interested parties. Reviews will occur at planned intervals and whenever significant changes are made to the policies.	5.1	The latest information security and acceptable usage policy has been communicated and acknowledged by all staff.	Annually		CISO		2.B.1	
+										
+3	Ensure the availability of information systems	Maintain Information Security During Disruption	5.29	The DR Drill has been conducted in accordance with applicable regulatory requirements.	Annually		CIO		3.A.1	
+		Monitor and adjust resource use to meet current and expected capacity requirements.	8.6	Regular Management reporting on server and network capacity management and utilization.	Annually		CISO		3.B.1	
+		Backup copies of information, software, and systems must be retained and tested on a regular basis in accordance with the agreed-upon backup procedure.	8.13	The backup schedule for all critical information systems is reviewed.	Annually		CISO		3.C.1	
+				Backup restoration tests were completed successfully and according to schedule.	Annually		CIO		3.C.2	
+4	Minimize information security incidents	The bank will maintain an information security continuity plan to ensure appropriate security levels during disruptions	5.26	An information security drill has been conducted to test the effectiveness of incident response capabilities.	Annually		CISO		4.A.1	
+		To manage information security incidents, the bank should define and communicate processes, roles, and responsibilities.		"Root cause analysis has been conducted on all reported ""High"" incidents within one month after their discovery."	Quarterly		CISO		4.A.2	
+				"The percentage of ""High"" incidents with effective corrective and preventive actions implemented within the specified timeframe (as per incident management procedure)."	Bi-annually		CISO		4.A.3	
+										
+										
+										
+										
+										
+										
+
+=== Sheet: Executive Summary (4/6) ===
+	Information Security Metrics															
+	Domains		Ratings													
+			2024 Q1	2024 Q2	2024 Q3	2024 Q4										
+	01. Protecting the Bank's information security posture by safeguarding its Confidentiality, Integrity, and Availability		1.00													
+	02. Provide proper awareness to all employees about best information security practices		0.00													
+	03. Ensure the availability of information systems		0.50													
+	04. Minimize Information Security Incidents 		0.50													
+																
+#	Domains	Observation	Status	Responsibility	Resolution Date	Comments										
+																
+1	Protecting the Bank's information security posture by safeguarding its Confidentiality, Integrity, and Availability															
+2	Provide proper awareness to all employees about best information security practices															
+3	Ensure the availability of information systems															
+4	Minimize Information Security Incidents 															
+Open Items																
+1																
+2																
+
+=== Sheet: 2024 Q1 (5/6) ===
+Information Security Metrics			January 2024 - May 2024										
+Domain / Sub-Domain / Metric			Weighting	Lower Threshold	Middle Threshold	Upper Threshold	Metric Value	Metric Score	Sub-Domain Score	Domain Score	Supporting Information & Related Evidences	Comments	
+1	Protecting the Bank's information security posture by safeguarding its Confidentiality, Integrity, and Availability		100%							1.00			
+													
+	1.A Inventory of information and other associated assets		100%						1				
+		1.A.1 New information assets have been evaluated for their CIA, and a risk treatment plan (if necessary) has been created.	50%	0 - 0.69 (Not Achieved)	0.7 - 0.89 (Acceptable)	0.9 - 1 (Achieved)	1.0	0.5					
+		1.A.2 A risk treatment strategy (if necessary) has been established for the assets that were included during the timeframe.	50%	0 - 0.69 (Not Achieved)	0.7 - 0.89 (Acceptable)	0.9 - 1 (Achieved)	1.0	0.5					
+													
+2	Provide proper awareness to all employees about best information security practices		100%							0.00			
+													
+	2.A Information security awareness, education and training		75%						0				
+		2.A.1 Percentage of new employees who participated in the information security awareness training during induction.	50%	0 - 0.69 (Not Achieved)	0.7 - 0.89 (Acceptable)	0.9 - 1 (Achieved)	0.0	0					
+		2.A.2 Percentage of existing staff who have attended the awareness session.	25%	0 - 0.69 (Not Achieved)	0.7 - 0.89 (Acceptable)	0.9 - 1 (Achieved)	0.0	0					
+	2.B Information security policy and topic-specific policy awareness		25%						0				
+		2.B.1 The latest information security and acceptable usage policy has been communicated and acknowledged by all staff.	25%	0 - 0.69 (Not Achieved)	0.7 - 0.89 (Acceptable)	0.9 - 1 (Achieved)	0.0	0					
+													
+3	Ensure the availability of information systems		100%							0.50			
+													
+	3.A Information Security During Disruption		25%						0				
+		3.A.1 The DR Drill has been conducted in accordance with applicable regulatory requirements.	25%	0 - 0.69 (Not Achieved)	0.7 - 0.89 (Acceptable)	0.9 - 1 (Achieved)	0.0	0					
+	3.B Capacity management		25%						0				
+		3.B.1 Regular Management reporting on server and network capacity management and utilization.	25%	0 - 0.69 (Not Achieved)	0.7 - 0.89 (Acceptable)	0.9 - 1 (Achieved)	0.0	0					
+	3.C Backup Management		50%						0.5				
+		3.C.1 The backup schedule for all critical information systems is reviewed.	25%	0 - 0.69 (Not Achieved)	0.7 - 0.89 (Acceptable)	0.9 - 1 (Achieved)	1.0	0.25					
+		3.C.2 Backup restoration tests were completed successfully and according to schedule.	25%	0 - 0.69 (Not Achieved)	0.7 - 0.89 (Acceptable)	0.9 - 1 (Achieved)	1.0	0.25					
+													
+4	Minimize Information Security Incidents		100%							0.50			
+													
+	4.A Manage information security incidents		100%						0.5				
+		4.A.1 An information security drill has been conducted to test the effectiveness of incident response capabilities.	50%	0 - 0.69 (Not Achieved)	0.7 - 0.89 (Acceptable)	0.9 - 1 (Achieved)	0.0	0					
+		"4.A.2 Root cause analysis has been conducted on all reported ""High"" incidents within one month after their discovery."	25%	0 - 0.69 (Not Achieved)	0.7 - 0.89 (Acceptable)	0.9 - 1 (Achieved)	1.0	0.25					
+		"4.A.3 The percentage of ""High"" incidents with effective corrective and preventive actions implemented within the specified timeframe (as per incident management procedure)."	25%	0 - 0.69 (Not Achieved)	0.7 - 0.89 (Acceptable)	0.9 - 1 (Achieved)	1.0	0.25					
+													
+
+=== Sheet: Calculations (6/6) ===
+									
+									
+								Avg 	
+									
+ISSC Attendance	#REF!								
+									
+Projects Security	#REF!								
+									
+ISSC Attendance	#REF!								
+									
+Completed ISMS Internal audits	#REF!								
+									
+									
+NDA with vendors	#REF!								
+									
+									
+Change Management Success Rate	#REF!								
+									
+	Capacity management Schedule	Capacity Monitoring-Network Connections 	 Capacity management Reporting						
+Capacity management Schedule, Capacity Monitoring-Network Connections &  Capacity management Reporting	#REF!	#REF!	#REF!					#REF!	
+									
+	Availability Management	DR Testing of Critical Systems							
+"Availability Management
+of Critical Systems & DR Testing of Critical Systems"	#REF!	#REF!						#REF!	
+									
+	Vulnerability Assessment-Systems	Vulnerability Treatment-Systems	Vulnerability Assessment-Network	Vulnerability Treatment-Network					
+Vulnerability Assessment-Systems, Vulnerability Treatment-Systems, Vulnerability Assessment-Network, Vulnerability Treatment-Network	#REF!	#REF!	#REF!	#REF!				#REF!	
+									
+									
+Awareness Training Attendance	#REF!								
+									
+									
+Incident Reporting	#REF!								
+									
+	Incident Resolving	 Major Incident Handling							
+Incident Resolving & Major Incident Handling	#REF!	#REF!						#REF!	
+									
+									
+Compliance to Legal and Regulatory requirements	#REF!								
+									
+									
+Background Verifications for Employees	#REF!								
+									
+									
+Incident reports	#REF!								
+									
+Disciplinary Actions	#REF!								
+									
+									
+Fire Cylinder maintenance	#REF!								
+									
+									
+Service Level monitoring	#REF!								
+									
+									
+Visitor Register	#REF!								
+									
+									
+Internal Audit reports	#REF!								

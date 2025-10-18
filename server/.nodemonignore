@@ -1,0 +1,4 @@
+# Ignore data files so nodemon doesn't restart when OTPs or other data change
+src/data/*
+data/*
+**/data/*

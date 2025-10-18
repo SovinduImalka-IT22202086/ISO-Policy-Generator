@@ -1,0 +1,18 @@
+=== Sheet: Incident Log (1/2) ===
+Incident ID	Incident Reporter(IR)	Incident Report Date	Incident Description	Incident Type	Impact Level	Assigned person	Action Taken	Escalated to 3rd Party (Vendor/Client)	Root Cause 	Corrective Action	Lessons Learned	Efforts & Cost Estimate	Incident Closed Date /Time	Evidence Collected 	Reviewed By IS Officer
+															
+															
+															
+															
+
+=== Sheet: List (2/2) ===
+					
+Malicious Activity		Business Critical		Yes	High
+Policy Violation		Medium		No	Medium
+Hardware Malfunction		Low			Low
+Software Malfunction					
+Unplanned Downtime					
+Unauthorized Access					
+Application Malfunctions					
+System overloads					
+Other					

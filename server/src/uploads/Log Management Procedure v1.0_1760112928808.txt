@@ -1,0 +1,570 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-008-Log Management Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-008-Log Management Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	1
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	2
+
+3	Definitions	3
+
+4	Procedure	3
+
+5	System Logging and Monitoring	3
+
+5.1	Log Elements	3
+
+5.2	Log Events	4
+
+5.3	Records of Information	4
+
+5.4	Log Management	6
+
+5.5	Log monitoring	6
+
+5.6	Log review	7
+
+5.7	Log Processing and Retention	8
+
+
+
+
+
+
+
+Purpose
+
+This procedure has been developed to comply with the Information Security Policy of (Company name), (hereafter referred to as “USer”).
+
+The purpose of this document is to establish a standard process for log retention, monitoring, analysis, and report generation of the USer.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the USer.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the USer and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the USer's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the USer agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the USer are to be reported to an individual’s manager or the appropriate USer official and the CISO. This may result in disciplinary action by applicable USer Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO.
+
+
+
+Scope 
+
+This process shall apply to the business information systems, databases, and IT infrastructure managed by the USer and third-party service providers. This procedure shall only be applicable to critical information systems and information systems exposed to customer data.
+
+
+
+Definitions
+
+Log
+
+A computer file that records program events, such as user access or data manipulation as they occur, to serve as an audit trail or security measure.
+
+Retention
+
+The continued possession or control of information.
+
+
+
+Procedure
+
+The procedure will be implemented by the IT department. Activities performed by system users and administrators must be recorded. The list of activities to be logged is provided in the following sections. Such logs must be reviewed by appropriate personnel and maintained as evidence for review.
+
+It is the responsibility of the IT Security and Governance team to conduct a log review of all critical information systems and information systems exposed to customer data (hereafter referred to as “information systems”). 
+
+The frequency of log review shall be determined by the associated risk. The following risk factors should be considered:
+
+Criticality of the system processes;
+
+Value, sensitivity, and criticality of the information involved;
+
+Experience of past system infiltration and misuse, and the frequency of vulnerabilities being exploited;
+
+Extent of system interconnection (particularly p(Company name)lic networks); and
+
+Logging facility being de-activated.
+
+System Logging and Monitoring
+
+Log Elements
+
+Where applicable, audit logs must be enabled for identified applications, operating systems, and network devices.
+
+The following factors may be considered when configuring log files for USer systems that handle confidential information:
+
+What activity was performed?
+
+Who (user) or what (service etc.) performed the activity, including where or on what system the activity was performed (s(Company name)ject)?
+
+What activity was performed on (object)?
+
+When was the activity performed?
+
+What tool(s) was used to perform the activity?
+
+What was the status (such as success vs. failure), outcome, or result of the activity?
+
+Information systems should be configured with logging solutions that include actions taken by any individual with root or administrative privileges.
+
+Other actions that require monitoring will be identified based on the specific risks identified in business systems and related infrastructure.
+
+
+
+Log Events
+
+Introduction
+
+A log event specifies which information system components engage in logging activities. Logging activities can affect the performance of information systems. As a result, a risk assessment will be used to determine which events should be logged consistently and which should be logged in response to specific situations. Log events shall be enabled based on the technical feasibility of the information systems. 
+
+
+
+Types of Events
+
+The following list of events, while not exhaustive, will be considered applicable:
+
+Administrator logins, changes to the administrator group, and account lockouts.
+
+All administrator actions performed on information systems;
+
+Successful and unsuccessful logons and logoffs;
+
+Grant, modify, or revoke access rights, including adding a new user or group, changing user privilege levels, changing confidential files permissions, changing database object permissions, changing firewall rules, and user password changes;
+
+Create, read, or update confidential information, including confidential authentication information such as passwords;
+
+System, network, or application configuration changes, including installation of software patches and updates, or other installed software changes;
+
+Critical application start-up, shutdown, or restart;
+
+Abort, failure, or abnormal end of an application process, particularly due to resource exhaustion or reaching a resource limit or threshold (such as for business applications, firewalls, network connections, network bandwidth, disk space, or other resources), network service failure, or hardware fault for critical applications;
+
+Detection of suspicious/malicious activity from an Intrusion Detection or Prevention System (IDS/IPS), anti-virus system, or anti-spyware system; and
+
+Changes in the time of critical assets or NTP server(s).
+
+
+
+Records of Information
+
+Based on the technical feasibility, the following events described below will be monitored and reviewed.
+
+
+
+Server Operating System Logs
+
+The following Operating System Events may be configured for logging, and monitoring:
+
+Any additions, modifications, or deletions of user accounts;
+
+Any failed or unauthorized attempt at user logon;
+
+Any access to the server, or application running on the server; Actions taken by any individual with administrative privileges; and
+
+Any user access to audit trails.
+
+
+
+Firewall Logs
+
+The following Firewall Events may be configured for logging and monitoring: 
+
+ACL violations;
+
+Invalid user authentication attempts;
+
+Logon and actions taken by any individual using privileged accounts;
+
+IPS/IDS logs;
+
+Configuration changes made to the firewall (e.g. policies or rules disabled, added, deleted, or 
+
+modified); and
+
+Intrusion attempts.
+
+
+
+Network Device Logs
+
+The following network device events may be configured for logging and monitoring: 
+
+Logon and actions taken by any individual using privileged accounts; and 
+
+Configuration changes made to the switch (e.g. configuration disabled, added, deleted, or modified).
+
+
+
+Database Logs
+
+The following Database System Events may be configured at a minimum for logging and monitoring:
+
+User failed login attempts to the Oracle database;
+
+Any user account has been added or removed from the database;
+
+Any database role granted to the user;
+
+Any database role that has been added or removed from a database; and
+
+Any alteration to database configuration using DBA privileges.
+
+
+
+Application Logs
+
+The following application events should be configured for logging and monitoring: 
+
+Authorized access, including details such as:
+
+The user ID;
+
+The date and the time of key events;
+
+The types of events;
+
+The files accessed; 
+
+The program/utilities used; and
+
+Terminal identification and location.
+
+All privileged operations, such as: 
+
+Use of privileged accounts (e.g. supervisor, administrator, etc.);
+
+System start-up and stop;
+
+I/O device attachment/detachment;
+
+Successful and unsuccessful resource access attempts; and
+
+System configuration changes.
+
+Unauthorized access attempts, such as:
+
+Failed or rejected user actions; 
+
+Failed or rejected actions involving data and other resources;
+
+System and application utility use;
+
+System alerts or failures, such as:
+
+Console alerts or messages;
+
+System log exceptions; and
+
+Alarms raised by access control systems.
+
+
+
+Log Management 
+
+Logs will be managed in a central log management system that is capable of automatically recording logs received from the data sources and will support the processing and storage of audit logs in such a way that ensures the integrity of the logs and supports analysis and reporting. 
+
+The central log management system will support the formatting and storage of audit logs in such a way that ensures the integrity of the logs as well as supports analysis and reporting.
+
+
+
+Log monitoring
+
+All information systems in scope, including network devices, should be monitored for errors, failures, and abnormal traffic patterns. 
+
+The IT Security and Governance team should check the logs weekly and address any issues identified.
+
+Any suspicious activity or alleged violation will be reported to the CIO. 
+
+If raised as an incident, it must be reported to the CIO and should adhere to the incident management process.
+
+
+
+Log review
+
+The IT Security and Governance team will review logs generated by applications, servers, databases, and network devices weekly to identify any inappropriate or unusual activity, or as needed.
+
+Reviewed logs need to be retained for at least one year with three months of immediate access.
+
+Sensitive systems Log review
+
+Systems that are considered critical and the review of access and operations of administrative accounts must be performed separately on a weekly basis.
+
+Logs of the applications, operating systems, and databases of these mentioned systems should be performed as follows:
+
+OS and DB logs:
+
+IT Security and Governance team: Generate log reports on at least six selected dates per month on all critical systems hosted in the USer’s data centers, excluding credit cards. The IT infrastructure/operations team will verify this report.
+
+Internal Audit team: Will verify the process quarterly using selected sample reviews for IT team verifications. The IT team will s(Company name)mit reports based on Internal Audit requests.
+
+Information Security Officer: A bi-annual sample verification will be performed independently. (Adequate sampling will be completed). The IT team will s(Company name)mit reports based on the IS Officer’s (ISO) requests.
+
+Application Logs:
+
+The PCO team: will generate logs for identified sensitive systems, which will be reviewed by the PCO team's head. 
+
+The Internal Audit team: will verify the process quarterly using selected sample reviews for PCO verifications. PCO will s(Company name)mit reports in response to internal audit requests.
+
+Information Security Officer: A bi-annual sample verification will be performed independently. (Adequate sampling will be completed). PCO will s(Company name)mit reports to ISO upon request.
+
+Financially sensitive systems Log review
+
+For any confirmed suspicious event, the following must be recorded:
+
+User Identification; 
+
+Event Type;
+
+Date & Time; 
+
+Success or Failure indication;
+
+Event Origination (e.g. IP address); and
+
+Reference to the data, system component, or resource affected. 
+
+Following this initial investigation, an incident should be reported following the incident management procedure.
+
+Please refer: Information Security Incident Management Procedure
+
+
+
+Log Processing and Retention
+
+Security logs will be kept available for three months online and up to one year.
+
+Logs will be retained for a specified time to support post-mortem investigations of incidents and to meet any USer's information retention requirements.
+
+The USer will allocate adequate log storage capacity and configure logging to prevent such capacity from being exceeded to meet backup and retention requirements.
+
+Logs from all systems must be collected and archived according to the applicable statutory, regulatory, legal, and contractual requirements of the USer. 
+
+Where storing the full log for the required period is not feasible in a log collection device, logs may be archived and backed up in secure locations to facilitate any future investigative needs.
+

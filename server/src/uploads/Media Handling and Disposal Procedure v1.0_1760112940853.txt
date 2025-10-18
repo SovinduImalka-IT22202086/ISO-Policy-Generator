@@ -1,0 +1,416 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-003-Media Handling and Disposal Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-003-Media Handling and Disposal Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	1
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	2
+
+3	Definitions	2
+
+4	Data Retention and Destruction	3
+
+5	Registering Media into the Information Assets Inventory	3
+
+6	Media Storage	3
+
+7	Media Usage Guidelines	4
+
+8	Media Disposal	4
+
+
+
+
+
+
+
+Purpose
+
+The purpose of this process is to protect the intellectual property and confidentiality of (Company name) (hereafter referred to as “User”) information stored in storage media. This process defines the method for handling and pre-disposal data sanitization of storage media.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO.
+
+Scope 
+
+This process applies to all storage media containing sensitive User information, used within the User premises, backed up, or transported outside the premises.
+
+This process is developed as per the Information Security Policy.
+
+
+
+Definitions
+
+Media
+
+Storage media that contains User information. This includes hardware capable of storing User information (Compact Discs, USB storage, magnetic disks, tapes SD/SSD cards, etc.)
+
+Sanitization
+
+Process of removing sensitive information from a storage media.
+
+
+
+Data Retention and Destruction
+
+User Personnel shall comply with all governmental and regulatory laws, directions, and mandates applicable for the retention and destruction of electronic data. 
+
+Before the destruction of electronic data User data owners shall determine if retention requirements apply to the data that is identified for destruction. If so, such data shall be handled by the applicable data retention laws and regulations. 
+
+All electronic data coming under the defined data retention period should be appropriately secured to prevent unauthorized access, modification, or destruction. 
+
+Electronic data can be destroyed at the end of its defined data retention period. The IT Security Department shall be consulted to ensure the appropriate destruction method is followed as per the classification level of data to be destroyed. 
+
+The data owner is authorized to make modifications to the data retention period to ensure that it follows all applicable legal and regulatory requirements and includes the applicable data and record categories for the User; monitor legal and regulatory requirements affecting data retention and annually review the data retention and destruction program.
+
+
+
+Registering Media into the Information Assets Inventory
+
+All information storage media (i.e., physical media assets such as Hard Disk Drives) will be procured by the User IT Operations team according to the requirement upon authorization from the CIO/DCIO.
+
+Once physical media assets are procured and received by the User, the Information Asset Inventory will be updated by respective asset owners, based on the use, classification of the information, and the relevance to the ISMS scope and boundaries.
+
+In the information asset inventory, assets with similar criticality levels and types will be grouped together.
+
+The asset owner will determine the relevant classification for the media asset in line with the Information Asset Management procedure. 
+
+The asset owner will label the media asset in line with the classification.
+
+
+
+Media Storage
+
+Media assets will be stored in line with the asset’s classification and the User’s Systems Information Asset Management procedure.
+
+Media assets will be stored according to the manufacturers’ specifications and guidelines.
+
+
+
+Media Usage Guidelines
+
+All users should take every reasonable step to protect User storage media in their possession, from tampering or accidental damage, in case of such an incident it should be immediately communicated to IT Operations.
+
+Appropriate physical and environmental protection controls shall be provided for stored media.
+
+Magnetic storage media will be appropriately protected from electromagnetic fields or extreme temperatures.
+
+The asset owner will only use the media assets (Shared or Common devices) for the intended purpose and when the purpose is fulfilled it should be returned to IT Operations.
+
+The respective asset owner will be responsible for ensuring the physical security of the media asset.
+
+Based on the change of criticality and/or sensitivity of the information stored within the storage media, the asset classification will be updated. The asset owner will be responsible for updating the Information Asset Inventory with the new asset classification and accordingly updating the asset labels.  
+
+If no longer required, the asset owner will sanitize re-usable media according to the media disposal process defined below.
+
+In case of media in transit, the following protection measures will be used:
+
+A reliable transport or couriers shall be used. 
+
+Packaging shall be adequate to protect the contents from any physical damage likely to arise during transit. 
+
+The Asset Movement Register shall include the reasons for the transfer. 
+
+Wherever necessary, additional controls will be adopted to protect sensitive information from unauthorized disclosure or modification. These will include: 
+
+Use of locked containers; 
+
+Tamper-evident packaging; 
+
+Use of encryption; and/or 
+
+Use of passwords.
+
+Servers, Network devices, or security devices shall not be transferred off-site for repairs unless proper authorization and approval are given by the CIO/DCIO. 
+
+
+
+Media Disposal
+
+Media that contain sensitive data will be sanitized when they are no longer needed to store the sensitive data.  
+
+All hardware/media slated for disposal by any means must be fully cleaned of all company data (Secure purge).
+
+A media disposal register will be implemented to record the media that will be disposed of, classification of the media, methods of sanitization according to the table below, and sign-off upon completion by the CIO/DCIO.
+
+Before any User-owned or managed asset is transferred, donated, or otherwise disposed of, storage media associated with the equipment shall be sanitized according to the acceptable methods. The following methods will be used for the sanitization and disposal of different types of media assets:
+
+Asset Type
+
+Sanitization Method
+
+Disposal Method
+
+Compact Discs/ DVD
+
+Destroy 
+
+Secure Overwriting, Physical Destruction 
+
+USB Storage media
+
+Purge or Destroy
+
+Secure Overwriting, Physical Destruction
+
+Magnetic Disks
+
+Purge or Destroy
+
+Degaussing, Physical Destruction 
+
+SD/SSD cards
+
+Purge or Destroy
+
+Secure Overwriting, Physical Destruction 
+
+Physical documents
+
+Shredded
+
+Physical destruction 
+
+
+
+The equipment which was disposed of must be removed from the information assets inventory.
+
+The IT Security Department will be responsible for overseeing all media disposal activities at the User IT Operations team. Responsibilities include ensuring the appropriateness of the disposal technique; disposal is properly completed and documented. Proof of disposal records will be maintained with the <respective department>.
+
+The CISO will review the media disposal activities and the Media Disposal Register, semi-annually.
+
+In the event exceptions are identified by the asset owner or the CISO, about media disposal activities, an incident report will be raised.
+

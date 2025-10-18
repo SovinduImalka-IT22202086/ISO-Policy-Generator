@@ -1,0 +1,680 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-009-Physical and Environmental Security Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-009-Physical and Environmental Security Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	3
+
+3	Critical Business Information Processing Areas	3
+
+4	Identification of Personnel	3
+
+5	Physical Security Zones	3
+
+6	Physical Security Perimeter	4
+
+7	Access Control	5
+
+7.1	Physical Access Control Mechanism	5
+
+7.2	Authorization for Access	5
+
+7.3	Record of Physical Access	5
+
+8	Monitoring of Secure Areas	6
+
+9	Security of Personnel and Equipment	6
+
+10	Visitors Working in Restricted Zones	7
+
+11	Building Key Management	7
+
+12	Protection from Environmental Hazards	7
+
+13	Power, Air-conditioning, and Other Supporting Utilities	8
+
+14	Cabling Security	8
+
+15	Maintenance of IT Equipment	9
+
+16	Removal and Disposal of IT Equipment	10
+
+17	Role of ISMS Auditor towards Physical and Environmental Security	10
+
+
+
+
+
+
+
+Purpose
+
+To ensure a high level of security for (Company name) (hereafter referred to as “User”), critical computing infrastructure, and the data held in those systems. This document outlines the requirements for both permanent and temporary access to the IT Department, data center, and disaster recovery center, how access is granted, and the requirements of both personnel giving access and those with access.
+
+The purpose of this procedure is to prevent unauthorized physical access, damage, and interference to organizational premises and information, loss or damage to information assets, interruption of business activities, and compromise or theft of the information and information assets.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO.
+
+
+
+Scope
+
+This policy applies to all areas designated by management as secure areas, information processing facilities, and all equipment owned or rented by all staff members, including staff, contractors, consultants, temporaries, other workers, and anyone who will use or access business premises. 
+
+This physical and environmental security procedure applies to all User premises and information processing facilities that store User information, information assets, and processes defined within the ISMS Scope Document.
+
+
+
+Critical Business Information Processing Areas
+
+Critical business information processing areas are defined as physical locations where specific controls are mandated by regulatory, compliance, legal, or business agreements, or physical locations where "Confidential" or "Internal" information is processed on a large scale.
+
+
+
+Identification of Personnel
+
+All staff are required to wear their User employee identification badge while in business information processing areas. 
+
+All visitors entering business information processing areas must always wear the User visitor badge.
+
+
+
+Physical Security Zones
+
+Zone
+
+Access Restriction
+
+Designated Areas
+
+
+
+P(Company name)lic zone
+
+No restrictions.
+
+Area under overall surveillance.
+
+Main entrance to the User 
+
+Working floors 
+
+Reception areas
+
+
+
+
+
+
+
+
+
+Office zone
+
+Limited access – all unauthorized personnel must register with reception before entry.
+
+All entrants must wear User identity badges (employee or visitor). The employee badges must be distinct from visitor badges.
+
+Area under overall surveillance.
+
+All areas within User premises other than the P(Company name)lic Zone and Restricted Zone.
+
+
+
+
+
+
+
+
+
+Restricted zone
+
+Specific restricted access.
+
+Area-specific access controls.
+
+All visitor access must be logged.
+
+Escorted access for visitors.
+
+Area under surveillance.
+
+All entrants must wear User identity badges (employee or visitor)
+
+Co-located Data Centers
+
+IT server room 
+
+Uninterrupted Power Supply (UPS) room 
+
+Information Technology (IT) department 
+
+Disaster Recovery (DR) site 
+
+Vault 
+
+Card Operations Department
+
+Process Control Operations unit
+
+SWIFT terminals
+
+
+
+Physical Security Perimeter
+
+The physical perimeter of the User's premises, housing business information, and information processing facilities should be safeguarded by walls/barriers and suitable access control mechanisms.
+
+Perimeter controls must guarantee adequate security levels aligned with the sensitivity of the information systems.
+
+“Restricted Zones” must be declared with clear signs (e.g., “Restricted Zone - Authorized Personnel Only”).
+
+A physical security perimeter must be established based on data classification requirements and/or mandates from applicable regulatory, compliance, legal, or business agreements for all physical locations (e.g., primary, secondary, disaster recovery, backup, and archival locations) where such information is stored and/or processed.
+
+
+
+Access Control
+
+Physical Access Control Mechanism
+
+All "Restricted Zones" must employ a physical access control mechanism that permits entry solely to authorized individuals and is appropriate for the nature of the area being secured. This may involve automated access control devices (such as biometric or proximity card devices) or suitable locks and keys.
+
+The choice of access control deployed at each "Restricted Zone" should be determined by the Head of Security, considering the sensitivity and usage patterns of each area.
+
+All staff are required to wear their User employee identification badge while on User premises. Additionally, all visitors authorized to enter "Restricted Zones" must always wear the User’s visitor badge.
+
+
+
+Authorization for Access
+
+All staff of the User is authorized to access the areas in the “P(Company name)lic Zone” and “Office Zone”. However, only specifically authorized staff or visitors may enter “Restricted Zones”.
+
+Except for IT staff with approved access, any other visitor or employee accessing Server rooms, UPS rooms, or IT operations rooms must be escorted by a permanent staff member of the IT department authorized to access the area for the entire duration of the visit
+
+Authorization to enter "Restricted Zones" is granted solely when there is a valid business or technical rationale for the individual to be on the premises. Unescorted access to these zones requires approval from the Head of Security which is requested by the respective Department Head. 
+
+For escorted access, a permanent staff member of the respective department sponsoring the work or supervising the visit must sign for the visitor and accompany them throughout their visit.
+
+For data center security, the names of the approved individuals shall be included in the Authorized Personnel list displayed at the entrance to the respective data center. Only authorized personnel shall be allowed to take any Computing Devices or removable media inside the data center.
+
+Access rights must be promptly revoked in the access control systems upon the termination, suspension, or resignation of staff, or the completion of a consultation or vendor agreement.
+
+
+
+Record of Physical Access
+
+Records of visitor access to the User's premises must be maintained. These records should include, but are not limited to:
+
+Visitor's name, and identification (such as employee number or National ID/passport number);
+
+Date and time of entry;
+
+Reason for entry;
+
+Date and time of exit; and
+
+Name and employee number of the authorized employee escorting the visitor (for data center access).
+
+A record of visitor access to the data center must be maintained. These records may be kept through automated means (access control device logs), manual methods (such as logbooks), or a combination.
+
+Authorized IT staff members for the "Restricted Zone" are responsible for maintaining the access control logs.
+
+Data center access logs will be reviewed monthly.  Any discrepancies identified during the review will be reported to the Head of Data Center.
+
+The Head of Security must regularly review the records of physical security (excluding data centers) for accuracy and consistency.
+
+
+
+Monitoring of Secure Areas
+
+All secure areas should be monitored by video cameras such that the whole area is covered.
+
+The video cameras should be configured to record movements, when any person enters the secure area(s) where cardholder data resides till the person leaves the secure area(s).
+
+The premises (Head Office) will be under continuous (24/7) video surveillance. Any observed suspicious activity or unauthorized access will be promptly reported and investigated.
+
+Monitoring of the video camera coverage will be carried out on a 07:00 to 19:00 basis and any suspicious activity and unauthorized access should be informed and (for branches) investigated.
+
+The images captured by the video cameras should be preserved for a minimum of 90 days. 
+
+In the event of a security incident in the secure area, captured images must be copied and analyzed. This process should ensure the preservation of evidence in case it is required for presentation in a court of law.
+
+Recording and retention of closed-circuit video surveillance (CCTV) in critical business information processing areas must adhere to the requirements mandated by regulatory, compliance, legal, or business agreements. If necessary, visible warning signs indicating video recording activity should be displayed, and consent from individuals being recorded shall be obtained.
+
+
+
+Security of Personnel and Equipment
+
+The physical safety of personnel must always take precedence in any circumstance and should not be compromised in pursuit of any other policy objective.
+
+The User must adhere to all health and safety rules and regulations imposed by the Government and other applicable regulatory bodies.
+
+Appropriate controls must be implemented to ensure the security of information and equipment in critical business information processing areas. These controls should align with the requirements mandated by regulatory, compliance, legal, or business agreements. 
+
+Critical network devices and all servers must be in "Restricted Zones" designed to prevent unauthorized or unnecessary access.
+
+All data storage devices and backup equipment must be stored in designated secure areas and should not be kept in "P(Company name)lic Zones."
+
+To ensure equipment safety from water, fire, and other environmental hazards, the Premises Department must review and approve the placement of critical equipment.
+
+
+
+Visitors Working in Restricted Zones
+
+Within "Restricted Zones," all visitors, especially those performing maintenance or cleaning for external companies, must be supervised by authorized personnel.
+
+Vacant “Restricted Zones” must be locked and periodically checked by authorized personnel.
+
+The use of cameras or recording devices for photography, audio, or video capture within secure areas is strictly prohibited without obtaining permission from the Premises Department.
+
+
+
+
+
+Building Key Management
+
+Inventory of building keys should be maintained by the Security Department, and should also maintain spare keys in a secure location.
+
+Room keys must be s(Company name)mitted to the security at close of business (COB). Security should maintain a key register to ensure that the movements of keys are captured. Security should also ensure that keys are sealed and kept securely.
+
+The key register maintained at the security should capture the following details:
+
+Name of key and staff member returning the key;
+
+Time and signature of staff member returning the key;
+
+Name of key and staff member retrieving the key; and
+
+Time and signature of staff member retrieving the key
+
+Fire exits need to be always secured. For fire exits with lock and key mechanisms, such keys must be placed in a secure, visible, and easily accessible area close to the fire exit. Ideally, such keys should be placed in a secure enclosure.
+
+Protection from Environmental Hazards
+
+Critical business processing equipment must be protected by strategically placed and adequate fire detection and extinguishing systems for easy access in case of emergency.
+
+The Premises Department is responsible for managing fire safety at the User by selecting and maintaining all fire detection and extinguishing equipment.
+
+Fire detection and suppression equipment maintenance must be performed by qualified personnel at frequencies specified by the manufacturer. Clear instructions for extinguisher use should be located near each extinguisher.
+
+Store hazardous or combustible materials away from sensitive areas like server rooms and UPS rooms. If such storage is unavoidable, maintain a safe distance and provide appropriate fire extinguishers nearby.
+
+All staff must be trained in the use of all fire extinguishing equipment available to them. The training frequency must be at least annually.
+
+All staff are responsible for educating themselves on the use of fire equipment and fire safety procedures and must seek advice and instructions from the Premises Department whenever required.
+
+Critical IT equipment placement should minimize water damage risks from floods, rain, or plumbing issues. Preventive measures include raised floors, elevated platforms, and proper building drainage systems.  
+
+
+
+Power, Air-conditioning, and Other Supporting Utilities
+
+To maintain warranty coverage, all IT equipment must be operated within the environmental conditions specified by the supplier, including power supply, humidity, ventilation, and temperature control.
+
+The User's power supply system design should prioritize safety and uninterrupted operation. It must consider the power needs of fire suppression systems, air conditioning, and other critical equipment.
+
+All critical IT systems (including servers, network equipment, and workstations) must have sufficient protection from power failures including power loss, voltage anomalies, etc. Protection measures may include a combination of Uninterruptible Power Supply (UPS) devices and generators. The protection measures must be appropriate to the local main power supply conditions at each location.
+
+All power supply equipment of the User must be tested and maintained regularly as per the guidelines of the relevant equipment manufacturer. The safeguarding and maintenance of such equipment is the responsibility of the building maintenance.
+
+Whenever the IT equipment requires regulation of air temperature (e.g., for servers), the air- conditioning system in that area must be supplied with uninterruptible power.
+
+Environmental conditions affecting the proper functioning of the IT equipment (such as air temperature and humidity) must be regularly monitored by the relevant process owners. If any adverse condition is detected, immediate steps must be taken to avoid data loss and system failure. When evaluating the environmental factors, the equipment and system suppliers’ guidelines must be taken into consideration.
+
+
+
+Cabling Security
+
+Network and power cabling should be protected and secured from unauthorized interception and damage. Whenever possible, cabling must be made underground or within a secured housing.
+
+Cable and equipment markings and naming should be identifiable and should be documented for reference and to avoid errors or mistakes.
+
+Cables must be color-coded according to industry standards and clearly labeled for easy identification of both ends. Utilize cable management systems in secure locations whenever possible, and ensure redundant pathways exist. Ideally, the associated service provider should furnish cabling diagrams and documentation.
+
+
+
+Maintenance of IT Equipment
+
+Equipment should be maintained periodically according to vendor specifications and service intervals.
+
+Equipment custodians must ensure the safety of equipment and data during maintenance work.
+
+Records of equipment failures during maintenance should be kept, along with the remedial measures executed to rectify the failure. The records should include the names and identification of the personnel who took part in the maintenance routine.
+
+The following table illustrates the control owners for controls related to the physical and environmental security of the User premises.
+
+
+
+Control
+
+Maintenance Frequency
+
+Responsible Team
+
+Access Control System (PCI - in Scope)
+
+Annually
+
+Premises
+
+Access Control System (PCI – out of Scope)
+
+Annually
+
+Premises
+
+Fire suppression system and firefighting equipment 
+
+Annually
+
+Premises
+
+A/C System
+
+Quarterly
+
+Premises
+
+Fire Drills
+
+Every once in two years
+
+BCP Unit
+
+Uninterrupted Power Supply except for User IT equipment
+
+Quarterly
+
+IT Operations
+
+Generators
+
+Bi-Annually
+
+Premises
+
+Earth pit testing
+
+Annually
+
+Premises
+
+
+
+The Administration and Premises Department shall maintain and review separate maintenance logbooks for each service, documenting the service performed and its maintenance schedule.
+
+
+
+Removal and Disposal of IT Equipment
+
+Equipment used to support business activities outside the User must be s(Company name)ject to the same type of management authorization and security protection as on-site equipment.
+
+Removal of any IT equipment (workstations, peripherals, or storage media) from User premises requires prior approval. A removal log must document the responsible person, approved timeframe, and reason for removal.
+
+Removal of data storage devices or equipment with data storage devices must be approved by the Chief Manager – IT Operations/ Head of Data Center.
+
+The IT department must ensure that all equipment removed from the User’s custody for maintenance purposes is properly secured and sanitized to prevent unauthorized access to information kept in such equipment.
+
+IT equipment must be disposed of only by the Chief Manager – IT Operations/ Head of Data Center with approval from the Chief Manager - IT Operations.
+
+All equipment containing storage media (e.g., fixed hard drives) must be checked to ensure that any critical business information assets and licensed software are removed, securely overwritten, or destroyed before disposal, resale, or donation. Disposal and reuse of storage media will be by the Media Handling and Disposal Procedure.
+
+
+
+Please refer: Media Handling and Disposal Procedure
+
+
+
+Role of ISMS Auditor towards Physical and Environmental Security
+
+ISMS Auditor will perform ISMS Internal audit annually as part of his/her audit to ensure the following:
+
+Equipment is appropriately sited and secured;
+
+Racks/Cabinets are kept locked and keys are appropriately secured;
+
+Cables are appropriately segregated, labeled, and secured; and
+
+Equipment will be labeled according to their classification.
+
+The Information Security Management System Auditor (ISMSA) will ensure that the physical security perimeter of the User premises is appropriately designed and mitigates any identified threats to the premises. These include wall and window construction and access-controlled doors on the floor to enter the User premises. 
+
+ISMSA will obtain the infrastructure maintenance records from the Maintenance department, to ensure that periodic preventive maintenance/testing has been carried out appropriately and corrective/preventive actions have been taken for any identified deficiency during the maintenance/testing. 
+
+If the periodic preventive maintenance/ testing has not been done at the planned frequency or any other exceptions are noted, ISMSA will report the exceptions in the internal/external audit report as non-conformities and highlight them to the CISO.
+

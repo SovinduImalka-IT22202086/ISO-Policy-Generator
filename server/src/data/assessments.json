@@ -1,0 +1,759 @@
+[
+  {
+    "id": "1",
+    "response_id": "r_1759472758530",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "industry": "Healthcare",
+      "employees": "11-50",
+      "dataLocation": "Both",
+      "cloudProviders": [
+        "Azure"
+      ],
+      "dataTypes": [
+        "PHI"
+      ],
+      "cardData": "Yes",
+      "dataTransfer": "Yes",
+      "thirdPartyVendors": "Yes",
+      "accessManagement": "No",
+      "mfa": "No",
+      "encryption": "Partial",
+      "logs": "Partial",
+      "vulnerabilityScans": "No",
+      "regulations": [
+        "ISO 27001",
+        "HIPAA"
+      ],
+      "bcpDr": "Yes",
+      "incidentResponse": "Informal",
+      "securityTraining": "Yes - Occasional",
+      "riskAssessment": "Yes - Ad-hoc",
+      "dataRetention": "Informal",
+      "physicalSecurity": "Yes - Comprehensive"
+    },
+    "createdAt": "2025-10-03T06:25:58.530Z"
+  },
+  {
+    "id": "2",
+    "response_id": "r_1759480150613",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "sample": "yes"
+    },
+    "createdAt": "2025-10-03T08:29:10.613Z"
+  },
+  {
+    "id": "3",
+    "response_id": "r_1759480416082",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "data_types": [
+        "PII"
+      ],
+      "access_management": "yes"
+    },
+    "createdAt": "2025-10-03T08:33:36.082Z"
+  },
+  {
+    "id": "4",
+    "response_id": "r_1759508611508",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "yes"
+    },
+    "createdAt": "2025-10-03T16:23:31.508Z"
+  },
+  {
+    "id": "5",
+    "response_id": "r_1759735672555",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "industry": "Software",
+      "employees": "51-200",
+      "dataLocation": "Cloud",
+      "cloudProviders": [
+        "AWS"
+      ],
+      "dataTypes": [
+        "Cardholder",
+        "PII"
+      ],
+      "cardData": "Yes",
+      "dataTransfer": "Yes",
+      "thirdPartyVendors": "Yes",
+      "accessManagement": "Partial",
+      "mfa": "Yes",
+      "encryption": "Yes",
+      "logs": "Partial",
+      "vulnerabilityScans": "Yes",
+      "regulations": [
+        "ISO 27001",
+        "PCI DSS"
+      ],
+      "bcpDr": "In Progress",
+      "incidentResponse": "Informal",
+      "securityTraining": "Yes - Occasional",
+      "riskAssessment": "Yes - Ad-hoc",
+      "dataRetention": "Informal",
+      "physicalSecurity": "Yes - Basic"
+    },
+    "createdAt": "2025-10-06T07:27:52.555Z"
+  },
+  {
+    "id": "6",
+    "response_id": "r_1759746547294",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "industry": "Healthcare",
+      "employees": "201-500",
+      "dataLocation": "On-premises",
+      "cloudProviders": [
+        "None"
+      ],
+      "dataTypes": [
+        "PHI"
+      ],
+      "cardData": "No",
+      "dataTransfer": "No",
+      "thirdPartyVendors": "Yes",
+      "accessManagement": "No",
+      "mfa": "Planned",
+      "encryption": "Partial",
+      "logs": "Partial",
+      "vulnerabilityScans": "Partial",
+      "regulations": [
+        "HIPAA",
+        "ISO 27001"
+      ],
+      "bcpDr": "In Progress",
+      "incidentResponse": "Informal",
+      "securityTraining": "Yes - Occasional",
+      "riskAssessment": "No",
+      "dataRetention": "Informal",
+      "physicalSecurity": "Yes - Basic"
+    },
+    "createdAt": "2025-10-06T10:29:07.294Z"
+  },
+  {
+    "id": "7",
+    "response_id": "r_1759855387413",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "industry": "Software",
+      "employees": "11-50",
+      "dataLocation": "Cloud",
+      "cloudProviders": [
+        "Azure"
+      ],
+      "dataTypes": [
+        "PII"
+      ],
+      "cardData": "Yes",
+      "dataTransfer": "Yes",
+      "thirdPartyVendors": "Yes",
+      "accessManagement": "Yes",
+      "mfa": "Yes",
+      "encryption": "Yes",
+      "logs": "Partial",
+      "vulnerabilityScans": "Partial",
+      "regulations": [
+        "ISO 27001",
+        "PCI DSS"
+      ],
+      "bcpDr": "Yes",
+      "incidentResponse": "Yes",
+      "securityTraining": "Yes - Occasional",
+      "riskAssessment": "Yes - Annually",
+      "dataRetention": "Informal",
+      "physicalSecurity": "Yes - Basic"
+    },
+    "createdAt": "2025-10-07T16:43:07.413Z"
+  },
+  {
+    "id": "8",
+    "response_id": "r_1759942225901",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "industry": "Software",
+      "employees": "51-200",
+      "dataLocation": "Cloud",
+      "cloudProviders": [
+        "Azure"
+      ],
+      "dataTypes": [
+        "PII"
+      ],
+      "cardData": "Yes",
+      "dataTransfer": "Yes",
+      "thirdPartyVendors": "Yes",
+      "accessManagement": "Yes",
+      "mfa": "Yes",
+      "encryption": "Yes",
+      "logs": "Yes",
+      "vulnerabilityScans": "Yes",
+      "regulations": [
+        "ISO 27001"
+      ],
+      "bcpDr": "In Progress",
+      "incidentResponse": "Yes",
+      "securityTraining": "Yes - Occasional",
+      "riskAssessment": "Yes - Annually",
+      "dataRetention": "Yes",
+      "physicalSecurity": "Yes - Comprehensive"
+    },
+    "createdAt": "2025-10-08T16:50:25.901Z"
+  },
+  {
+    "id": "9",
+    "response_id": "r_1760020552212",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "industry": "Healthcare",
+      "employees": "11-50",
+      "dataLocation": "Cloud",
+      "cloudProviders": [
+        "Azure"
+      ],
+      "dataTypes": [
+        "PHI"
+      ],
+      "cardData": "Yes",
+      "dataTransfer": "Yes",
+      "thirdPartyVendors": "Yes",
+      "accessManagement": "Partial",
+      "mfa": "Planned",
+      "encryption": "Partial",
+      "logs": "Yes",
+      "vulnerabilityScans": "Partial",
+      "regulations": [
+        "HIPAA",
+        "ISO 27001"
+      ],
+      "bcpDr": "Yes",
+      "incidentResponse": "Yes",
+      "securityTraining": "Yes - Occasional",
+      "riskAssessment": "Yes - Annually",
+      "dataRetention": "Informal",
+      "physicalSecurity": "Yes - Basic"
+    },
+    "createdAt": "2025-10-09T14:35:52.212Z"
+  },
+  {
+    "id": "10",
+    "response_id": "r_1760127269910",
+    "questionnaire_id": "q_v1",
+    "answers": {},
+    "createdAt": "2025-10-10T20:14:29.910Z"
+  },
+  {
+    "id": "11",
+    "response_id": "r_1760127485898",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "No"
+    },
+    "createdAt": "2025-10-10T20:18:05.898Z"
+  },
+  {
+    "id": "12",
+    "response_id": "r_1760127508122",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "No"
+    },
+    "createdAt": "2025-10-10T20:18:28.122Z"
+  },
+  {
+    "id": "13",
+    "response_id": "r_1760161592533",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q2": "Yes",
+      "q3": "Yes",
+      "q4": "Yes",
+      "q5": "Yes",
+      "q6": "Yes",
+      "q7": "Yes",
+      "q8": "Yes",
+      "q9": "Yes",
+      "q10": "Yes",
+      "q11": "Yes",
+      "q12": "Yes",
+      "q13": "Yes",
+      "q14": "Yes",
+      "q15": "Yes"
+    },
+    "createdAt": "2025-10-11T05:46:32.533Z"
+  },
+  {
+    "id": "14",
+    "response_id": "r_1760161609645",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes"
+    },
+    "createdAt": "2025-10-11T05:46:49.645Z"
+  },
+  {
+    "id": "15",
+    "response_id": "r_1760162443437",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q2": "No",
+      "q3": "Partially",
+      "q4": "Yes",
+      "q5": "Yes",
+      "q6": "No",
+      "q7": "Yes",
+      "q8": "Partially",
+      "q9": "Not Applicable",
+      "q10": "Partially",
+      "q11": "Yes",
+      "q12": "Yes",
+      "q13": "Yes",
+      "q14": "No",
+      "q15": "No"
+    },
+    "createdAt": "2025-10-11T06:00:43.437Z"
+  },
+  {
+    "id": "16",
+    "response_id": "r_1760168025057",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "No",
+      "q2": "Yes",
+      "q3": "Yes",
+      "q4": "No",
+      "q5": "In Progress",
+      "q6": "Yes",
+      "q7": "No",
+      "q8": "Yes",
+      "q9": "Yes",
+      "q10": "Partially",
+      "q11": "No",
+      "q12": "Partially",
+      "q13": "Partially",
+      "q14": "Yes",
+      "q15": "No"
+    },
+    "createdAt": "2025-10-11T07:33:45.057Z"
+  },
+  {
+    "id": "17",
+    "response_id": "r_1760289799961",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q2": "Yes",
+      "q3": "Yes",
+      "q4": "No",
+      "q5": "Yes",
+      "q6": "Partially",
+      "q7": "Yes",
+      "q8": "No",
+      "q9": "Yes",
+      "q10": "Yes",
+      "q11": "Yes",
+      "q12": "No",
+      "q13": "No",
+      "q14": "No",
+      "q15": "Partially"
+    },
+    "createdAt": "2025-10-12T17:23:19.961Z"
+  },
+  {
+    "id": "18",
+    "response_id": "r_1760340621167",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q14": "Yes",
+      "q15": "No",
+      "q2": "No",
+      "q3": "No",
+      "q4": "In Progress",
+      "q5": "Yes",
+      "q13": "Partially",
+      "q9": "No",
+      "q10": "Yes",
+      "q11": "No",
+      "q12": "Yes",
+      "q6": "Yes",
+      "q7": "No",
+      "q8": "Yes"
+    },
+    "createdAt": "2025-10-13T07:30:21.167Z"
+  },
+  {
+    "id": "19",
+    "response_id": "r_1760341044053",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q14": "Yes",
+      "q15": "Yes",
+      "q2": "No",
+      "q3": "No",
+      "q4": "No",
+      "q5": "No",
+      "q6": "No",
+      "q7": "No",
+      "q13": "No",
+      "q8": "No",
+      "q9": "No",
+      "q10": "No",
+      "q11": "No",
+      "q12": "No"
+    },
+    "createdAt": "2025-10-13T07:37:24.053Z"
+  },
+  {
+    "id": "20",
+    "response_id": "r_1760341360885",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q14": "In Progress",
+      "q15": "Partially",
+      "q2": "Partially",
+      "q3": "Partially",
+      "q4": "Yes",
+      "q5": "In Progress",
+      "q6": "No",
+      "q7": "No",
+      "q13": "No",
+      "q8": "No",
+      "q9": "No",
+      "q10": "Yes",
+      "q11": "No",
+      "q12": "No"
+    },
+    "createdAt": "2025-10-13T07:42:40.885Z"
+  },
+  {
+    "id": "21",
+    "response_id": "r_1760342828058",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q14": "No",
+      "q2": "Yes",
+      "q4": "Yes",
+      "q5": "Yes",
+      "q6": "Yes",
+      "q7": "Yes",
+      "q8": "Yes",
+      "q9": "Yes",
+      "q10": "Partially",
+      "q12": "Yes",
+      "q11": "Yes",
+      "q13": "No",
+      "q3": "Yes",
+      "q15": "Yes"
+    },
+    "createdAt": "2025-10-13T08:07:08.058Z"
+  },
+  {
+    "id": "22",
+    "response_id": "r_1760343189168",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "No",
+      "q14": "Yes",
+      "q15": "No",
+      "q2": "No",
+      "q3": "Yes",
+      "q4": "Yes",
+      "q5": "Yes",
+      "q6": "Partially",
+      "q7": "In Progress",
+      "q13": "Partially",
+      "q8": "Yes",
+      "q9": "No",
+      "q10": "Yes",
+      "q11": "No",
+      "q12": "Yes"
+    },
+    "createdAt": "2025-10-13T08:13:09.168Z"
+  },
+  {
+    "id": "23",
+    "response_id": "r_1760343366738",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q15": "Yes",
+      "q2": "Partially",
+      "q3": "Partially",
+      "q4": "No",
+      "q5": "In Progress",
+      "q6": "Partially",
+      "q7": "No",
+      "q8": "Yes",
+      "q9": "Not Applicable",
+      "q11": "Yes",
+      "q12": "Partially",
+      "q10": "No",
+      "q13": "Partially",
+      "q14": "No"
+    },
+    "createdAt": "2025-10-13T08:16:06.738Z"
+  },
+  {
+    "id": "24",
+    "response_id": "r_1760423571552",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q14": "In Progress",
+      "q15": "Partially",
+      "q2": "Partially",
+      "q3": "No",
+      "q4": "No",
+      "q5": "No",
+      "q6": "Yes",
+      "q7": "Yes",
+      "q13": "Partially",
+      "q8": "Partially",
+      "q9": "Not Applicable",
+      "q10": "Partially",
+      "q11": "Not Applicable",
+      "q12": "Yes"
+    },
+    "createdAt": "2025-10-14T06:32:51.552Z"
+  },
+  {
+    "id": "25",
+    "response_id": "r_1760426592225",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q15": "No",
+      "q14": "No",
+      "q2": "No",
+      "q3": "No",
+      "q4": "Yes",
+      "q5": "No",
+      "q6": "Yes",
+      "q7": "Yes",
+      "q13": "No",
+      "q8": "Partially",
+      "q9": "Not Applicable",
+      "q10": "No",
+      "q11": "Yes",
+      "q12": "No"
+    },
+    "createdAt": "2025-10-14T07:23:12.225Z"
+  },
+  {
+    "id": "26",
+    "response_id": "r_1760519755815",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "No",
+      "q14": "Yes",
+      "q15": "Yes",
+      "q2": "No",
+      "q3": "Partially",
+      "q4": "In Progress",
+      "q5": "In Progress",
+      "q6": "Partially",
+      "q7": "No",
+      "q13": "Yes",
+      "q8": "No",
+      "q9": "Yes",
+      "q10": "Yes",
+      "q11": "No",
+      "q12": "Yes"
+    },
+    "createdAt": "2025-10-15T09:15:55.815Z"
+  },
+  {
+    "id": "27",
+    "response_id": "r_1760520212040",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q14": "No",
+      "q15": "Partially",
+      "q2": "Partially",
+      "q3": "No",
+      "q4": "In Progress",
+      "q5": "No",
+      "q6": "Yes",
+      "q7": "No",
+      "q13": "Partially",
+      "q8": "Partially",
+      "q9": "Not Applicable",
+      "q10": "Partially",
+      "q11": "No",
+      "q12": "No"
+    },
+    "createdAt": "2025-10-15T09:23:32.040Z"
+  },
+  {
+    "id": "28",
+    "response_id": "r_1760521251830",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q14": "No",
+      "q15": "No",
+      "q2": "No",
+      "q3": "Yes",
+      "q4": "No",
+      "q5": "In Progress",
+      "q6": "Partially",
+      "q7": "Yes",
+      "q13": "No",
+      "q8": "No",
+      "q9": "No",
+      "q10": "Partially",
+      "q11": "No",
+      "q12": "Yes"
+    },
+    "createdAt": "2025-10-15T09:40:51.830Z"
+  },
+  {
+    "id": "29",
+    "response_id": "r_1760767819813",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q2": "No",
+      "q3": "No",
+      "q4": "Yes",
+      "q5": "No",
+      "q7": "In Progress",
+      "q8": "Yes",
+      "q9": "No",
+      "q10": "No",
+      "q11": "No",
+      "q12": "Yes",
+      "q13": "Yes",
+      "q14": "In Progress",
+      "q15": "Partially",
+      "q6": "No"
+    },
+    "createdAt": "2025-10-18T06:10:19.813Z"
+  },
+  {
+    "id": "30",
+    "response_id": "r_1760769439856",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "No",
+      "q2": "Yes",
+      "q3": "Partially",
+      "q4": "In Progress",
+      "q5": "No",
+      "q6": "No",
+      "q7": "Yes",
+      "q8": "Yes",
+      "q9": "No",
+      "q10": "No",
+      "q11": "Yes",
+      "q12": "Partially",
+      "q13": "Partially",
+      "q14": "No",
+      "q15": "Partially"
+    },
+    "createdAt": "2025-10-18T06:37:19.856Z"
+  },
+  {
+    "id": "31",
+    "response_id": "r_1760769824115",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q2": "No",
+      "q3": "Yes",
+      "q4": "No",
+      "q5": "No",
+      "q6": "Yes",
+      "q7": "No",
+      "q8": "Partially",
+      "q9": "Not Applicable",
+      "q10": "No",
+      "q11": "Not Applicable",
+      "q12": "No",
+      "q13": "Yes",
+      "q14": "No",
+      "q15": "Yes"
+    },
+    "createdAt": "2025-10-18T06:43:44.115Z"
+  },
+  {
+    "id": "32",
+    "response_id": "r_1760772773858",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "No",
+      "q2": "Partially",
+      "q3": "Yes",
+      "q4": "Yes",
+      "q5": "No",
+      "q6": "No",
+      "q7": "In Progress",
+      "q8": "Partially",
+      "q9": "Not Applicable",
+      "q10": "No",
+      "q11": "No",
+      "q12": "Partially",
+      "q13": "Yes",
+      "q14": "No",
+      "q15": "No"
+    },
+    "createdAt": "2025-10-18T07:32:53.858Z"
+  },
+  {
+    "id": "33",
+    "response_id": "r_1760776147438",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q2": "No",
+      "q3": "No",
+      "q4": "No",
+      "q5": "No",
+      "q6": "Yes",
+      "q7": "No",
+      "q8": "No",
+      "q9": "No",
+      "q10": "No",
+      "q11": "Yes",
+      "q12": "Yes",
+      "q13": "No",
+      "q14": "No",
+      "q15": "No"
+    },
+    "createdAt": "2025-10-18T08:29:07.438Z"
+  },
+  {
+    "id": "34",
+    "response_id": "r_1760776239162",
+    "questionnaire_id": "q_v1",
+    "answers": {
+      "q1": "Yes",
+      "q2": "No",
+      "q3": "Yes",
+      "q4": "No",
+      "q5": "No",
+      "q6": "Yes",
+      "q7": "In Progress",
+      "q8": "Yes",
+      "q9": "No",
+      "q10": "No",
+      "q11": "No",
+      "q12": "No",
+      "q13": "Yes",
+      "q14": "Yes",
+      "q15": "No"
+    },
+    "createdAt": "2025-10-18T08:30:39.162Z"
+  }
+]

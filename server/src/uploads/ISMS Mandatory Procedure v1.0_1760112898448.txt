@@ -1,0 +1,1058 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-016-ISMS Mandatory Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-016-ISMS Mandatory Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	1
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Scope	2
+
+3	Procedure for control of documents and records	2
+
+3.1	Scope	2
+
+3.2	Definitions	3
+
+3.3	Procedure	3
+
+4	Procedure for conducting ISMS internal audits	7
+
+4.1	Scope	7
+
+4.2	Inputs to Internal Audits	7
+
+4.3	Outputs of Internal Audits	7
+
+4.4	Records	7
+
+4.5	Process Monitoring	7
+
+4.6	Categories of Audit Findings	9
+
+4.7	Collecting and Storing of Internal Audit Records	10
+
+4.8	Follow-up Audit	10
+
+5	Procedure for Management Review of ISMS	10
+
+5.1	Scope	10
+
+5.2	Responsibility	10
+
+5.3	Procedure	10
+
+6	Procedure for Nonconformity and Corrective Actions	11
+
+6.1	Scope	11
+
+6.2	Responsibility	12
+
+6.3	Procedure	12
+
+7	Procedure for measurement of the effectiveness of ISMS controls	15
+
+7.1	Scope	15
+
+7.2	Responsibility	15
+
+7.3	Procedure	15
+
+
+
+
+
+Purpose
+
+This document outlines the implementation methodology for the requirements stipulated within the ISO/IEC 27001:2022 standard. 
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO. 
+
+
+
+Scope 
+
+This document outlines procedures applicable within the scope of the User's Information Security Management System (ISMS).
+
+
+
+Procedure for control of documents and records
+
+Scope
+
+The purpose of this process is to:
+
+Ensure that all documents and data related to the ISMS and other related documents specified under “4.2. Definitions” are reviewed and approved by those authorized to do so that these are available at the appropriate locations for use, and that documents are numbered systematically. The scope covers all documents and data, including changes (new items and revisions) and documents of external origin.
+
+Define identification, collection, indexing, filing, storage, maintenance, and disposition of ISMS records and identify methods that provide tractability and ease of access to ISMS records.
+
+This procedure is in line with the Information Security Policies and adheres to the mentioned ISO/IEC 27001:2022 clause:
+
+7.5 – Documented information
+
+ 
+
+Definitions 
+
+Document definitions:
+
+ Level 1 documents
+
+Information Security Policy and other policies
+
+ Level 2 documents
+
+Processes or procedures
+
+ Level 3 documents 
+
+Other linked documents to processes or procedures such as templates of forms, registers, applications, and guidelines.
+
+ Master documents soft copy 
+
+All original copies of the Information Security Policy, Processes, Work Instructions, and Forms/ Templates are Uploaded to ISMS share. 
+
+Document and data changes to level 1 and 2 documents 
+
+Revision - Replacement of page(s), if any amendments affect the contents of the whole document apart from punctual and grammatical corrections. 
+
+Document and data changes to level 3 documents 
+
+Revision - Replacement of the entire document if any amendments affect the contents of the whole document apart from punctual and grammatical corrections.
+
+
+
+Procedure
+
+Procedure for control of documented information 
+
+Issue and Control of documents of internal origin
+
+Once a document is prepared, a unique identification number is assigned per the document numbering system specified in Section 4.3.1.2 by the Chief Information Security Officer (CISO). 
+
+The document prepared shall be reviewed and approved by the CISO unless special authorization has been specified such as Chief Executive Officer (CEO). 
+
+All relevant documents are uploaded in PDF format to the ISMS Document shared location of the User.
+
+Only the Head of the Information Security Committee (ISC) shall have the read and write access to change any document in the ISMS Document shared location.
+
+Read-only access rights to the Master Documents’ soft copies are granted as below:
+
+All staff in the ISMS scope - Level 1, 2 and 3 documents including Acceptable Usage Policy, relevant forms documents.
+
+All master soft copies of level 1 and level 2 documents shall be in the ISMS Document shared location and any printout taken but not having stamped the documentation classification in the document will be “uncontrolled” copies. 
+
+CISO ensuring that all obsolete documents retained for knowledge preservation and/or legal purposes are stored in an archive folder in the intranet.
+
+ISMS Documents shall contain version control including the following:
+
+Identification of the documents;
+
+Description / S(Company name)ject of the document;
+
+Approver details; and
+
+Revision status.
+
+All copies issued and controlled shall be marked as per the information classification in the Information Security Policy. 
+
+
+
+Document Numbering
+
+The numbering format shall be as follows – 
+
+(COMPANY NAME)-ISMS (for information ISMS)-PO/PR/GD/RG/MN-xxx (sequence number)
+
+Example:
+
+"(COMPANY NAME)-ISMS-PO-001" - here ‘PO’ stands for Policy, ‘ISMS’ stands for the short acronym of Information Security Management System, 001 for the first document under this category followed by the current version number. 
+
+“(COMPANY NAME)-ISMS-PR-001” – here ‘PR’ stands for Procedure and 001 for being the first procedure in the IT Department on information security.
+
+Document Name
+
+Abbreviation
+
+Description
+
+Security Policies
+
+PO
+
+Security Policies pertinent to all the Control Objectives and Controls.
+
+Security Procedures
+
+PR
+
+Security Procedures pertinent to security policies.
+
+Security Manual 
+
+MN
+
+Manuals pertinent to security policies and procedures.
+
+Forms
+
+FM
+
+Formats pertinent to security procedures. Templates to generate records.
+
+Registers
+
+RG
+
+Templates to maintain records
+
+Security Guideline
+
+GD
+
+Guidelines pertinent to security policies and procedures.
+
+
+
+Version Controlling Guideline
+
+Version numbers: 
+
+The author of the document will ensure the current version number is identified on the first page and, when possible, is incorporated into the header of the document and appears on every succeeding page.
+
+The draft document version number 
+
+The first draft of a document will be Version 0.1; and
+
+S(Company name)sequent drafts will have an increase of “0.1” in the version number, e.g., 0.2, 0.3, 0.4 …0.9, 0.10, and 0.11.
+
+The final document version number and effective date
+
+The author will deem a document as final after all reviewers have provided final comments and the comments have been addressed;
+
+The first final version of a document will be Version 1.0. Include the effective date when the document becomes final; and
+
+S(Company name)sequent final documents will have an increase of “1.0” in the version number (1.0, 2.0, etc.).
+
+Final documents undergoing revisions 
+
+Final documents undergoing revisions will be Version X.1 for the first version of the revisions. While the document is under review, s(Company name)sequent draft versions will increase by “0.1”, e.g., 1.1, 1.2, 1.3, etc. When the revised document is deemed final, the version will increase by “1.0” over the version being revised, e.g., draft 1.3 will become a final 2.0.
+
+Documenting s(Company name)stantive changes 
+
+A list of changes from the previous draft or final documents will be kept. The list will be cumulative and identify the changes from the preceding document versions. This will be included in the first/second page of the document.
+
+
+
+Document and data changes 
+
+CISO shall first review requests for amendments in conjunction with the concerned IS Coordinator/Department Head/ CEO before they are taken up for approval.
+
+Any changes relevant to the document or data should be forwarded through the Department Head or his/her delegated personnel.
+
+When making a change, the change proposer should refer to the latest source document and propose the required changes. 
+
+CISO shall then change the revision number by increasing the current number by one, this together with the reissued date is indicated in the documents. (If required as per the definition of Revision). 
+
+The revised document will be uploaded to the ISMS shared location and s(Company name)sequently taken to the implementation, while recalling the obsolete documents from all locations or shall be labeled as “retained copy” in the document where applicable. The obsolete documents or data shall be suitably disposed of to avoid inadvertent use. 
+
+It is the responsibility of every person to update their copies and destroy the previous obsolete documents to avoid inadvertent use of obsolete documents. The mode of disposal of documents and records is done as per the disposal procedure established within the ISMS.
+
+
+
+Please refer: Media Handling and Disposal Procedure
+
+Document Review Process
+
+CISO shall perform an annual review of the documents to ensure compliance with this procedure and necessary actions will be taken to rectify any deviations to the procedure.
+
+Also, non-routine reviews shall occur if any significant change arises in the documentation.
+
+
+
+Responsibility and Authority
+
+As per the latest version of the Information Security Policy.
+
+
+
+Control of Records
+
+Generation
+
+Information records are generated at the places where it is necessary to provide objective evidence and ensure the following: 
+
+All security incidents;
+
+Evidence of implementing policy and procedures;
+
+Implementation of security objectives and targets;
+
+Security systems are functioning as per risk assessment; and  
+
+Corrective and preventive actions are implemented and are effective.
+
+IS Records are identified in key processes of units and the custody or responsibility of maintenance is under the owner of a particular process or division in charge. 
+
+The owner shall identify all IS records by a unique identification number as mentioned in the document numbering Section (4.3.1.2) in the process for Control of Documents. 
+
+Custodians of IS Records shall ensure that records filled are legible and filed properly to facilitate easy access.
+
+Once the IS Records are completed, the Custodian of these records shall use the archiving method for the records (filing with document number, System storage, etc.) which will be traceable and retrievable.  
+
+The owner or custodian determines the disposition of IS Records as per the User requirements as well as regulatory and legal requirements. 
+
+At the end of the retention period, the relevant division custodians shall have them disposed of.
+
+IS Records shall be retrieved only with the approval of the custodian, Board of Directors, or CISO. 
+
+Any person in need of an IS record shall request it from the custodian of the record/CISO with approval or justifiable reasons. 
+
+Custodian shall issue the requested IS record, if considered appropriate, and is responsible for timely retaining of the record. 
+
+
+
+Procedure for conducting ISMS internal audits
+
+Scope
+
+This procedure applies to ISMS to determine its effectiveness and adequacy as expected. This procedure is in line with the Information Security Policy and adheres to the mentioned ISO/IEC 27001:2022 Clause: 
+
+9.2 Internal Audits
+
+
+
+Inputs to Internal Audits
+
+Internal ISMS Audit Schedule. 
+
+Defined ISMS Documentation.
+
+Previous Internal/External Audit Findings.
+
+Inputs provided by an incident/ stakeholder/ Minutes of Management Review meetings.
+
+
+
+Outputs of Internal Audits
+
+Implementation of corrective and preventive actions for identified findings.
+
+
+
+  Records
+
+Internal ISMS Audit Schedule.
+
+Internal ISMS Audit Summary Report.
+
+Evidence for Audit Findings Closure.
+
+
+
+  Process Monitoring
+
+Deliveries of ISMS Internal Audit Process
+
+Measure/ Delivery
+
+Target Timeline
+
+Responsibility
+
+Issuing audit reports within a defined cycle time.
+
+Within one week after conducting the audit.
+
+ISMS Auditor (if outsourced, ISMS Auditor ensures the s(Company name)mission on Time)
+
+Obtaining the corrective actions within the target time.
+
+Within one week after receiving the list of findings.
+
+CISO
+
+Review the internal audit findings classification to ensure that they are in line with the non-conformity classification set out in Section 5.6.
+
+Upon receiving the draft internal findings report.
+
+ISMS Auditor
+
+Resolution of issues identified at internal audits. 
+
+Within the communicated timeline for each corrective action.
+
+Relevant process owners
+
+S(Company name)mission of evidence to ISMS Auditor. 
+
+Within 3 working days from the implementation due date.
+
+Relevant process owners
+
+S(Company name)mission of evidence collated for verification to CISO. 
+
+Fortnightly 
+
+ISMS Auditor
+
+Review and Verification of Evidence for Effectiveness and providing approval.
+
+Within one week of receiving the collated evidence from the ISMS Auditor.
+
+CISO
+
+
+
+Resolution timeline for each type of Finding
+
+Type of Finding
+
+Time Frame for Closing NCs
+
+Major NC
+
+Resolution time or device an action plan should be carried out within 5 days
+
+Minor NC
+
+Resolution time or device an action plan should be carried out within 10 days
+
+Observation 
+
+ Resolution time or device an action plan should be carried out within 20 days
+
+Opportunity for Improvement (OFI)
+
+ Resolution time or device an action plan should be carried out within 30 days
+
+
+
+Process Interfaces
+
+Management Review Meeting.
+
+
+
+Process Flow of Internal ISMS Audit 
+
+The internal ISMS Audit Cycle is defined to be conducted annually. 
+
+Prepare the tentative Internal ISMS Audit Program for the upcoming cycle (if outsourced, CISO is required to obtain the audit schedule from the outsourced vendor).
+
+Review the audit schedule by CISO and finalize the schedule. 
+
+Circulate the audit schedule for auditees and respective department heads by ISMS Auditor – at least prior one week to starting the audit. 
+
+Conducting internal audits by the ISMS audit team. 
+
+Assigned auditors will conduct the internal audits objectively and impartially and within the stipulated time frame as planned in the audit schedule.
+
+Auditors shall not audit their work.
+
+Conduct the closing meeting discussing the audit findings with the Management Representative (MR) and respective auditees/ department heads.
+
+S(Company name)mission of the final audit report.
+
+CISO must assign and circulate audit findings to department heads for identification of resolution.
+
+Department heads/Auditors to s(Company name)mit root cause, correction, corrective actions, and target dates to act for the assigned findings.
+
+CISO to evaluate the suitability of the s(Company name)mitted root cause, corrections, corrective actions, and target dates to s(Company name)mit the same to internal ISMS auditors (if outsourced then to the outsourced vendor).
+
+ISMS Auditor to obtain and collate the evidence of implementation of committed corrective actions based on target dates.
+
+ISMS auditor may close the findings once satisfactory evidence is received upon implementation or at the next follow-up audit. 
+
+
+
+Categories of Audit Findings
+
+Non-conformities are non-fulfillment of a specific requirement and requirements can come from many sources adopted by the origination.
+
+E.g. requirements specified in ISO/IEC 27001:2022 standard, internal requirements, applicable regulations, or customer requirements. 
+
+Major Nonconformance:
+
+The absence of, or the failure to implement and maintain, one or more management system elements, or a situation which would, based on the available objective evidence, raise significant do(Company name)t of the management to achieve: 
+
+The policy, objectives, or p(Company name)lic commitments of the organization; 
+
+Compliance with the applicable regulatory requirements;
+
+Conformance to applicable customer requirements; and 
+
+Conformance with the audit criteria deliverables. 
+
+Minor Nonconformance: 
+
+A finding indicative of a weakness in the implemented and maintained system, which has not significantly impacted the capability of the management system or put at risk the system deliverables but needs to be addressed to ensure the future capability of the system. 
+
+Observation: 
+
+A statement of fact that doesn’t rise to the level of a nonconformity (no objective evidence of nonconformity, doesn’t require a corrective action) but which, if left alone, could result in a future audit finding.
+
+Opportunity for Improvement (OFI): 
+
+A situation or condition of a management system that may be weak, cumbersome, redundant, overly complex, or in some other manner, may, in the opinion of the auditor, offer an opportunity for an organization to improve its status. These OFIs do not require any action on the part of the organization; however, the organization should give them serious consideration given the auditor’s knowledge and exposure to similar systems. An OFI may be an improvement to the management system or could prevent future problems.
+
+
+
+Collecting and Storing of Internal Audit Records
+
+CISO is responsible for uploading the internal audit report to the Intranet immediately after receiving the report.
+
+All audit evidence shall also be uploaded to Intranet marking clear reference to the findings. 
+
+
+
+Follow-up Audit 
+
+ISMS auditor shall close all the previous internal audit findings at the current internal audit cycle after verifying the correction and corrective action taken by the User. 
+
+
+
+Procedure for Management Review of ISMS
+
+Scope
+
+This procedure is in line with the Information Security Policy and adheres to the mentioned ISO/IEC 27001:2022 Clause:
+
+9.3   –   Management review of ISMS
+
+
+
+Responsibility
+
+ISC – Members. 
+
+Chief Information Security Officer (CISO).
+
+ISMS Audit Team
+
+
+
+Procedure
+
+Procedure for Management Review
+
+Activity
+
+Responsibility / Authority
+
+Review inputs:
+
+Following inputs/matters to be considered for review of ISMS:
+
+Review the status of action points from the previous ISC meeting.
+
+Review changes in the internal and external issues that are relevant to the maintenance of the ISMS.
+
+Changes in the needs and expectations of the interested parties are relevant to the management of the ISMS.
+
+Review and approve changes to the information security policies and other related documentation applicable to the User.
+
+Review the risk assessment results and risk treatment plans to ensure risks are prioritized and treated appropriately.
+
+Review all information security and technology resiliency-related projects in progress and discuss any concerns (i.e., status and issues).
+
+Review and advise on the User’s compliance with the information security certifications.
+
+Review and set disposition for new project proposals on information security and technology resiliency perspectives.
+
+Review the status of the reported information security incidents.
+
+Discuss emerging information security threats related to Usering operations.
+
+Receive and acknowledge feedback from interested parties on the maintenance and performance of the ISMS.
+
+Review feedback on the User’s information security performance, including trends in:
+
+Nonconformities and corrective actions;
+
+Monitoring and measurement results;
+
+Audit results; and
+
+Fulfilment of information security objectives.
+
+Review any possible areas of improvement on the ISMS.
+
+ISC
+
+Review output:
+
+The output from the management review shall include any decision and actions related to:
+
+Continual improvement opportunities; and 
+
+Any need for changes to the ISMS.
+
+ISC
+
+
+
+Procedure for Nonconformity and Corrective Actions
+
+Scope
+
+This procedure applies to corrective actions taken against nonconformities to the ISMS to identify and eliminate the root cause and determine actions to eliminate so that their reoccurrence is prevented.
+
+This procedure is in line with the Information Security Policy and adheres to the mentioned ISO/IEC 27001 Clause:
+
+10.2 – Nonconformity and Corrective Actions
+
+
+
+Responsibility
+
+CISO
+
+ISC
+
+IS Auditor
+
+
+
+Procedure
+
+Corrective action
+
+This process defines determining the root causes of any non-conformance or problem in the Management System and its implementation, and how the actions are taken to prevent the recurrence of such deficiencies. 
+
+In the User, remedial actions are taken as soon as any nonconformity is identified, and thereafter the corrective actions are implemented via various processes to prevent the recurrence of nonconformities and problems related to the Management System.
+
+
+
+Identifying nonconformities
+
+The following are some of the sources used to identify the nonconformities:
+
+Information security breaches/incidents; 
+
+Inputs or observations from internal or external audits; 
+
+Violation in implementation of management system vis‐à‐vis documented ISMS; and 
+
+All identified non-conformities are appropriately recorded wherever necessary. 
+
+
+
+ Determining the causes of nonconformities
+
+The causes for the nonconformities in the ISMS can be classified as under, but it is not limited to:
+
+Insufficient training to users on the requirements of ISMS; 
+
+Not identifying the potential threats and vulnerabilities in time; 
+
+Not closing previously identified collective minor nonconformities in time, which may lead to major NCs;
+
+Improper hardening of the system; 
+
+Effective change management is not in place; and 
+
+Not implementing timely patches recommended by the vendors. 
+
+These causes can be identified by initiating systematic verification of documented controls against practices, etc.
+
+
+
+Determining, evaluating, and implementing the corrective actions needed
+
+Depending on the cause, possible corrective actions could include: 
+
+Changes in IT security management;
+
+Adapting IT security processes; 
+
+Taking staff‐related measures, e.g. further training or measures aimed at promoting IT security awareness, or instituting disciplinary measures; 
+
+Physical infrastructure measures, such as initiating structural changes in the buildings.
+
+Taking technical measures, such as changes to the hardware and software or communications links and networks and use of new technology; 
+
+Seeking decisions from the responsible line manager;
+
+Actions in response to new laws or regulations; and
+
+Actions in response to changes in the IT baseline controls implemented. 
+
+For all corrective actions that need to be acted upon, the priority of decision shall be based upon the results of risk assessment and risk treatment.
+
+Implementation of corrective action can be done after the identification of an appropriate responsible person for directing and monitoring the corrective measure taken. The required resource is provided. If appropriate, the additional risk could be considered acceptable or, if necessary, conduct additional brief risk analysis and risk assessment.
+
+During such a review of the corrective actions proposed, all relevant information captured should be documented and evaluated.
+
+
+
+Recording the results of corrective actions taken
+
+The results of corrective actions taken should be documented and kept. This report may contain a technical description of the corrective actions proposed.
+
+Where a serious problem exists, the ISC is involved in the resolution, so that, far-reaching decisions can be made promptly and quickly.
+
+
+
+Review of Corrective actions proposed and implemented
+
+CISO shall review all corrective actions proposed and ensure that they are implemented and non-conformities are closed within an accepted time frame.
+
+Once, the non-conformities are closed to the satisfaction of CISO or auditor (wherever required), acknowledgment from either CISO or auditor is obtained on the report to ensure proper closure.
+
+
+
+Identifying the Potential Nonconformities
+
+Potential problems can be identified by any method, including but not limited to five why analysis, what-if analysis, risk analysis, or due diligence. These can be identified during risk analysis/assessment.
+
+The following are some of the other sources to identify potential problems or nonconformities. 
+
+Group of minor or similar incidents;
+
+Reports of capacity, service availability, and trend analysis; 
+
+Trend analysis reports on how the security procedures/processes are performing;
+
+Trends of access logs (device or manual-based) exception reports;
+
+Incident monitoring data, list of known errors; and
+
+Analysis of data gathered by internal or/and external audits, an investigation from corrective actions, and feedback from the identification process.
+
+
+
+Evaluation of Potential Nonconformities
+
+After the potential non-conformities are identified, such non-conformities are recorded to assess their impact on the business processes and urgency for resolution.
+
+The potential risk of the event is determined by analysis of the cause data. Assistance for risk analysis and assessment can be sought from the CISO. The level of response is determined and recommendations are made.
+
+A decision to proceed with preventive measures will be taken based on the likelihood, severity, and frequency, of the potential event/incident.
+
+
+
+Determining and implementing actions to prevent potential nonconformities
+
+An action plan is developed to prevent potential nonconformities by responding to the situation and the causes that trigger it. The action plan will include assigning responsibilities and providing resources as well as monitoring progress and recording outcomes.
+
+
+
+Recording results of actions taken
+
+Details of investigation and actions to prevent occurrence are kept by those involved. Reports back to the areas involved and those charged with the responsibility for any actions are made to ensure a complete response to the event.
+
+For all significant potential events, the reports will be made available to discuss in the management review of ISMS.
+
+
+
+Reviewing of the effectiveness of the actions taken
+
+The effectiveness of decisions taken is monitored and reported to respective departments’ heads by sending a copy to the CISO.
+
+A review of the preventive actions is undertaken to ensure that the changes have been effective. Causes have been eliminated when a potential problem has been prevented from occurring.
+
+A summary report on ‘lessons learned’ on actions taken on important/major actions is maintained with CISO. 
+
+Procedure for measurement of the effectiveness of ISMS controls
+
+Scope
+
+This procedure is in line with the Information Security Policy and adheres to the mentioned ISO/IEC 27001:2022 Clauses:
+
+9.1 – Monitoring, measurement, analysis, and evaluation
+
+10.2 – Continual improvement
+
+
+
+Responsibility
+
+ISC
+
+CISO 
+
+
+
+Procedure
+
+Data collection
+
+The User shall establish metrics that measure the outcome of its security policies, supporting procedures, and technical controls (e.g.; several security incidents that caused damage, compromise, or loss due to non-existence or despite the existence of security controls).
+
+It is reasonable to assume that an incident or a nonconformance occurs owing to a lack of implementation of control or a group of controls (belonging to one or various security domains), a faulty implementation, or noncompliance to a laid down process.
+
+Based on this assumption, the effectiveness measurement of security controls in the User is based on:
+
+Information Security Objectives
+
+Incidents: Repository of various information security incident reports
+
+Audit: Results of periodic internal audits conducted
+
+CISO will maintain an Information Security KPI Dashboard, which will have matrices deriving from the above areas to determine the effectiveness of the ISMS. 
+
+
+
+Information Security Dashboard
+
+ Defining the Matrices
+
+The following tasks will be carried out by the CISO in consultation with ISC:
+
+Define the matrices attributable to a particular Annexure A control or a group of controls from ISO/IEC 27001:2022 standard implemented within the User.
+
+Define the measurement criteria for a particular control. 
+
+Define the equation to produce effective results for each measurement criterion (thresholds). 
+
+The minimum threshold will be set for the measurement criteria, which indicates the acceptable level of control effectiveness. 
+
+Measuring the Matrices
+
+CISO collects data required for the measurement criteria to calculate the effectiveness results. 
+
+Possible scenarios for monitoring
+
+If the effectiveness results < threshold – monitor the control for the operability and take any actions required if applicable; and
+
+If the effectiveness results > threshold – control is operating as expected.
+
+
+
+Reviewing the Matrices Results
+
+The results of the information security dashboard will be discussed at ISC.
+

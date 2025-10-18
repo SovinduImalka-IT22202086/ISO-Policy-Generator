@@ -1,0 +1,17 @@
+[
+  {
+    "timestamp": "2025-10-03T17:32:27.274Z",
+    "level": "error",
+    "message": "test error"
+  },
+  {
+    "timestamp": "2025-10-03T17:32:27.273Z",
+    "level": "warn",
+    "message": "test warn"
+  },
+  {
+    "timestamp": "2025-10-03T17:32:27.264Z",
+    "level": "info",
+    "message": "test info {\"a\":1}"
+  }
+]

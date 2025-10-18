@@ -1,0 +1,530 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(COMPANY NAME)-ISMS-PR-002-Cryptographic and Key Management Procedure
+
+
+
+
+
+(Company name)
+
+Information Security Management System (ISMS)
+
+
+
+
+
+
+
+
+
+
+
+This is an internal document of (Company name) and is meant for limited distribution within the authorized parties
+
+
+
+
+
+Document Version Control
+
+
+
+Document Details
+
+
+
+Document Name and Number
+
+(COMPANY NAME)-ISMS-PR-002-Cryptographic and Key Management Procedure
+
+Classification
+
+Internal
+
+Document Owner
+
+Chief Information Security Officer
+
+Review Frequency
+
+Annually or whenever a significant change occurs
+
+Current Version
+
+1.0
+
+Current Version Effective Date
+
+ 
+
+
+
+Document Approvers
+
+
+
+Approver
+
+Approved Through Nominee
+
+ Information Security Committee
+
+ 
+
+ 
+
+ 
+
+
+
+
+
+Document History
+
+
+
+Revision No.
+
+Date of Review / Release
+
+Description of amendments
+
+Author (s)
+
+Reviewed by
+
+Approved by
+
+1.0
+
+
+
+Initial Version
+
+(Company name)
+
+
+
+ISC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table of Content
+
+
+
+1	Purpose	1
+
+1.1	Key Roles and Responsibility	1
+
+1.2	Review	1
+
+1.3	Distribution	1
+
+1.4	Enforcement	1
+
+1.5	Exceptions	2
+
+1.6	Non-compliance and Disciplinary Action	2
+
+2	Definitions	2
+
+3	Procedure	3
+
+3.1	Data Encryption	4
+
+3.2	Security Requirements	5
+
+3.3	Transportation	5
+
+3.4	Storage	6
+
+3.5	Backup	6
+
+3.6	Renewal/Destruction	6
+
+3.7	Key Management	7
+
+
+
+
+
+Purpose
+
+This procedure has been developed to comply with (Company name), (hereafter referred to as “User”) Information Security Policy.
+
+The purpose of this procedure is to ensure the proper and effective use of cryptography to protect the confidentiality, authenticity, and/or integrity of information. The objective of this supplement is to guide the selection of encryption and cryptographic hashing (“hashing”) of User information while “at rest” and “in transit” wherever it may physically or logically be held or transmitted during its lifetime.
+
+
+
+Key Roles and Responsibility 
+
+The owner of this procedure is the CISO. 
+
+The ISC shall approve this procedure.
+
+The CISO and the ISC are responsible for the maintenance and accuracy of these procedures.
+
+The relevant departments as per the ISMS scope shall implement the requirements of this procedure.
+
+
+
+Review
+
+Policies, Procedures, Guidelines, and Standards contained in this policy will be reviewed annually or whenever a significant change arises applicable to this policy of the User.
+
+
+
+Distribution
+
+This is an internal document and should only be shared with all Staff at the User and intended parties determined by the Chief Information Security Officer (CISO).
+
+Interested parties can obtain the latest version of this document from the CISO upon approval from the ISC. 
+
+
+
+Enforcement
+
+All stakeholders including (staff and third-party vendors) having access to the User's information systems shall comply with the Information Security Policies. Such personnel should be required to execute an agreement with the User agreeing to abide by the Policy. 
+
+
+
+Exceptions
+
+Approval for exceptions or deviations from the policies, wherever warranted, will be provided only after an appropriate assessment of the risks arising out of providing the exception. This assessment will be conducted by the CISO, and s(Company name)mitted to the Information Security Committee (ISC) for approval. 
+
+Exceptions will be agreed on a case-by-case basis, upon an official request made by the information asset owner. These may arise, for example, because of business circumstances, conditions, practical limitations, or legal reasons existing at any point in time. All exceptions must be s(Company name)mitted to the ISC. 
+
+Approval for the exception will be provided by ISC. The CISO will review all exceptions annually for validity and continuity.
+
+
+
+Non-compliance and Disciplinary Action
+
+All violations and attempted violations of this document and requirements therein by the staff of the User are to be reported to an individual’s manager or the appropriate User official and the CISO. This may result in disciplinary action by applicable User Human Resources (HR) disciplinary action procedures. Non-compliance with or violation of this policy could result in a penalty and/or punitive action that may include, but is not limited to, the following: 
+
+Warning/Caution; 
+
+Suspension; 
+
+Termination; or 
+
+Legal proceedings. 
+
+
+
+Action taken against a policy violation would depend upon the context and gravity of the violation and would be taken by the HR disciplinary action procedures.
+
+All violations and attempted violations of the Information Security Policies by third-party service providers shall result in appropriate action being instituted in terms of the terms and conditions of the Agreements entered with such service providers. 
+
+All violations of the Information Security Policies must be reported to the CISO. 
+
+
+
+Definitions
+
+Cryptography
+
+Cryptography is the science and practice of securing communication and data using mathematical techniques and algorithms, ensuring confidentiality, integrity, and authenticity.
+
+
+
+Procedure
+
+The table below outlines the minimum encryption and cryptographic hashing key lengths, algorithms, and function combinations needed to protect all User electronic information while "in motion" or "at rest." It should be noted that, although not explicitly required by the User, it is commonly viewed as best practice to encrypt data stored on backup media. 
+
+The key lengths detailed refer to key lengths that are commonly expected to be effective against mathematical attacks for the periods indicated and do not consider undiscovered algorithm weaknesses, hardware flaws, or insecure key management.
+
+Category
+
+Algorithm
+
+Key Length
+
+Description
+
+Advantages
+
+Disadvantages
+
+Hashing
+
+
+
+SHA-256
+
+256 bits
+
+Secure Hash Algorithm 256
+
+Widely used, efficient, and good for integrity verification.
+
+May be vulnerable to brute-force attacks in the future.
+
+SHA-384
+
+384 bits
+
+Secure Hash Algorithm 384
+
+Stronger than SHA-256, good for future-proofing.
+
+Less common than SHA-256, and potentially less performant.
+
+SHA-512
+
+512 bits
+
+Secure Hash Algorithm 512
+
+Strongest in the SHA-2 family, excellent for future-proofing.
+
+Computationally expensive, and may not be suitable for all applications.
+
+BLAKE3
+
+256 bits
+
+Lightweight alternative to SHA-3, faster and memory-efficient.
+
+Gaining popularity, security, and good for performance-critical applications.
+
+A newer algorithm is less widely adopted than SHA-2.
+
+Data in Transit
+
+
+
+TLS 1.3
+
+(Variable)
+
+Transport Layer Security v 1.3
+
+Current industry standard encrypts communication between applications.
+
+Requires compatible software and servers on both ends.
+
+AES-256 (GCM)
+
+256 bits
+
+Advanced Encryption Standard 256-bit with Galois/Counter Mode
+
+Strong and efficient for symmetric encryption of data in transit.
+
+Requires AES-NI hardware support for optimal performance.
+
+Data at Rest
+
+
+
+AES-256 (XTS)
+
+256 bits
+
+Advanced Encryption Standard 256-bit with XTS mode
+
+The industry standard for disk encryption protects data at rest.
+
+Requires AES-NI hardware support for optimal performance.
+
+Camellia-256
+
+256 bits
+
+A secure alternative to AES, potentially more resistant to certain attacks.
+
+Supported by some encryption tools, good for diversification.
+
+Less common than AES, and potentially less performant on some hardware.
+
+Table 1: Minimum Recommended Cryptographic Algorithm Key Lengths
+
+All key sizes are provided in bits. These are the recommended minimum.
+
+When selecting a block cipher cryptographic algorithm (e.g. AES or TDEA), the block size may also be a factor that should be considered.
+
+
+
+To protect secret authentication information stored in systems over time, a one-way hash or "inversion" is created and stored instead of plain text. Password hashing algorithms are designed to prevent unauthorized access from revealing the plain-text password. 
+
+
+
+Data Encryption
+
+The User will develop procedures for identifying the security risks associated with the ways that personal, confidential, and commercially sensitive information is used and evaluate where those risks might effectively be reduced using encryption. This might occur where the information:
+
+is accessed remotely across an insecure network
+
+is transferred to a third party (possibly as an email attachment)
+
+is loaded on a laptop or other data storage device being used away from the office
+
+Encrypted storage might also be considered for personal, confidential, and commercially sensitive information where there is a risk that the device or media holding it could be accessed or stolen by others. Where the risks are sufficiently great, encryption might be used to complement and strengthen other security measures.
+
+Data encryption should only be considered for personal, confidential, and commercially sensitive data.
+
+
+
+Removing Data from User Premises
+
+Personal, confidential, and commercially sensitive information shall only be taken for use away from the organization in an encrypted form unless its confidentiality can otherwise be assured. 
+
+Suitable authorization shall be sought by the user in the event of personal, sensitive, or confidential data being potentially removed from the organization.
+
+
+
+Transferring data
+
+Any agreements for the exchange of personal, confidential, and commercially sensitive data, whether transported manually or electronically (including an email attachment), must specify security controls that reflect the sensitivity of the information involved and the risks to the data during its transfer. 
+
+For a file to be decrypted, keys need to be communicated and any key management procedures need to ensure that the source of the key is trustworthy. Keys need to be communicated securely and kept confidential.
+
+
+
+Use of encryption
+
+Encryption shall be employed where:
+
+Remote users (e.g. users accessing the User’s network when not on campus), need to communicate directly with User’s Information systems and services to receive/send data and updates. (Such users are physically remote and often connect through p(Company name)lic (insecure) networks.)
+
+Confidential, and commercially sensitive information needs to be taken for use away from the User unless its confidentiality can otherwise be assured.
+
+Confidential, and commercially sensitive information being transferred on portable media or across networks needs to be protected.
+
+Procedures shall be established to ensure that authorized staff may gain access, when needed, to any important business information being held in encrypted form
+
+
+
+Security Requirements
+
+The compromise of private keys could have a significant impact on any processes or activities placing reliance on the identification verification features provided by the associated User p(Company name)lic key certificates, and as such, private keys should be classified as confidential information assets, according to the User Information Classification Policy.
+
+If at any time it is thought that private key(s) associated with User p(Company name)lic key certificates have become compromised in any way, the certificates should be revoked (via the relevant P(Company name)lic Key infrastructure Scheme) and replaced with known good keys with the utmost urgency. Below are recommended controls that should be considered as a minimum for the protection of private keys to mitigate the risk of compromise.
+
+
+
+Transportation
+
+Private keys associated with User p(Company name)lic key certificates should be protected from unauthorized access or copying from the point of creation up to and including the point of deployment or secure storage.
+
+When being transmitted or transferred between devices/locations, private keys should be encrypted using strong encryption.
+
+Access to encryption keys or passphrases used to encrypt private keys should only be granted to authorized User personnel and stored/transferred by secure means separate from the encrypted keys.
+
+All copies of encrypted private keys should be securely destroyed once they have been deployed in their intended operational location.
+
+Private keys should not be held on any intermediate device or computer for anything other than the absolute minimum period before being deployed to their intended operational location.
+
+Any intermediate device or computer used to transfer/transport private keys should have the keys securely deleted immediately after use.
+
+
+
+Storage
+
+Private keys associated with User p(Company name)lic key certificates should be held in secure physical and logical environments to prevent unauthorized access and/or copying for their entire operational lifetime.
+
+
+
+Backup
+
+Backup private keys for User p(Company name)lic key certificates should be stored in secure environments to prevent unauthorized access and copying throughout their operational lifetime.
+
+Backup copies of private keys should be held in secure physical and, if appropriate, logical environments with strong access controls with recorded and audited access logs.
+
+If private keys are held by third parties, contractual controls to ensure the protection and integrity of private keys relating to User systems and/or data should be incorporated into all relevant service agreements/contracts.
+
+Devices used to hold backup private keys should be physically examined for compliance and audit logs reviewed regularly for evidence of unauthorized access and/or tampering.
+
+
+
+Renewal/Destruction
+
+Private keys associated with User p(Company name)lic key certificates should be protected from unauthorized access or copying throughout their entire operational lifecycle, from creation to secure destruction.
+
+Cryptographic keys must be rotated periodically to mitigate the risk of key compromise.
+
+Key rotation schedules must be defined based on the sensitivity of the data and the requirements of relevant compliance standards.
+
+All copies of encrypted private keys associated with User p(Company name)lic key certificates should be securely destroyed if being replaced or retired.
+
+All copies of private keys held on the hardware being replaced due to end-of-life or failure should be securely deleted before the hardware is removed from its operational environment.
+
+If private keys are held on equipment hosted, operated, or accessed by third parties, contractual controls to ensure the secure destruction of private keys relating to User systems and/or data is carried out in the event of certificate or equipment replacement/retirement should be incorporated into all relevant service agreements/contracts. 
+
+
+
+Records for the renewal/destruction of private keys associated with User p(Company name)lic key certificates should be kept to ensure that all the above controls are implemented during equipment retirement/replacement or certificate renewal/replacement.
+
+
+
+Key Management 
+
+Cryptographic keys are required to access data and systems that use encryption.
+
+Key Management Principles:
+
+Restricted Access: Access to cryptographic keys shall be strictly limited to authorized personnel with a legitimate business need. A robust access control system will be implemented to ensure compliance.
+
+Key Rotation: Upon recovery of access to a system using a cryptographic key, the existing key will be promptly revoked and a new key generated. This practice minimizes the risk of data leakage in case of unauthorized access. All key rotation activities will be documented and maintained for audit purposes.
+
+Comprehensive Protection: Throughout their lifecycle (generation, storage, use, and destruction), cryptographic keys will be s(Company name)ject to rigorous security measures. This includes protection against unauthorized access, modification, loss, disclosure, or misuse.
+
+Compliance and Best Practices: The User adheres to all relevant policies, procedures, and industry best practices regarding cryptographic algorithms, key lengths, and their designated use cases.
+
+Physical Security of HSM Equipment: The physical security of HSM equipment, encompassing key generation, storage, and archiving functionalities, will be a top priority. Appropriate and secure access controls will be implemented to safeguard this critical infrastructure.
+
+Access Control for Encryption/Decryption Passwords: Access to encryption/decryption passwords for devices, media, or systems will be rigorously controlled. Only authorized personnel with a demonstrable need will be granted access.
+
+Key Compromise Response: In the event of a suspected or confirmed cryptographic key compromise, the User will take immediate action. This includes revoking the compromised key and generating a new key (or key pair) to maintain data integrity and confidentiality.
+
